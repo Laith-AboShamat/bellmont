@@ -1,0 +1,402 @@
+{
+  "collections": [
+    {
+      "id": "signature",
+      "name": "The Signature",
+      "description": "Our house burgundy, woven in pure silk. The tie that started it all.",
+      "name_ar": "التوقيع",
+      "description_ar": "لون الدار العنابي، منسوج من الحرير الخالص. الربطة التي بدأ بها كل شيء."
+    },
+    {
+      "id": "heritage",
+      "name": "Heritage Stripes",
+      "description": "Regimental stripes reimagined with quiet confidence.",
+      "name_ar": "خطوط تراثية",
+      "description_ar": "خطوط كلاسيكية بروح جديدة وثقة هادئة."
+    },
+    {
+      "id": "evening",
+      "name": "Evening Noir",
+      "description": "Deep tones and soft sheen for the hours after dusk.",
+      "name_ar": "أمسيات سوداء",
+      "description_ar": "ألوان عميقة ولمعة ناعمة لساعات ما بعد الغروب."
+    },
+    {
+      "id": "atelier",
+      "name": "Atelier Prints",
+      "description": "Micro-patterns and foulards, printed in small batches.",
+      "name_ar": "مطبوعات الأتيليه",
+      "description_ar": "نقوش دقيقة وفولار، تُطبع بكميات محدودة."
+    }
+  ],
+  "colors": [
+    {
+      "id": "burgundy",
+      "name": "Burgundy",
+      "hex": "#6b1424",
+      "name_ar": "عنابي"
+    },
+    {
+      "id": "navy",
+      "name": "Navy",
+      "hex": "#1c2a44",
+      "name_ar": "كحلي"
+    },
+    {
+      "id": "black",
+      "name": "Black",
+      "hex": "#151515",
+      "name_ar": "أسود"
+    },
+    {
+      "id": "green",
+      "name": "Forest",
+      "hex": "#1f3a2c",
+      "name_ar": "أخضر غابي"
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "hex": "#b8935a",
+      "name_ar": "ذهبي"
+    },
+    {
+      "id": "grey",
+      "name": "Grey",
+      "hex": "#6b6b70",
+      "name_ar": "رمادي"
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "hex": "#3d5f8f",
+      "name_ar": "أزرق"
+    }
+  ],
+  "ties": [
+    {
+      "id": "BM-001",
+      "slug": "bellmont-grenadine-burgundy",
+      "name": "Grenadine Burgundy",
+      "collection": "signature",
+      "price": 50,
+      "compareAt": null,
+      "color": "burgundy",
+      "pattern": "weave",
+      "palette": {
+        "base": "#6b1424",
+        "accent": "#8a2233"
+      },
+      "material": "100% Mulberry Silk",
+      "width": "8 cm",
+      "length": "148 cm",
+      "description": "The house tie. A hand-loomed grenadine weave in Bellmont burgundy, with a texture that catches light at every angle.",
+      "images": [],
+      "tags": [
+        "bestseller"
+      ],
+      "inStock": true,
+      "name_ar": "غرينادين عنابي",
+      "description_ar": "ربطة الدار. نسيج غرينادين منسوج يدوياً بلون بيلمونت العنابي، بملمس يلتقط الضوء من كل زاوية.",
+      "material_ar": "حرير توت طبيعي 100%",
+      "width_ar": "8 سم",
+      "length_ar": "148 سم"
+    },
+    {
+      "id": "BM-002",
+      "slug": "bellmont-twill-oxblood",
+      "name": "Oxblood Twill",
+      "collection": "signature",
+      "price": 50,
+      "compareAt": null,
+      "color": "burgundy",
+      "pattern": "twill",
+      "palette": {
+        "base": "#4e0d18",
+        "accent": "#6f1a28"
+      },
+      "material": "100% Silk Twill",
+      "width": "7.5 cm",
+      "length": "148 cm",
+      "description": "A fine diagonal twill in deep oxblood. Understated, rich and endlessly versatile.",
+      "images": [],
+      "tags": [
+        "new"
+      ],
+      "inStock": true,
+      "name_ar": "تويل أوكسبلود",
+      "description_ar": "نسيج تويل قطري ناعم بلون الدم الداكن. راقٍ وغني ومتعدد الاستخدامات.",
+      "material_ar": "تويل حرير 100%",
+      "width_ar": "7.5 سم",
+      "length_ar": "148 سم"
+    },
+    {
+      "id": "BM-003",
+      "slug": "bellmont-regimental-navy-gold",
+      "name": "Regimental Navy & Gold",
+      "collection": "heritage",
+      "price": 50,
+      "compareAt": null,
+      "color": "navy",
+      "pattern": "stripe",
+      "palette": {
+        "base": "#1c2a44",
+        "accent": "#b8935a"
+      },
+      "material": "100% Silk",
+      "width": "8 cm",
+      "length": "148 cm",
+      "description": "A classic regimental stripe in midnight navy, traced with a fine line of antique gold.",
+      "images": [],
+      "tags": [],
+      "inStock": true,
+      "name_ar": "خطوط ملكية كحلي وذهبي",
+      "description_ar": "خطوط كلاسيكية بلون كحلي ليلي، تتخللها خطوط رفيعة من الذهب العتيق.",
+      "material_ar": "حرير 100%",
+      "width_ar": "8 سم",
+      "length_ar": "148 سم"
+    },
+    {
+      "id": "BM-004",
+      "slug": "bellmont-club-stripe-burgundy",
+      "name": "Club Stripe Burgundy",
+      "collection": "heritage",
+      "price": 50,
+      "compareAt": null,
+      "color": "burgundy",
+      "pattern": "stripe",
+      "palette": {
+        "base": "#5c1020",
+        "accent": "#e9dcc6"
+      },
+      "material": "100% Silk",
+      "width": "8 cm",
+      "length": "148 cm",
+      "description": "Burgundy ground with a cream club stripe — a heritage piece made for the boardroom.",
+      "images": [],
+      "tags": [],
+      "inStock": true,
+      "name_ar": "خطوط النادي العنابية",
+      "description_ar": "أرضية عنابية بخط كريمي — قطعة تراثية صُنعت لقاعات الاجتماعات.",
+      "material_ar": "حرير 100%",
+      "width_ar": "8 سم",
+      "length_ar": "148 سم"
+    },
+    {
+      "id": "BM-005",
+      "slug": "bellmont-forest-bar-stripe",
+      "name": "Forest Bar Stripe",
+      "collection": "heritage",
+      "price": 50,
+      "compareAt": null,
+      "color": "green",
+      "pattern": "stripe",
+      "palette": {
+        "base": "#1f3a2c",
+        "accent": "#7a1a2a"
+      },
+      "material": "Silk & Wool",
+      "width": "7.5 cm",
+      "length": "148 cm",
+      "description": "Deep forest green crossed with a burgundy bar. Autumn in a single knot.",
+      "images": [],
+      "tags": [
+        "new"
+      ],
+      "inStock": true,
+      "name_ar": "خطوط الغابة",
+      "description_ar": "أخضر غابي عميق تعبره خطوط عنابية. الخريف في عقدة واحدة.",
+      "material_ar": "حرير وصوف",
+      "width_ar": "7.5 سم",
+      "length_ar": "148 سم"
+    },
+    {
+      "id": "BM-006",
+      "slug": "bellmont-noir-satin",
+      "name": "Noir Satin",
+      "collection": "evening",
+      "price": 50,
+      "compareAt": null,
+      "color": "black",
+      "pattern": "solid",
+      "palette": {
+        "base": "#151515",
+        "accent": "#2c2c2c"
+      },
+      "material": "100% Silk Satin",
+      "width": "7 cm",
+      "length": "148 cm",
+      "description": "Pure black satin with a liquid sheen. The only tie a black-tie evening needs.",
+      "images": [],
+      "tags": [
+        "bestseller"
+      ],
+      "inStock": true,
+      "name_ar": "ساتان أسود",
+      "description_ar": "ساتان أسود خالص بلمعة انسيابية. كل ما تحتاجه لأمسية رسمية.",
+      "material_ar": "ساتان حرير 100%",
+      "width_ar": "7 سم",
+      "length_ar": "148 سم"
+    },
+    {
+      "id": "BM-007",
+      "slug": "bellmont-midnight-jacquard",
+      "name": "Midnight Jacquard",
+      "collection": "evening",
+      "price": 50,
+      "compareAt": null,
+      "color": "navy",
+      "pattern": "herringbone",
+      "palette": {
+        "base": "#141d33",
+        "accent": "#26355a"
+      },
+      "material": "100% Silk Jacquard",
+      "width": "8 cm",
+      "length": "148 cm",
+      "description": "A tonal herringbone jacquard in midnight blue that reveals itself only up close.",
+      "images": [],
+      "tags": [],
+      "inStock": true,
+      "name_ar": "جاكار منتصف الليل",
+      "description_ar": "جاكار بنقشة عظم السمكة بلون أزرق ليلي، لا يكشف تفاصيله إلا عن قرب.",
+      "material_ar": "جاكار حرير 100%",
+      "width_ar": "8 سم",
+      "length_ar": "148 سم"
+    },
+    {
+      "id": "BM-008",
+      "slug": "bellmont-gilded-dot",
+      "name": "Gilded Dot",
+      "collection": "evening",
+      "price": 50,
+      "compareAt": null,
+      "color": "black",
+      "pattern": "dots",
+      "palette": {
+        "base": "#1a1416",
+        "accent": "#c9a27a"
+      },
+      "material": "100% Silk",
+      "width": "7.5 cm",
+      "length": "148 cm",
+      "description": "Near-black silk scattered with gold pin dots. Quiet glamour.",
+      "images": [],
+      "tags": [
+        "limited"
+      ],
+      "inStock": false,
+      "name_ar": "النقاط المذهّبة",
+      "description_ar": "حرير شبه أسود تتناثر عليه نقاط ذهبية دقيقة. فخامة هادئة.",
+      "material_ar": "حرير 100%",
+      "width_ar": "7.5 سم",
+      "length_ar": "148 سم"
+    },
+    {
+      "id": "BM-009",
+      "slug": "bellmont-foulard-wine",
+      "name": "Wine Foulard",
+      "collection": "atelier",
+      "price": 50,
+      "compareAt": null,
+      "color": "burgundy",
+      "pattern": "foulard",
+      "palette": {
+        "base": "#6b1424",
+        "accent": "#d8b98a"
+      },
+      "material": "Printed Silk Twill",
+      "width": "8 cm",
+      "length": "148 cm",
+      "description": "A classic foulard medallion print on burgundy twill, finished by hand.",
+      "images": [],
+      "tags": [],
+      "inStock": true,
+      "name_ar": "فولار النبيذ",
+      "description_ar": "نقشة فولار كلاسيكية على تويل عنابي، مُشطّبة يدوياً.",
+      "material_ar": "تويل حرير مطبوع",
+      "width_ar": "8 سم",
+      "length_ar": "148 سم"
+    },
+    {
+      "id": "BM-010",
+      "slug": "bellmont-micro-check-grey",
+      "name": "Micro Check Grey",
+      "collection": "atelier",
+      "price": 50,
+      "compareAt": null,
+      "color": "grey",
+      "pattern": "check",
+      "palette": {
+        "base": "#5b5b61",
+        "accent": "#8b8b92"
+      },
+      "material": "Wool & Silk",
+      "width": "7 cm",
+      "length": "148 cm",
+      "description": "A soft grey micro check with a matte hand. Made for flannel and tweed.",
+      "images": [],
+      "tags": [],
+      "inStock": true,
+      "name_ar": "مربعات رمادية دقيقة",
+      "description_ar": "مربعات رمادية ناعمة بملمس مطفي. صُنعت لتناسب الصوف والتويد.",
+      "material_ar": "صوف وحرير",
+      "width_ar": "7 سم",
+      "length_ar": "148 سم"
+    },
+    {
+      "id": "BM-011",
+      "slug": "bellmont-riviera-dot-blue",
+      "name": "Riviera Dot",
+      "collection": "atelier",
+      "price": 50,
+      "compareAt": null,
+      "color": "blue",
+      "pattern": "dots",
+      "palette": {
+        "base": "#3d5f8f",
+        "accent": "#f1e7d6"
+      },
+      "material": "100% Silk",
+      "width": "7.5 cm",
+      "length": "148 cm",
+      "description": "Coastal blue with ivory polka dots — light, crisp and made for summer.",
+      "images": [],
+      "tags": [
+        "new"
+      ],
+      "inStock": true,
+      "name_ar": "نقاط الريفييرا",
+      "description_ar": "أزرق ساحلي بنقاط عاجية — خفيفة ومنعشة ومثالية للصيف.",
+      "material_ar": "حرير 100%",
+      "width_ar": "7.5 سم",
+      "length_ar": "148 سم"
+    },
+    {
+      "id": "BM-012",
+      "slug": "bellmont-champagne-solid",
+      "name": "Champagne Solid",
+      "collection": "signature",
+      "price": 50,
+      "compareAt": null,
+      "color": "gold",
+      "pattern": "weave",
+      "palette": {
+        "base": "#a9824e",
+        "accent": "#c9a27a"
+      },
+      "material": "100% Mulberry Silk",
+      "width": "8 cm",
+      "length": "148 cm",
+      "description": "A warm champagne grenadine for weddings and celebrations.",
+      "images": [],
+      "tags": [],
+      "inStock": true,
+      "name_ar": "شامبانيا سادة",
+      "description_ar": "غرينادين بلون الشامبانيا الدافئ للأعراس والمناسبات.",
+      "material_ar": "حرير توت طبيعي 100%",
+      "width_ar": "8 سم",
+      "length_ar": "148 سم"
+    }
+  ]
+}
