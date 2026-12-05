@@ -190,3 +190,6 @@ html[lang='ar'] .lux__btn { font-size: .9rem; }
   .lux__pillars i { margin: 0 .7em; }
   .lux__bottom { margin-top: 36px; }
 }
+
+/* keep the overlapping BM monogram in Arabic too */
+html[lang='ar'] svg text { letter-spacing: -14px !important; }
