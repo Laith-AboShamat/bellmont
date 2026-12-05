@@ -6,7 +6,7 @@ import { InstagramIcon, WhatsAppIcon } from './Icons'
 import { useBag } from '../context/BagContext'
 import { useLang } from '../i18n'
 import { copyText, formatPrice, instagramDmLink, whatsappLink } from '../lib'
-import { canShareFile, downloadFile, makeOrderId, orderMessage } from '../orderFile'
+import { downloadFile, makeOrderId, orderLink, orderMessage } from '../orderFile'
 import { btn, cx, overlay } from '../ui'
 
 const CUSTOMER_KEY = 'bellmont-customer'
@@ -39,10 +39,11 @@ export default function BagDrawer() {
   const off = isAr ? '-100%' : '100%'
 
   const valid = customer.name.trim().length > 1 && customer.phone.replace(/\D/g, '').length >= 7
-  const message = useMemo(
-    () => (orderId ? orderMessage({ orderId, items, total, customer, t, L }) : ''),
-    [orderId, items, total, customer, t, L],
-  )
+  const message = useMemo(() => {
+    if (!orderId || !orderDate) return ''
+    const link = orderLink({ orderId, date: orderDate, lang, items, customer })
+    return orderMessage({ orderId, items, total, customer, link, t, L })
+  }, [orderId, orderDate, lang, items, total, customer, t, L])
 
   const flash = (text) => {
     setToast(text)
@@ -105,24 +106,16 @@ export default function BagDrawer() {
     return () => URL.revokeObjectURL(url)
   }, [file])
 
-  const shareable = canShareFile(file)
-  const ready = valid && file && !busy
+  const ready = valid && !!message
 
-  /** Phones: open the share sheet with the file + text. Desktop: let the link open the chat, and download the file. */
+  /** The links open the Bellmont chat itself (never a share sheet). WhatsApp gets the order typed in; Instagram can't pre-fill, so the order is copied. */
   const send = (channel) => (e) => {
     if (!ready) {
       e.preventDefault()
       return
     }
     copyText(message)
-    if (shareable) {
-      e.preventDefault()
-      navigator.share({ files: [file], text: message, title: `Bellmont — ${orderId}` }).catch(() => {})
-      flash(t('shareHint'))
-      return
-    }
-    downloadFile(file)
-    flash(channel === 'wa' ? t('desktopHintWa') : t('desktopHintIg'))
+    flash(channel === 'wa' ? t('waSent') : t('igSent'))
   }
 
   const set = (k) => (e) => setCustomer((c) => ({ ...c, [k]: e.target.value }))
@@ -263,7 +256,7 @@ export default function BagDrawer() {
                     </div>
                     <button
                       className="grid h-10 w-10 place-items-center text-burgundy transition hover:bg-cream-2 disabled:opacity-35"
-                      disabled={!ready}
+                      disabled={!file || busy}
                       onClick={() => downloadFile(file)}
                       aria-label={t('downloadFile')}
                       title={t('downloadFile')}
@@ -273,6 +266,7 @@ export default function BagDrawer() {
                   </div>
 
                   <span className="mt-1 text-[0.62rem] uppercase tracking-[0.25em] text-muted ar:text-[0.85rem]">{t('sendOn')}</span>
+                  <p className="-mt-1 text-[0.8rem] text-muted">{t('sendDirect')}</p>
                   <a
                     className={cx(btn.wa, 'w-full', !ready && 'pointer-events-none opacity-45')}
                     href={whatsappLink(message)}
@@ -293,11 +287,6 @@ export default function BagDrawer() {
                   >
                     <InstagramIcon /> {t('sendIg')}
                   </a>
-                  {valid && (
-                    <a className="text-center text-[0.78rem] text-muted underline-offset-4 hover:text-burgundy hover:underline" href={whatsappLink(message)} target="_blank" rel="noreferrer">
-                      {t('waTextOnly')}
-                    </a>
-                  )}
 
                   <AnimatePresence>
                     {toast && (

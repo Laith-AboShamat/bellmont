@@ -50,10 +50,14 @@ All interface text in English and Arabic. The language button in the navbar swit
 
 At checkout the customer enters name, phone, city, address and notes. The site builds a branded order image (`src/orderImage.js`) with an order number, the ties, total and details.
 
-- **Phones:** *Send on WhatsApp / Instagram* opens the share sheet with the order file and text attached — the customer picks the Bellmont chat and taps Send.
-- **Desktop:** the file is downloaded and the Bellmont chat opens (WhatsApp with the order text already typed; Instagram with the text copied) — the customer attaches the file and sends.
+The order only ever goes to Bellmont — the customer never picks a recipient:
 
-Websites cannot send messages on a customer's behalf, so the final Send tap is always the customer's.
+- **WhatsApp:** opens the Bellmont chat (`site.json` number) with the full order already typed in. The customer just taps Send.
+- **Instagram:** opens the Bellmont DM and copies the order (Instagram doesn't allow pre-typed messages) — the customer pastes and taps Send.
+
+Every message ends with an **order file link** (`/order#…`). The whole order is packed into the link itself (no server needed; the part after `#` is never sent to any server). Opening it shows the branded order file with a *Download* button — so Bellmont gets the file straight from the chat.
+
+Websites cannot press Send for the customer, so that final tap is always theirs.
 
 ## Hosting
 
