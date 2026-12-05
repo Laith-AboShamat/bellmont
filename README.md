@@ -39,6 +39,22 @@ WhatsApp number (international format, digits only), Instagram handle and curren
 
 All interface text in English and Arabic. The language button in the navbar switches the whole site (including the right-to-left layout) and remembers the choice.
 
+## Styling — Tailwind CSS v4
+
+- Brand colours, fonts, easings and animations are theme tokens in `src/index.css` (`@theme`), e.g. `bg-burgundy`, `text-gold-light`, `font-serif`.
+- Shared class recipes (buttons, section titles, container) live in `src/ui.jsx`.
+- `ar:` is a custom variant for Arabic-only styles; `rtl:` and logical utilities (`ps-`, `start-`, `end-`) handle the right-to-left layout.
+- The opening curtain is a WebGL velvet shader in `src/components/curtainShader.js`.
+
+## Orders
+
+At checkout the customer enters name, phone, city, address and notes. The site builds a branded order image (`src/orderImage.js`) with an order number, the ties, total and details.
+
+- **Phones:** *Send on WhatsApp / Instagram* opens the share sheet with the order file and text attached — the customer picks the Bellmont chat and taps Send.
+- **Desktop:** the file is downloaded and the Bellmont chat opens (WhatsApp with the order text already typed; Instagram with the text copied) — the customer attaches the file and sends.
+
+Websites cannot send messages on a customer's behalf, so the final Send tap is always the customer's.
+
 ## Hosting
 
 Works on Netlify (`public/_redirects`) and Vercel (`vercel.json`) out of the box.

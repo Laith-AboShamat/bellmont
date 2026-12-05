@@ -7,6 +7,7 @@ import { WhatsAppIcon } from './Icons'
 import { findCollection, formatPrice, tieOrderLine, whatsappLink } from '../lib'
 import { useBag } from '../context/BagContext'
 import { useLang } from '../i18n'
+import { Specs, btn, cx, eyebrow, linkUnderline, overlay } from '../ui'
 
 export default function QuickView({ tie, onClose }) {
   const { add } = useBag()
@@ -26,9 +27,9 @@ export default function QuickView({ tie, onClose }) {
   return (
     <AnimatePresence>
       {tie && (
-        <motion.div className="overlay" onClick={onClose} initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }}>
+        <motion.div className={cx(overlay, 'grid place-items-center p-4')} onClick={onClose} initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }}>
           <motion.div
-            className="quickview"
+            className="relative grid max-h-[calc(100svh-32px)] w-[min(940px,100%)] overflow-auto bg-paper lg:grid-cols-[1fr_1.1fr]"
             onClick={(e) => e.stopPropagation()}
             initial={{ opacity: 0, y: 60, scale: 0.96 }}
             animate={{ opacity: 1, y: 0, scale: 1 }}
@@ -38,40 +39,37 @@ export default function QuickView({ tie, onClose }) {
             aria-modal="true"
             aria-label={L(tie, 'name')}
           >
-            <button className="quickview__close" onClick={onClose} aria-label={t('close')}>
+            <button className="absolute end-3.5 top-3.5 z-2 grid h-10 w-10 place-items-center" onClick={onClose} aria-label={t('close')}>
               <X size={22} strokeWidth={1.3} />
             </button>
-            <div className="quickview__media">
-              <TieVisual tie={tie} alt={L(tie, 'name')} />
+            <div className="grid min-h-[300px] place-items-center bg-linear-160 from-cream to-cream-2 p-10 lg:min-h-[420px]">
+              <TieVisual tie={tie} alt={L(tie, 'name')} artClass="h-[300px] max-h-[60vh] w-auto lg:h-[440px]" />
             </div>
-            <div className="quickview__body">
-              <span className="eyebrow eyebrow--dark">{L(findCollection(tie.collection), 'name')}</span>
-              <h2>{L(tie, 'name')}</h2>
-              <div className="quickview__price">
-                {tie.compareAt && <s>{formatPrice(tie.compareAt)}</s>}
+            <div className="flex flex-col items-start gap-3.5 px-6 py-[30px] lg:px-10 lg:py-12">
+              <span className={cx(eyebrow, 'text-gold-deep')}>{L(findCollection(tie.collection), 'name')}</span>
+              <h2 className="font-serif text-[2.4rem] font-normal leading-[1.05] text-burgundy-deep ar:leading-[1.3]">{L(tie, 'name')}</h2>
+              <div className="flex gap-3 text-[1.2rem] text-burgundy">
+                {tie.compareAt && <s className="text-muted">{formatPrice(tie.compareAt)}</s>}
                 {formatPrice(tie.price)}
               </div>
-              <p>{L(tie, 'description')}</p>
-              <dl className="specs">
-                <div><dt>{t('material')}</dt><dd>{L(tie, 'material')}</dd></div>
-                <div><dt>{t('width')}</dt><dd>{L(tie, 'width')}</dd></div>
-                <div><dt>{t('length')}</dt><dd>{L(tie, 'length')}</dd></div>
-                <div><dt>{t('ref')}</dt><dd>{tie.id}</dd></div>
-              </dl>
-              <div className="quickview__ctas">
-                <button className="btn btn--burgundy" disabled={!tie.inStock} onClick={() => { add(tie.slug); onClose() }}>
+              <p className="text-muted">{L(tie, 'description')}</p>
+              <Specs
+                items={[
+                  [t('material'), L(tie, 'material')],
+                  [t('width'), L(tie, 'width')],
+                  [t('length'), L(tie, 'length')],
+                  [t('ref'), tie.id],
+                ]}
+              />
+              <div className="my-1.5 flex flex-wrap gap-2.5">
+                <button className={btn.burgundy} disabled={!tie.inStock} onClick={() => { add(tie.slug); onClose() }}>
                   {tie.inStock ? t('addToOrder') : t('soldOut')}
                 </button>
-                <a
-                  className="btn btn--outline"
-                  href={whatsappLink(`${t('orderIntro')}\n${tieOrderLine(tie, 1, L)}`)}
-                  target="_blank"
-                  rel="noreferrer"
-                >
+                <a className={btn.outline} href={whatsappLink(`${t('orderIntro')}\n${tieOrderLine(tie, 1, L)}`)} target="_blank" rel="noreferrer">
                   <WhatsAppIcon /> {t('orderNow')}
                 </a>
               </div>
-              <Link to={`/tie/${tie.slug}`} className="link-underline" onClick={onClose}>
+              <Link to={`/tie/${tie.slug}`} className={linkUnderline} onClick={onClose}>
                 {t('viewDetails')}
               </Link>
             </div>

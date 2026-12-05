@@ -16,7 +16,7 @@ export default function TieArt({ base = '#6b1424', accent = '#8a2233', pattern =
   const knot = 'M78 30 Q100 22 122 30 L114 92 Q100 98 86 92 Z'
 
   return (
-    <svg viewBox="0 0 200 520" className={className} style={style} aria-hidden="true">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 520" className={className} style={style} aria-hidden="true">
       <defs>
         {patternDef(pattern, p, base, accent)}
         <linearGradient id={shade} x1="0" x2="1" y1="0" y2="0">

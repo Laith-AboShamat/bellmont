@@ -9,6 +9,7 @@ import { InstagramIcon, WhatsAppIcon } from '../components/Icons'
 import { findCollection, findColor, findTie, formatPrice, instagramDmLink, tieOrderLine, ties, whatsappLink } from '../lib'
 import { useBag } from '../context/BagContext'
 import { useLang } from '../i18n'
+import { Specs, btn, container, cx, eyebrow, sectionTitle } from '../ui'
 
 export default function ProductPage() {
   const { slug } = useParams()
@@ -26,9 +27,11 @@ export default function ProductPage() {
 
   if (!tie) {
     return (
-      <div className="product product--missing container">
-        <h1 className="section-title">{t('notFound')}</h1>
-        <Link to="/" className="btn btn--outline">{t('back')}</Link>
+      <div className={cx(container, 'flex min-h-[80vh] flex-col items-center justify-center gap-5 pt-[130px] text-center')}>
+        <h1 className={sectionTitle}>{t('notFound')}</h1>
+        <Link to="/" className={btn.outline}>
+          {t('back')}
+        </Link>
       </div>
     )
   }
@@ -40,83 +43,104 @@ export default function ProductPage() {
   const name = L(tie, 'name')
 
   return (
-    <main className="product">
-      <div className="container">
-        <Link to="/" state={{ scrollTo: 'catalog' }} className="back">
-          <ArrowLeft size={16} strokeWidth={1.3} className="flip-rtl" /> {t('back')}
+    <main className="min-h-[80vh] pb-[100px] pt-[130px]">
+      <div className={container}>
+        <Link
+          to="/"
+          state={{ scrollTo: 'catalog' }}
+          className="mb-[30px] inline-flex items-center gap-2 text-[0.7rem] uppercase tracking-[0.25em] text-muted transition-colors hover:text-burgundy ar:text-[0.85rem]"
+        >
+          <ArrowLeft size={16} strokeWidth={1.3} className="rtl:-scale-x-100" /> {t('back')}
         </Link>
 
-        <div className="product__grid">
-          <div className="product__gallery">
-            <div className="product__stage">
+        <div className="grid items-start gap-11 lg:grid-cols-2 lg:gap-[70px]">
+          <div className="lg:sticky lg:top-[100px]">
+            <div className="relative aspect-[4/5] overflow-hidden bg-[radial-gradient(circle_at_50%_35%,#fff,var(--color-cream)_50%,var(--color-cream-2))]">
               <AnimatePresence mode="wait">
                 <motion.div
                   key={slug + img}
-                  className="product__visual"
+                  className="absolute inset-0 grid place-items-center"
                   initial={{ opacity: 0, y: -60, rotate: -6 }}
                   animate={{ opacity: 1, y: 0, rotate: 0 }}
                   exit={{ opacity: 0, y: 40 }}
                   transition={{ duration: 0.9, ease: [0.22, 1, 0.36, 1] }}
                 >
-                  <TieVisual tie={tie} index={img} alt={name} />
+                  <TieVisual tie={tie} index={img} alt={name} artClass="h-[88%] w-auto" />
                 </motion.div>
               </AnimatePresence>
             </div>
             {gallery.length > 1 && (
-              <div className="product__thumbs">
+              <div className="mt-3 flex gap-2.5">
                 {gallery.map((_, i) => (
-                  <button key={i} className={img === i ? 'is-active' : ''} onClick={() => setImg(i)}>
-                    <TieVisual tie={tie} index={i} alt={`${name} ${i + 1}`} />
+                  <button
+                    key={i}
+                    className={cx('grid aspect-[3/4] w-[74px] place-items-center overflow-hidden border bg-cream', img === i ? 'border-burgundy' : 'border-transparent')}
+                    onClick={() => setImg(i)}
+                  >
+                    <TieVisual tie={tie} index={i} alt={`${name} ${i + 1}`} artClass="h-[85%] w-auto" />
                   </button>
                 ))}
               </div>
             )}
           </div>
 
-          <motion.div className="product__info" initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.9, delay: 0.15 }}>
-            <span className="eyebrow eyebrow--dark">{L(collection, 'name')}</span>
-            <h1>{name}</h1>
-            <div className="product__price">
-              {tie.compareAt && <s>{formatPrice(tie.compareAt)}</s>}
+          <motion.div initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.9, delay: 0.15 }}>
+            <span className={cx(eyebrow, 'text-gold-deep')}>{L(collection, 'name')}</span>
+            <h1 className="mb-3.5 mt-3 font-serif text-[clamp(2.4rem,4.5vw,3.8rem)] font-normal leading-[1.02] text-burgundy-deep ar:leading-[1.3]">{name}</h1>
+            <div className="mb-5 flex gap-3.5 text-[1.4rem] text-burgundy">
+              {tie.compareAt && <s className="text-muted">{formatPrice(tie.compareAt)}</s>}
               {formatPrice(tie.price)}
             </div>
-            <p className="product__desc">{L(tie, 'description')}</p>
+            <p className="mb-6 text-[1.1rem] text-muted">{L(tie, 'description')}</p>
 
-            <dl className="specs specs--large">
-              <div><dt>{t('material')}</dt><dd>{L(tie, 'material')}</dd></div>
-              <div><dt>{t('colour')}</dt><dd><i className="dot" style={{ background: color?.hex }} />{L(color, 'name')}</dd></div>
-              <div><dt>{t('pattern')}</dt><dd>{t('patterns')[tie.pattern]}</dd></div>
-              <div><dt>{t('width')}</dt><dd>{L(tie, 'width')}</dd></div>
-              <div><dt>{t('length')}</dt><dd>{L(tie, 'length')}</dd></div>
-              <div><dt>{t('reference')}</dt><dd>{tie.id}</dd></div>
-            </dl>
+            <Specs
+              large
+              items={[
+                [t('material'), L(tie, 'material')],
+                [t('colour'), <><i className="inline-block h-3 w-3 rounded-full shadow-[0_0_0_1px_var(--color-line)]" style={{ background: color?.hex }} />{L(color, 'name')}</>],
+                [t('pattern'), t('patterns')[tie.pattern]],
+                [t('width'), L(tie, 'width')],
+                [t('length'), L(tie, 'length')],
+                [t('reference'), tie.id],
+              ]}
+            />
 
-            <div className="product__stock">
-              {tie.inStock ? (<><Check size={15} /> {t('inStockMsg')}</>) : t('soldOutMsg')}
+            <div className="my-[22px] flex items-center gap-2 text-[0.85rem] text-[#3c6e4a]">
+              {tie.inStock ? (
+                <>
+                  <Check size={15} /> {t('inStockMsg')}
+                </>
+              ) : (
+                t('soldOutMsg')
+              )}
             </div>
 
-            <div className="product__ctas">
-              <button className="btn btn--burgundy" disabled={!tie.inStock} onClick={() => add(tie.slug)}>
+            <div className="flex flex-wrap gap-2.5">
+              <button className={btn.burgundy} disabled={!tie.inStock} onClick={() => add(tie.slug)}>
                 {t('addToOrder')}
               </button>
-              <a className="btn btn--outline" href={whatsappLink(`${t('orderIntro')}\n${tieOrderLine(tie, 1, L)}`)} target="_blank" rel="noreferrer">
+              <a className={btn.outline} href={whatsappLink(`${t('orderIntro')}\n${tieOrderLine(tie, 1, L)}`)} target="_blank" rel="noreferrer">
                 <WhatsAppIcon /> {t('orderWhatsapp')}
               </a>
-              <a className="btn btn--ghost-dark" href={instagramDmLink()} target="_blank" rel="noreferrer">
+              <a className={btn.ghostDark} href={instagramDmLink()} target="_blank" rel="noreferrer">
                 <InstagramIcon /> {t('askInstagram')}
               </a>
             </div>
 
-            <ul className="product__perks">
-              {t('perks').map((p) => <li key={p}>{p}</li>)}
+            <ul className="mt-[30px] flex flex-col gap-2.5">
+              {t('perks').map((p) => (
+                <li key={p} className="relative ps-[26px] text-muted before:absolute before:start-0 before:top-[3px] before:text-[0.8rem] before:text-gold before:content-['✦']">
+                  {p}
+                </li>
+              ))}
             </ul>
           </motion.div>
         </div>
 
         {related.length > 0 && (
-          <section className="related">
-            <h2 className="section-title">{t('related')}</h2>
-            <div className="grid">
+          <section className="mt-[120px]">
+            <h2 className={cx(sectionTitle, 'mb-11 text-center')}>{t('related')}</h2>
+            <div className="grid grid-cols-2 gap-x-3.5 gap-y-8 md:grid-cols-3 md:gap-x-[26px] md:gap-y-11 xl:grid-cols-4">
               {related.map((x, i) => (
                 <TieCard key={x.slug} tie={x} index={i} onQuickView={setQuick} />
               ))}

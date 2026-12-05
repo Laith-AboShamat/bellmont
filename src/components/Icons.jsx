@@ -1,5 +1,5 @@
 export const Monogram = ({ size = 48, className = '', color = 'currentColor' }) => (
-  <svg viewBox="0 0 100 100" width={size} height={size} className={className} aria-hidden="true">
+  <svg viewBox="0 0 100 100" width={size} height={size} className={`latin ${className}`} aria-hidden="true">
     <text
       x="50"
       y="68"

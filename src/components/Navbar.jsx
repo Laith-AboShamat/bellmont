@@ -5,6 +5,7 @@ import { Globe, Menu, ShoppingBag, X } from 'lucide-react'
 import { useBag } from '../context/BagContext'
 import { useLang } from '../i18n'
 import { site } from '../lib'
+import { container, cx } from '../ui'
 
 const links = [
   { key: 'navCollection', hash: 'catalog' },
@@ -13,11 +14,33 @@ const links = [
   { key: 'navContact', hash: 'contact' },
 ]
 
+const navLink =
+  'relative py-1.5 text-[0.7rem] uppercase tracking-[0.28em] opacity-85 transition-opacity hover:opacity-100 ar:text-[0.9rem] after:absolute after:bottom-0 after:start-0 after:h-px after:w-full after:origin-right after:scale-x-0 after:bg-gold after:transition-transform after:duration-400 after:ease-lux hover:after:origin-left hover:after:scale-x-100'
+
+function LangButton({ menu = false }) {
+  const { t, toggle, isAr } = useLang()
+  return (
+    <button
+      onClick={toggle}
+      aria-label={isAr ? 'Switch to English' : 'التبديل إلى العربية'}
+      className={cx(
+        'inline-flex items-center gap-[7px] rounded-full text-gold-light transition hover:bg-gold-light/10',
+        menu
+          ? 'mt-[18px] border border-gold-light/35 px-[22px] py-2.5 text-base'
+          : 'p-2 text-[0.78rem] lg:border lg:border-gold-light/35 lg:px-3 lg:py-[7px] lg:hover:border-gold-light',
+      )}
+    >
+      <Globe size={15} strokeWidth={1.4} />
+      <span className={cx(menu ? '' : 'hidden lg:inline', !isAr && 'font-[Tajawal] text-[0.9rem]')}>{t('langSwitch')}</span>
+    </button>
+  )
+}
+
 export default function Navbar() {
   const [scrolled, setScrolled] = useState(false)
   const [menu, setMenu] = useState(false)
   const { count, setOpen } = useBag()
-  const { t, toggle, isAr } = useLang()
+  const { t } = useLang()
   const location = useLocation()
   const navigate = useNavigate()
 
@@ -30,48 +53,62 @@ export default function Navbar() {
 
   const go = (hash) => {
     setMenu(false)
-    if (location.pathname !== '/') {
-      navigate('/', { state: { scrollTo: hash } })
-    } else {
-      document.getElementById(hash)?.scrollIntoView({ behavior: 'smooth' })
-    }
+    if (location.pathname !== '/') navigate('/', { state: { scrollTo: hash } })
+    else document.getElementById(hash)?.scrollIntoView({ behavior: 'smooth' })
   }
 
-  const LangBtn = ({ className = '' }) => (
-    <button className={`lang-btn ${isAr ? '' : 'lang-btn--ar'} ${className}`} onClick={toggle} aria-label={isAr ? 'Switch to English' : 'التبديل إلى العربية'}>
-      <Globe size={15} strokeWidth={1.4} />
-      <span>{t('langSwitch')}</span>
-    </button>
-  )
+  const solid = scrolled || location.pathname !== '/'
 
   return (
     <>
-      <header className={`nav ${scrolled || location.pathname !== '/' ? 'nav--solid' : ''}`}>
-        <div className="nav__inner">
-          <button className="nav__icon nav__burger" onClick={() => setMenu(true)} aria-label={t('openMenu')}>
+      <header
+        className={cx(
+          'fixed inset-x-0 top-0 z-100 text-cream transition-all duration-500 ease-lux',
+          solid ? 'bg-burgundy-night/92 py-3 shadow-[0_10px_40px_rgba(0,0,0,0.18)] backdrop-blur-md' : 'py-[22px]',
+        )}
+      >
+        <div className={cx(container, 'grid grid-cols-[1fr_auto_1fr] items-center gap-4')}>
+          <button
+            className="grid h-[42px] w-[42px] place-items-center justify-self-start lg:hidden"
+            onClick={() => setMenu(true)}
+            aria-label={t('openMenu')}
+          >
             <Menu size={22} strokeWidth={1.4} />
           </button>
-          <nav className="nav__links">
+          <nav className="hidden gap-[22px] lg:flex xl:gap-[34px]">
             {links.slice(0, 2).map((l) => (
-              <button key={l.hash} onClick={() => go(l.hash)}>{t(l.key)}</button>
+              <button key={l.hash} className={navLink} onClick={() => go(l.hash)}>
+                {t(l.key)}
+              </button>
             ))}
           </nav>
-          <Link to="/" className="nav__logo" onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}>
-            <span className="nav__brand">{site.brand.toUpperCase()}</span>
-            <span className="nav__sub">{t('subtitle')}</span>
+
+          <Link to="/" className="flex flex-col items-center leading-none" onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}>
+            <span className="latin ps-[0.22em] font-caps text-[1.45rem] tracking-[0.22em] text-gold-light">{site.brand.toUpperCase()}</span>
+            <span className="mt-1.5 ps-[0.55em] text-[0.52rem] uppercase tracking-[0.55em] opacity-70 ar:text-[0.7rem]">{t('subtitle')}</span>
           </Link>
-          <nav className="nav__links nav__links--right">
+
+          <nav className="hidden justify-end gap-[22px] pe-[150px] lg:flex xl:gap-[34px] xl:pe-[170px]">
             {links.slice(2).map((l) => (
-              <button key={l.hash} onClick={() => go(l.hash)}>{t(l.key)}</button>
+              <button key={l.hash} className={navLink} onClick={() => go(l.hash)}>
+                {t(l.key)}
+              </button>
             ))}
           </nav>
-          <div className="nav__end">
-            <LangBtn className="nav__lang" />
-            <button className="nav__icon nav__bag" onClick={() => setOpen(true)} aria-label={t('openBag')}>
+
+          <div className="flex items-center justify-self-end lg:absolute lg:end-[max(16px,calc((100%-1240px)/2))] lg:gap-1.5">
+            <LangButton />
+            <button className="relative grid h-[42px] w-[42px] place-items-center" onClick={() => setOpen(true)} aria-label={t('openBag')}>
               <ShoppingBag size={21} strokeWidth={1.4} />
               <AnimatePresence>
                 {count > 0 && (
-                  <motion.span key={count} className="nav__count" initial={{ scale: 0 }} animate={{ scale: 1 }} exit={{ scale: 0 }}>
+                  <motion.span
+                    key={count}
+                    className="absolute end-0.5 top-1 grid h-[18px] min-w-[18px] place-items-center rounded-full bg-gold px-[5px] text-[0.66rem] font-medium text-burgundy-night"
+                    initial={{ scale: 0 }}
+                    animate={{ scale: 1 }}
+                    exit={{ scale: 0 }}
+                  >
                     {count}
                   </motion.span>
                 )}
@@ -84,18 +121,23 @@ export default function Navbar() {
       <AnimatePresence>
         {menu && (
           <motion.div
-            className="mobile-menu"
+            className="fixed inset-0 z-200 flex flex-col items-center justify-center gap-[22px] bg-burgundy-night"
             initial={{ clipPath: 'inset(0 0 100% 0)' }}
             animate={{ clipPath: 'inset(0 0 0% 0)' }}
             exit={{ clipPath: 'inset(0 0 100% 0)' }}
             transition={{ duration: 0.6, ease: [0.76, 0, 0.24, 1] }}
           >
-            <button className="nav__icon mobile-menu__close" onClick={() => setMenu(false)} aria-label={t('closeMenu')}>
+            <button
+              className="absolute start-4 top-5 grid h-[42px] w-[42px] place-items-center text-cream"
+              onClick={() => setMenu(false)}
+              aria-label={t('closeMenu')}
+            >
               <X size={26} strokeWidth={1.3} />
             </button>
             {links.map((l, i) => (
               <motion.button
                 key={l.hash}
+                className="font-serif text-[2.2rem] text-cream"
                 onClick={() => go(l.hash)}
                 initial={{ opacity: 0, y: 30 }}
                 animate={{ opacity: 1, y: 0 }}
@@ -105,7 +147,7 @@ export default function Navbar() {
               </motion.button>
             ))}
             <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.7 }}>
-              <LangBtn className="lang-btn--menu" />
+              <LangButton menu />
             </motion.div>
           </motion.div>
         )}

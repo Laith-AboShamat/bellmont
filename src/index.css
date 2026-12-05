@@ -1,0 +1,84 @@
+@import 'tailwindcss';
+
+/* `ar:` variant — applies when the site is in Arabic */
+@custom-variant ar (&:where([lang='ar'], [lang='ar'] *));
+
+@theme {
+  --color-burgundy: #6b1424;
+  --color-burgundy-deep: #4a0c18;
+  --color-burgundy-night: #2a0a10;
+  --color-ink: #1a0d10;
+  --color-cream: #f7f0e6;
+  --color-cream-2: #efe5d6;
+  --color-paper: #fbf7f1;
+  --color-gold: #c9a27a;
+  --color-gold-light: #e6cfa6;
+  --color-gold-deep: #9c7748;
+  --color-muted: #7d6a66;
+  --color-line: rgb(74 12 24 / 0.14);
+  --color-wa: #25d366;
+
+  --font-serif: 'Cormorant Garamond', Georgia, serif;
+  --font-caps: 'Cinzel', 'Cormorant Garamond', serif;
+  --font-sans: 'Jost', system-ui, sans-serif;
+
+  --ease-lux: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-drape: cubic-bezier(0.76, 0, 0.24, 1);
+
+  --animate-marquee: marquee 50s linear infinite;
+  --animate-shimmer: shimmer 7s ease-in-out infinite;
+  --animate-wa-pulse: wa-pulse 2.4s ease-out infinite;
+  --animate-drop: drop 2.2s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+
+  @keyframes marquee {
+    to { transform: translateX(-50%); }
+  }
+  @keyframes shimmer {
+    0% { background-position: 100% 0; }
+    45%, 100% { background-position: 0% 0; }
+  }
+  @keyframes wa-pulse {
+    0% { transform: scale(1); opacity: 0.55; }
+    100% { transform: scale(1.7); opacity: 0; }
+  }
+  @keyframes drop {
+    0% { transform: translateY(-100%); }
+    100% { transform: translateY(260%); }
+  }
+}
+
+@utility bg-grain {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.9' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+@utility no-scrollbar {
+  scrollbar-width: none;
+  &::-webkit-scrollbar { display: none; }
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+  html[lang='ar'] {
+    --font-serif: 'Amiri', 'Cormorant Garamond', serif;
+    --font-sans: 'Tajawal', 'Jost', system-ui, sans-serif;
+  }
+  body {
+    @apply bg-paper text-ink font-sans font-light leading-relaxed antialiased overflow-x-hidden;
+  }
+  html[lang='ar'] body { font-weight: 400; }
+  /* letter-spacing breaks Arabic letter joining; `.latin` keeps it for the BELLMONT wordmark */
+  html[lang='ar'] :where(body *):not(.latin, .latin *) { letter-spacing: 0 !important; }
+  button:not(:disabled), [role='button'] { cursor: pointer; }
+  ::selection { background: var(--color-burgundy); color: var(--color-cream); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
