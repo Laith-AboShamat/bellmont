@@ -2,6 +2,7 @@ import { motion } from 'framer-motion'
 import { Link } from 'react-router-dom'
 import { Eye, Plus } from 'lucide-react'
 import TieVisual from './TieVisual'
+import HeartButton from './HeartButton'
 import { findCollection, formatPrice } from '../lib'
 import { useBag } from '../context/BagContext'
 import { useLang } from '../i18n'
@@ -13,7 +14,7 @@ const actionBtn =
 export default function TieCard({ tie, onQuickView, index = 0 }) {
   const { add } = useBag()
   const { t, L } = useLang()
-  const tag = !tie.inStock ? 'soldout' : tie.tags?.[0]
+  const tag = tie.tags?.[0]
   const name = L(tie, 'name')
 
   return (
@@ -31,9 +32,10 @@ export default function TieCard({ tie, onQuickView, index = 0 }) {
             {t('tags')[tag] ?? tag}
           </span>
         )}
+        <HeartButton slug={tie.slug} className="absolute end-2.5 top-2.5 z-3 md:end-3 md:top-3" />
         <Link
           to={`/tie/${tie.slug}`}
-          className={cx('absolute inset-0 grid place-items-center', !tie.inStock && 'opacity-55 grayscale-[0.4]')}
+          className="absolute inset-0 grid place-items-center"
           aria-label={name}
         >
           <TieVisual
@@ -47,7 +49,7 @@ export default function TieCard({ tie, onQuickView, index = 0 }) {
           <button className={actionBtn} onClick={() => onQuickView(tie)} aria-label={`${t('quickView')} — ${name}`}>
             <Eye size={16} strokeWidth={1.4} className="hidden md:block" /> {t('quickView')}
           </button>
-          <button className={actionBtn} onClick={() => add(tie.slug)} disabled={!tie.inStock} aria-label={`${t('add')} — ${name}`}>
+          <button className={actionBtn} onClick={() => add(tie.slug)} aria-label={`${t('add')} — ${name}`}>
             <Plus size={16} strokeWidth={1.4} className="hidden md:block" /> {t('add')}
           </button>
         </div>

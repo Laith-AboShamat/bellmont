@@ -1,0 +1,136 @@
+{
+  "knots": [
+    {
+      "id": "four-in-hand",
+      "name": "Four-in-Hand",
+      "name_ar": "عقدة فور إن هاند",
+      "level": 1,
+      "time": "30 sec",
+      "time_ar": "٣٠ ثانية",
+      "occasion": "Everyday, office, smart-casual",
+      "occasion_ar": "يومياً، العمل، الإطلالة شبه الرسمية",
+      "collar": "Narrow, button-down and point collars",
+      "collar_ar": "الياقات الضيقة وذات الأزرار والمدببة",
+      "description": "The classic. Slim, slightly asymmetric and effortless — the knot every man should know first.",
+      "description_ar": "العقدة الكلاسيكية. نحيفة وغير متماثلة قليلاً وسهلة — أول عقدة يجب أن يتعلمها كل رجل.",
+      "video": "",
+      "steps": [
+        "Drape the tie around your neck, wide end on your right, hanging about 30 cm lower than the narrow end.",
+        "Cross the wide end over the front of the narrow end.",
+        "Bring the wide end underneath the narrow end, back to the right.",
+        "Cross it over the front again, to the left.",
+        "Bring the wide end up through the neck loop from underneath.",
+        "Pass it down through the front knot, hold the narrow end and slide the knot up to the collar."
+      ],
+      "steps_ar": [
+        "ضع ربطة العنق حول رقبتك، الطرف العريض على يمينك وأطول من الطرف الرفيع بحوالي ٣٠ سم.",
+        "مرّر الطرف العريض فوق الطرف الرفيع من الأمام.",
+        "أعِد الطرف العريض من تحت الطرف الرفيع إلى جهة اليمين.",
+        "مرّره من الأمام مرة أخرى إلى جهة اليسار.",
+        "اسحب الطرف العريض إلى الأعلى عبر حلقة الرقبة من الأسفل.",
+        "أدخله إلى الأسفل عبر العقدة الأمامية، ثم أمسك الطرف الرفيع واسحب العقدة حتى الياقة."
+      ]
+    },
+    {
+      "id": "half-windsor",
+      "name": "Half Windsor",
+      "name_ar": "عقدة نصف وندسور",
+      "level": 2,
+      "time": "1 min",
+      "time_ar": "دقيقة",
+      "occasion": "Business, meetings, interviews",
+      "occasion_ar": "الأعمال، الاجتماعات، المقابلات",
+      "collar": "Standard and medium-spread collars",
+      "collar_ar": "الياقات العادية ومتوسطة الانفراج",
+      "description": "Neat, triangular and medium in size. The most versatile knot for a suit.",
+      "description_ar": "مرتبة ومثلثة الشكل ومتوسطة الحجم. أكثر عقدة متعددة الاستخدامات مع البدلة.",
+      "video": "",
+      "steps": [
+        "Wide end on your right, hanging about 30 cm lower than the narrow end.",
+        "Cross the wide end over the narrow end, then wrap it back underneath.",
+        "Bring it up and pull it down through the neck loop.",
+        "Bring the wide end around the front, crossing from left to right.",
+        "Bring it up through the neck loop once more.",
+        "Pass it down through the front knot and tighten gently."
+      ],
+      "steps_ar": [
+        "الطرف العريض على يمينك وأطول من الرفيع بحوالي ٣٠ سم.",
+        "مرّر الطرف العريض فوق الرفيع، ثم لفّه من تحته.",
+        "اسحبه إلى الأعلى ثم إلى الأسفل عبر حلقة الرقبة.",
+        "لفّ الطرف العريض من الأمام من اليسار إلى اليمين.",
+        "اسحبه إلى الأعلى عبر حلقة الرقبة مرة أخرى.",
+        "أدخله إلى الأسفل عبر العقدة الأمامية وشدّها بلطف."
+      ]
+    },
+    {
+      "id": "windsor",
+      "name": "Full Windsor",
+      "name_ar": "عقدة وندسور الكاملة",
+      "level": 3,
+      "time": "2 min",
+      "time_ar": "دقيقتان",
+      "occasion": "Weddings, ceremonies, formal evenings",
+      "occasion_ar": "الأعراس، المناسبات الرسمية، السهرات",
+      "collar": "Wide-spread and cutaway collars",
+      "collar_ar": "الياقات واسعة الانفراج",
+      "description": "Wide, symmetrical and commanding — the knot for the moments that matter.",
+      "description_ar": "عريضة ومتماثلة وفخمة — عقدة اللحظات المهمة.",
+      "video": "",
+      "steps": [
+        "Wide end on your right, hanging about 35 cm lower than the narrow end.",
+        "Cross the wide end over the narrow end, bring it up through the neck loop and down to the left.",
+        "Take the wide end behind the narrow end, over to the right.",
+        "Bring it up and down through the neck loop on the right side.",
+        "Cross it over the front, from right to left.",
+        "Bring it up through the neck loop from underneath.",
+        "Pass it down through the front knot, then tighten and centre it."
+      ],
+      "steps_ar": [
+        "الطرف العريض على يمينك وأطول من الرفيع بحوالي ٣٥ سم.",
+        "مرّر العريض فوق الرفيع، ثم اسحبه للأعلى عبر حلقة الرقبة ونزولاً إلى اليسار.",
+        "مرّر الطرف العريض خلف الرفيع إلى جهة اليمين.",
+        "اسحبه للأعلى ثم للأسفل عبر حلقة الرقبة من الجهة اليمنى.",
+        "مرّره من الأمام من اليمين إلى اليسار.",
+        "اسحبه للأعلى عبر حلقة الرقبة من الأسفل.",
+        "أدخله للأسفل عبر العقدة الأمامية، ثم شدّها واجعلها في المنتصف."
+      ]
+    },
+    {
+      "id": "pratt",
+      "name": "Pratt",
+      "name_ar": "عقدة برات",
+      "level": 2,
+      "time": "1 min",
+      "time_ar": "دقيقة",
+      "occasion": "Office, dinners, any occasion",
+      "occasion_ar": "العمل، العشاء، أي مناسبة",
+      "collar": "Standard and point collars",
+      "collar_ar": "الياقات العادية والمدببة",
+      "description": "Symmetrical like a Windsor, but slimmer. Starts with the seam facing out.",
+      "description_ar": "متماثلة مثل الوندسور لكنها أنحف. تبدأ والدرزة الخلفية للخارج.",
+      "video": "",
+      "steps": [
+        "Drape the tie with the seam facing out, wide end on your right and a little lower than the narrow end.",
+        "Cross the wide end underneath the narrow end, to the left.",
+        "Bring it up and down through the neck loop, then pull it snug.",
+        "Cross the wide end over the front, to the right.",
+        "Bring it up through the neck loop from underneath.",
+        "Pass it down through the front knot and tighten."
+      ],
+      "steps_ar": [
+        "ضع الربطة والدرزة للخارج، الطرف العريض على يمينك وأطول قليلاً من الرفيع.",
+        "مرّر الطرف العريض من تحت الرفيع إلى اليسار.",
+        "اسحبه للأعلى ثم للأسفل عبر حلقة الرقبة وشدّه.",
+        "مرّر الطرف العريض من الأمام إلى اليمين.",
+        "اسحبه للأعلى عبر حلقة الرقبة من الأسفل.",
+        "أدخله للأسفل عبر العقدة الأمامية وشدّها."
+      ]
+    }
+  ],
+  "rules": [
+    { "title": "The right length", "title_ar": "الطول المناسب", "text": "The tip should just touch the top of your belt buckle.", "text_ar": "يجب أن يلامس طرف الربطة أعلى إبزيم الحزام." },
+    { "title": "The dimple", "title_ar": "الغمازة", "text": "Pinch a small fold under the knot as you tighten it — the mark of a well-tied tie.", "text_ar": "اصنع ثنية صغيرة تحت العقدة أثناء شدّها — علامة الربطة المعقودة بإتقان." },
+    { "title": "Knot to collar", "title_ar": "العقدة والياقة", "text": "Wider collar, wider knot. Narrow collars love a Four-in-Hand.", "text_ar": "كلما اتسعت الياقة كبرت العقدة. الياقات الضيقة تناسبها الفور إن هاند." },
+    { "title": "Let it rest", "title_ar": "دعها ترتاح", "text": "Untie it in reverse after wearing and hang or roll it — silk recovers overnight.", "text_ar": "فكّ العقدة بعكس خطواتها بعد الاستخدام وعلّقها أو لفّها — الحرير يستعيد شكله خلال الليل." }
+  ]
+}

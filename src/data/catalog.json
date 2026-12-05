@@ -95,7 +95,6 @@
       "tags": [
         "bestseller"
       ],
-      "inStock": true,
       "name_ar": "غرينادين عنابي",
       "description_ar": "ربطة الدار. نسيج غرينادين منسوج يدوياً بلون بيلمونت العنابي، بملمس يلتقط الضوء من كل زاوية.",
       "material_ar": "حرير توت طبيعي 100%",
@@ -123,7 +122,6 @@
       "tags": [
         "new"
       ],
-      "inStock": true,
       "name_ar": "تويل أوكسبلود",
       "description_ar": "نسيج تويل قطري ناعم بلون الدم الداكن. راقٍ وغني ومتعدد الاستخدامات.",
       "material_ar": "تويل حرير 100%",
@@ -149,7 +147,6 @@
       "description": "A classic regimental stripe in midnight navy, traced with a fine line of antique gold.",
       "images": [],
       "tags": [],
-      "inStock": true,
       "name_ar": "خطوط ملكية كحلي وذهبي",
       "description_ar": "خطوط كلاسيكية بلون كحلي ليلي، تتخللها خطوط رفيعة من الذهب العتيق.",
       "material_ar": "حرير 100%",
@@ -175,7 +172,6 @@
       "description": "Burgundy ground with a cream club stripe — a heritage piece made for the boardroom.",
       "images": [],
       "tags": [],
-      "inStock": true,
       "name_ar": "خطوط النادي العنابية",
       "description_ar": "أرضية عنابية بخط كريمي — قطعة تراثية صُنعت لقاعات الاجتماعات.",
       "material_ar": "حرير 100%",
@@ -203,7 +199,6 @@
       "tags": [
         "new"
       ],
-      "inStock": true,
       "name_ar": "خطوط الغابة",
       "description_ar": "أخضر غابي عميق تعبره خطوط عنابية. الخريف في عقدة واحدة.",
       "material_ar": "حرير وصوف",
@@ -231,7 +226,6 @@
       "tags": [
         "bestseller"
       ],
-      "inStock": true,
       "name_ar": "ساتان أسود",
       "description_ar": "ساتان أسود خالص بلمعة انسيابية. كل ما تحتاجه لأمسية رسمية.",
       "material_ar": "ساتان حرير 100%",
@@ -257,7 +251,6 @@
       "description": "A tonal herringbone jacquard in midnight blue that reveals itself only up close.",
       "images": [],
       "tags": [],
-      "inStock": true,
       "name_ar": "جاكار منتصف الليل",
       "description_ar": "جاكار بنقشة عظم السمكة بلون أزرق ليلي، لا يكشف تفاصيله إلا عن قرب.",
       "material_ar": "جاكار حرير 100%",
@@ -285,7 +278,6 @@
       "tags": [
         "limited"
       ],
-      "inStock": false,
       "name_ar": "النقاط المذهّبة",
       "description_ar": "حرير شبه أسود تتناثر عليه نقاط ذهبية دقيقة. فخامة هادئة.",
       "material_ar": "حرير 100%",
@@ -311,7 +303,6 @@
       "description": "A classic foulard medallion print on burgundy twill, finished by hand.",
       "images": [],
       "tags": [],
-      "inStock": true,
       "name_ar": "فولار النبيذ",
       "description_ar": "نقشة فولار كلاسيكية على تويل عنابي، مُشطّبة يدوياً.",
       "material_ar": "تويل حرير مطبوع",
@@ -337,7 +328,6 @@
       "description": "A soft grey micro check with a matte hand. Made for flannel and tweed.",
       "images": [],
       "tags": [],
-      "inStock": true,
       "name_ar": "مربعات رمادية دقيقة",
       "description_ar": "مربعات رمادية ناعمة بملمس مطفي. صُنعت لتناسب الصوف والتويد.",
       "material_ar": "صوف وحرير",
@@ -365,7 +355,6 @@
       "tags": [
         "new"
       ],
-      "inStock": true,
       "name_ar": "نقاط الريفييرا",
       "description_ar": "أزرق ساحلي بنقاط عاجية — خفيفة ومنعشة ومثالية للصيف.",
       "material_ar": "حرير 100%",
@@ -391,7 +380,6 @@
       "description": "A warm champagne grenadine for weddings and celebrations.",
       "images": [],
       "tags": [],
-      "inStock": true,
       "name_ar": "شامبانيا سادة",
       "description_ar": "غرينادين بلون الشامبانيا الدافئ للأعراس والمناسبات.",
       "material_ar": "حرير توت طبيعي 100%",

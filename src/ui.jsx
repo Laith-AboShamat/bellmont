@@ -30,7 +30,6 @@ export const tagStyles = {
   bestseller: 'bg-burgundy text-cream',
   new: 'bg-ink text-cream',
   limited: 'border border-burgundy text-burgundy',
-  soldout: 'bg-[#8a807c] text-cream',
 }
 
 export function Specs({ items, large = false }) {

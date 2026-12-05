@@ -7,6 +7,8 @@ import { useBag } from '../context/BagContext'
 import { useLang } from '../i18n'
 import { copyText, formatPrice, instagramDmLink, whatsappLink } from '../lib'
 import { downloadFile, makeOrderId, orderLink, orderMessage } from '../orderFile'
+import { saveOrderToSheet } from '../orderSheet'
+import { gaItem, track } from '../analytics'
 import { btn, cx, overlay } from '../ui'
 
 const CUSTOMER_KEY = 'bellmont-customer'
@@ -35,15 +37,17 @@ export default function BagDrawer() {
   const [preview, setPreview] = useState(null)
   const [busy, setBusy] = useState(false)
   const [toast, setToast] = useState(null)
+  const [ig, setIg] = useState(null) // null | 'open' | 'copied' | 'failed'
   const timer = useRef()
   const off = isAr ? '-100%' : '100%'
 
   const valid = customer.name.trim().length > 1 && customer.phone.replace(/\D/g, '').length >= 7
-  const message = useMemo(() => {
-    if (!orderId || !orderDate) return ''
-    const link = orderLink({ orderId, date: orderDate, lang, items, customer })
-    return orderMessage({ orderId, items, total, customer, link, t, L })
-  }, [orderId, orderDate, lang, items, total, customer, t, L])
+  const link = useMemo(
+    () => (orderId && orderDate ? orderLink({ orderId, date: orderDate, lang, items, customer }) : ''),
+    [orderId, orderDate, lang, items, customer],
+  )
+  const message = useMemo(() => (link ? orderMessage({ orderId, items, total, customer, link, t, L }) : ''), [link, orderId, items, total, customer, t, L])
+  const save = (channel) => saveOrderToSheet({ orderId, date: orderDate, lang, items, total, customer, link, channel })
 
   const flash = (text) => {
     setToast(text)
@@ -69,6 +73,7 @@ export default function BagDrawer() {
     setOrderId(makeOrderId())
     setOrderDate(new Date())
     setStep('details')
+    track('begin_checkout', { value: total, currency: 'ILS', items: items.map(({ tie, qty }) => gaItem(tie, qty)) })
   }
 
   // (re)build the order file whenever the order or details change
@@ -109,14 +114,22 @@ export default function BagDrawer() {
   const ready = valid && !!message
 
   /** The links open the Bellmont chat itself (never a share sheet). WhatsApp gets the order typed in; Instagram can't pre-fill, so the order is copied. */
-  const send = (channel) => (e) => {
-    if (!ready) {
-      e.preventDefault()
-      return
-    }
+  const sendWa = (e) => {
+    if (!ready) return e.preventDefault()
     copyText(message)
-    flash(channel === 'wa' ? t('waSent') : t('igSent'))
+    save('WhatsApp')
+    flash(t('waSent'))
   }
+
+  const copyForIg = async () => {
+    save('Instagram')
+    setIg((await copyText(message)) ? 'copied' : 'failed')
+  }
+
+  // a changed order needs copying again
+  useEffect(() => {
+    setIg((s) => (s ? 'open' : s))
+  }, [message])
 
   const set = (k) => (e) => setCustomer((c) => ({ ...c, [k]: e.target.value }))
 
@@ -272,21 +285,58 @@ export default function BagDrawer() {
                     href={whatsappLink(message)}
                     target="_blank"
                     rel="noreferrer"
-                    onClick={send('wa')}
+                    onClick={sendWa}
                     aria-disabled={!ready}
                   >
                     <WhatsAppIcon /> {t('sendWa')}
                   </a>
-                  <a
-                    className={cx(btn.burgundy, 'w-full bg-linear-120 from-[#833ab4] via-[#c13584] to-[#f77737] hover:brightness-95', !ready && 'pointer-events-none opacity-45')}
-                    href={instagramDmLink()}
-                    target="_blank"
-                    rel="noreferrer"
-                    onClick={send('ig')}
-                    aria-disabled={!ready}
+                  <button
+                    className={cx(btn.burgundy, 'w-full bg-linear-120 from-[#833ab4] via-[#c13584] to-[#f77737] hover:brightness-95')}
+                    disabled={!ready}
+                    onClick={() => setIg((s) => (s ? null : 'open'))}
+                    aria-expanded={!!ig}
                   >
                     <InstagramIcon /> {t('sendIg')}
-                  </a>
+                  </button>
+                  <AnimatePresence initial={false}>
+                    {ig && ready && (
+                      <motion.div
+                        className="overflow-hidden"
+                        initial={{ height: 0, opacity: 0 }}
+                        animate={{ height: 'auto', opacity: 1 }}
+                        exit={{ height: 0, opacity: 0 }}
+                      >
+                        <div className="flex flex-col gap-2.5 border border-[#c13584]/30 bg-white p-3.5">
+                          <p className="text-[0.82rem] text-muted">{t('igWhy')}</p>
+                          <button
+                            className={cx(btn.outline, 'w-full justify-start! gap-3 px-4!', ig === 'copied' && 'border-[#2e7d4f]! text-[#2e7d4f]!')}
+                            onClick={copyForIg}
+                          >
+                            <span className="grid h-6 w-6 shrink-0 place-items-center rounded-full border border-current text-[0.7rem]">
+                              {ig === 'copied' ? <Check size={13} /> : '1'}
+                            </span>
+                            {ig === 'copied' ? t('igStep1Done') : t('igStep1')}
+                          </button>
+                          <a
+                            className={cx(btn.outline, 'w-full justify-start! gap-3 px-4!', ig !== 'copied' && 'opacity-50')}
+                            href={instagramDmLink()}
+                            target="_blank"
+                            rel="noreferrer"
+                          >
+                            <span className="grid h-6 w-6 shrink-0 place-items-center rounded-full border border-current text-[0.7rem]">2</span>
+                            <span className="whitespace-normal text-start">{t('igStep2')}</span>
+                          </a>
+                          {ig === 'copied' && <p className="text-[0.8rem] text-ink">{t('igPasteHint')}</p>}
+                          {ig === 'failed' && (
+                            <>
+                              <p className="text-[0.8rem] text-burgundy">{t('igManual')}</p>
+                              <textarea readOnly value={message} className={cx(field, 'h-32 text-[0.8rem]')} onFocus={(e) => e.target.select()} />
+                            </>
+                          )}
+                        </div>
+                      </motion.div>
+                    )}
+                  </AnimatePresence>
 
                   <AnimatePresence>
                     {toast && (

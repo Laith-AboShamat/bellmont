@@ -3,6 +3,7 @@ import { AnimatePresence, motion } from 'framer-motion'
 import { Link } from 'react-router-dom'
 import { X } from 'lucide-react'
 import TieVisual from './TieVisual'
+import HeartButton from './HeartButton'
 import { WhatsAppIcon } from './Icons'
 import { findCollection, formatPrice, tieOrderLine, whatsappLink } from '../lib'
 import { useBag } from '../context/BagContext'
@@ -62,9 +63,10 @@ export default function QuickView({ tie, onClose }) {
                 ]}
               />
               <div className="my-1.5 flex flex-wrap gap-2.5">
-                <button className={btn.burgundy} disabled={!tie.inStock} onClick={() => { add(tie.slug); onClose() }}>
-                  {tie.inStock ? t('addToOrder') : t('soldOut')}
+                <button className={btn.burgundy} onClick={() => { add(tie.slug); onClose() }}>
+                  {t('addToOrder')}
                 </button>
+                <HeartButton slug={tie.slug} variant="inline" />
                 <a className={btn.outline} href={whatsappLink(`${t('orderIntro')}\n${tieOrderLine(tie, 1, L)}`)} target="_blank" rel="noreferrer">
                   <WhatsAppIcon /> {t('orderNow')}
                 </a>

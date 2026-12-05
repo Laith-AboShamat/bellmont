@@ -24,17 +24,20 @@ export const instagramLink = () => `https://www.instagram.com/${site.contact.ins
 /** Opens a direct-message chat with the shop on Instagram (Instagram cannot pre-fill DM text). */
 export const instagramDmLink = () => `https://ig.me/m/${site.contact.instagram}`
 
-/** Copies text to the clipboard; must be called directly inside a click handler. */
-export function copyText(text) {
+/**
+ * Copies text to the clipboard; call it directly inside a click handler.
+ * The old execCommand route runs first because it is the one that works inside
+ * in-app browsers (Instagram, Facebook), where navigator.clipboard is often blocked.
+ * Resolves to true when the text was copied.
+ */
+export async function copyText(text) {
+  if (legacyCopy(text)) return true
   try {
-    if (navigator.clipboard?.writeText) {
-      navigator.clipboard.writeText(text).catch(() => legacyCopy(text))
-      return true
-    }
+    await navigator.clipboard.writeText(text)
+    return true
   } catch {
-    /* fall through */
+    return false
   }
-  return legacyCopy(text)
 }
 
 function legacyCopy(text) {
@@ -42,9 +45,11 @@ function legacyCopy(text) {
     const ta = document.createElement('textarea')
     ta.value = text
     ta.setAttribute('readonly', '')
-    ta.style.cssText = 'position:fixed;top:0;left:0;opacity:0'
+    ta.style.cssText = 'position:fixed;top:0;left:0;opacity:0;font-size:16px'
     document.body.appendChild(ta)
+    ta.focus()
     ta.select()
+    ta.setSelectionRange(0, text.length)
     const ok = document.execCommand('copy')
     ta.remove()
     return ok

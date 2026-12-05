@@ -1,10 +1,14 @@
 import { useCallback, useEffect, useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import { AnimatePresence, motion } from 'framer-motion'
-import { ArrowLeft, Check } from 'lucide-react'
+import { ArrowLeft } from 'lucide-react'
 import TieVisual from '../components/TieVisual'
 import TieCard from '../components/TieCard'
 import QuickView from '../components/QuickView'
+import HeartButton from '../components/HeartButton'
+import RecentlyViewed from '../components/RecentlyViewed'
+import { useWishlist } from '../context/WishlistContext'
+import { gaItem, track } from '../analytics'
 import { InstagramIcon, WhatsAppIcon } from '../components/Icons'
 import { findCollection, findColor, findTie, formatPrice, instagramDmLink, tieOrderLine, ties, whatsappLink } from '../lib'
 import { useBag } from '../context/BagContext'
@@ -15,6 +19,7 @@ export default function ProductPage() {
   const { slug } = useParams()
   const tie = findTie(slug)
   const { add } = useBag()
+  const { viewed } = useWishlist()
   const { t, L } = useLang()
   const [img, setImg] = useState(0)
   const [quick, setQuick] = useState(null)
@@ -24,6 +29,15 @@ export default function ProductPage() {
     window.scrollTo(0, 0)
     setImg(0)
   }, [slug])
+
+  // remember for "Recently viewed" — after a short look, so quick bounces don't count
+  useEffect(() => {
+    const tie = findTie(slug)
+    if (!tie) return
+    track('view_item', { currency: 'ILS', value: tie.price, items: [gaItem(tie)] })
+    const tm = setTimeout(() => viewed(slug), 1200)
+    return () => clearTimeout(tm)
+  }, [slug]) // eslint-disable-line react-hooks/exhaustive-deps
 
   if (!tie) {
     return (
@@ -105,20 +119,11 @@ export default function ProductPage() {
               ]}
             />
 
-            <div className="my-[22px] flex items-center gap-2 text-[0.85rem] text-[#3c6e4a]">
-              {tie.inStock ? (
-                <>
-                  <Check size={15} /> {t('inStockMsg')}
-                </>
-              ) : (
-                t('soldOutMsg')
-              )}
-            </div>
-
-            <div className="flex flex-wrap gap-2.5">
-              <button className={btn.burgundy} disabled={!tie.inStock} onClick={() => add(tie.slug)}>
+            <div className="mt-[26px] flex flex-wrap gap-2.5">
+              <button className={btn.burgundy} onClick={() => add(tie.slug)}>
                 {t('addToOrder')}
               </button>
+              <HeartButton slug={tie.slug} variant="inline" />
               <a className={btn.outline} href={whatsappLink(`${t('orderIntro')}\n${tieOrderLine(tie, 1, L)}`)} target="_blank" rel="noreferrer">
                 <WhatsAppIcon /> {t('orderWhatsapp')}
               </a>
@@ -147,6 +152,7 @@ export default function ProductPage() {
             </div>
           </section>
         )}
+        <RecentlyViewed exclude={tie.slug} embedded />
       </div>
       <QuickView tie={quick} onClose={closeQuick} />
     </main>

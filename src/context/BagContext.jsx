@@ -1,5 +1,6 @@
 import { createContext, useContext, useEffect, useMemo, useState } from 'react'
 import { findTie } from '../lib'
+import { gaItem, track } from '../analytics'
 
 const BagContext = createContext(null)
 const KEY = 'bellmont-bag'
@@ -27,6 +28,8 @@ export function BagProvider({ children }) {
 
   const value = useMemo(() => {
     const add = (slug, qty = 1) => {
+      const tie = findTie(slug)
+      if (tie) track('add_to_cart', { currency: 'ILS', value: tie.price * qty, items: [gaItem(tie, qty)] })
       setItems((prev) => {
         const found = prev.find((i) => i.slug === slug)
         if (found) return prev.map((i) => (i.slug === slug ? { ...i, qty: i.qty + qty } : i))

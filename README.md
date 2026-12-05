@@ -26,14 +26,43 @@ Each tie:
 | `pattern` | `solid`, `weave`, `twill`, `stripe`, `dots`, `check`, `herringbone`, `foulard` |
 | `palette` | `base` / `accent` colours for the illustrated tie (used while there is no photo) |
 | `images` | list of photo paths, e.g. `["/ties/bm-001-front.jpg", "/ties/bm-001-detail.jpg"]` |
-| `tags` | `bestseller`, `new`, `sale`, `limited` |
-| `inStock` | `false` shows "Sold out" |
+| `tags` | `bestseller`, `new`, `limited` |
 
 **Adding photos:** put the files in `public/ties/` and list them in `images`. Once a tie has photos they replace the illustration everywhere. Portrait 3:4 photos look best.
 
+There is no stock / sold-out system on purpose: customers can order any tie, and if one isn't available you suggest an alternative in the chat.
+
 ## Contact & brand — `src/data/site.json`
 
-WhatsApp number (international format, digits only), Instagram handle and currency symbol.
+| field | meaning |
+|---|---|
+| `contact.whatsapp` | WhatsApp number (international format, digits only) |
+| `contact.instagram` | Instagram handle |
+| `ordersSheetUrl` | Google Sheet web-app URL — every order is saved there (see below) |
+| `analytics.ga4` | optional Google Analytics 4 ID (`G-XXXXXXX`) for visitor statistics |
+
+## Order book in Google Sheets — `google-sheet/`
+
+Every order is saved to your Google Sheet the moment the customer presses *Send on WhatsApp / Instagram* — no server needed.
+Set it up once with [google-sheet/SETUP.md](google-sheet/SETUP.md) (≈5 minutes).
+In the sheet, set an order's **Status** to **Delivered** to accept it financially: the delivery date is stamped automatically and the **Finance** tab adds it to revenue (totals, waiting money, month by month).
+
+## Wishlist & recently viewed
+
+Both are kept on the visitor's own device. The ♥ on every tie saves it to `/wishlist`, where it can be added to the order in one tap or shared as a link (`/wishlist?ties=…`).
+Product pages and the home page show the visitor's *Recently viewed* ties.
+
+## Tie guide — `src/data/guide.json`
+
+Knots (name, level, time, occasion, collar, steps — English + Arabic) and the golden rules.
+Put a video link in a knot's `video` field: a YouTube link (incl. Shorts), an Instagram reel link, or a file in `public/videos/` (e.g. `"/videos/windsor.mp4"`).
+Without a video, the knot plays as an animated step-by-step guide.
+
+## Visitor analytics (optional)
+
+Create a free Google Analytics 4 property, copy its Measurement ID into `analytics.ga4`, and redeploy.
+You'll see visitors, countries, devices and pages, plus shop events: `view_item`, `add_to_wishlist`, `add_to_cart`, `begin_checkout`, `order_sent`, `tie_guide`.
+Order-link pages (which contain customer details) are never reported.
 
 ## Translations — `src/i18n.jsx`
 

@@ -1,7 +1,8 @@
 import { useEffect, useState } from 'react'
 import { Link, useLocation, useNavigate } from 'react-router-dom'
 import { AnimatePresence, motion } from 'framer-motion'
-import { Globe, Menu, ShoppingBag, X } from 'lucide-react'
+import { Globe, Heart, Menu, ShoppingBag, X } from 'lucide-react'
+import { useWishlist } from '../context/WishlistContext'
 import { useBag } from '../context/BagContext'
 import { useLang } from '../i18n'
 import { site } from '../lib'
@@ -9,13 +10,13 @@ import { container, cx } from '../ui'
 
 const links = [
   { key: 'navCollection', hash: 'catalog' },
-  { key: 'navBox', hash: 'experience' },
+  { key: 'navGuide', hash: 'guide' },
   { key: 'navOrder', hash: 'order' },
   { key: 'navContact', hash: 'contact' },
 ]
 
 const navLink =
-  'relative py-1.5 text-[0.7rem] uppercase tracking-[0.28em] opacity-85 transition-opacity hover:opacity-100 ar:text-[0.9rem] after:absolute after:bottom-0 after:start-0 after:h-px after:w-full after:origin-right after:scale-x-0 after:bg-gold after:transition-transform after:duration-400 after:ease-lux hover:after:origin-left hover:after:scale-x-100'
+  'relative whitespace-nowrap py-1.5 text-[0.7rem] uppercase tracking-[0.28em] opacity-85 transition-opacity hover:opacity-100 ar:text-[0.9rem] after:absolute after:bottom-0 after:start-0 after:h-px after:w-full after:origin-right after:scale-x-0 after:bg-gold after:transition-transform after:duration-400 after:ease-lux hover:after:origin-left hover:after:scale-x-100'
 
 function LangButton({ menu = false }) {
   const { t, toggle, isAr } = useLang()
@@ -27,11 +28,11 @@ function LangButton({ menu = false }) {
         'inline-flex items-center gap-[7px] rounded-full text-gold-light transition hover:bg-gold-light/10',
         menu
           ? 'mt-[18px] border border-gold-light/35 px-[22px] py-2.5 text-base'
-          : 'p-2 text-[0.78rem] lg:border lg:border-gold-light/35 lg:px-3 lg:py-[7px] lg:hover:border-gold-light',
+          : 'p-2 text-[0.78rem] xl:border xl:border-gold-light/35 xl:px-3 xl:py-[7px] xl:hover:border-gold-light',
       )}
     >
       <Globe size={15} strokeWidth={1.4} />
-      <span className={cx(menu ? '' : 'hidden lg:inline', !isAr && 'font-[Tajawal] text-[0.9rem]')}>{t('langSwitch')}</span>
+      <span className={cx(menu ? '' : 'hidden xl:inline', !isAr && 'font-[Tajawal] text-[0.9rem]')}>{t('langSwitch')}</span>
     </button>
   )
 }
@@ -40,6 +41,7 @@ export default function Navbar() {
   const [scrolled, setScrolled] = useState(false)
   const [menu, setMenu] = useState(false)
   const { count, setOpen } = useBag()
+  const { count: wishCount } = useWishlist()
   const { t } = useLang()
   const location = useLocation()
   const navigate = useNavigate()
@@ -88,7 +90,7 @@ export default function Navbar() {
             <span className="mt-1.5 ps-[0.55em] text-[0.52rem] uppercase tracking-[0.55em] opacity-70 ar:text-[0.7rem]">{t('subtitle')}</span>
           </Link>
 
-          <nav className="hidden justify-end gap-[22px] pe-[150px] lg:flex xl:gap-[34px] xl:pe-[170px]">
+          <nav className="hidden justify-end gap-[22px] pe-[140px] lg:flex xl:gap-[34px] xl:pe-[225px]">
             {links.slice(2).map((l) => (
               <button key={l.hash} className={navLink} onClick={() => go(l.hash)}>
                 {t(l.key)}
@@ -98,6 +100,14 @@ export default function Navbar() {
 
           <div className="flex items-center justify-self-end lg:absolute lg:end-[max(16px,calc((100%-1240px)/2))] lg:gap-1.5">
             <LangButton />
+            <Link to="/wishlist" className="relative grid h-[42px] w-[42px] place-items-center" aria-label={t('wishTitle')} onClick={() => setMenu(false)}>
+              <Heart size={20} strokeWidth={1.4} />
+              {wishCount > 0 && (
+                <span className="absolute end-0.5 top-1 grid h-[18px] min-w-[18px] place-items-center rounded-full bg-cream px-[5px] text-[0.66rem] font-medium text-burgundy-night">
+                  {wishCount}
+                </span>
+              )}
+            </Link>
             <button className="relative grid h-[42px] w-[42px] place-items-center" onClick={() => setOpen(true)} aria-label={t('openBag')}>
               <ShoppingBag size={21} strokeWidth={1.4} />
               <AnimatePresence>

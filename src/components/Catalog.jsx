@@ -28,7 +28,6 @@ export default function Catalog() {
   const [pattern, setPattern] = useState('all')
   const [query, setQuery] = useState('')
   const [sort, setSort] = useState('featured')
-  const [inStockOnly, setInStockOnly] = useState(false)
   const [quick, setQuick] = useState(null)
   const [panel, setPanel] = useState(false)
   const closeQuick = useCallback(() => setQuick(null), [])
@@ -39,18 +38,16 @@ export default function Catalog() {
       .filter((x) => collection === 'all' || x.collection === collection)
       .filter((x) => !color || x.color === color)
       .filter((x) => pattern === 'all' || x.pattern === pattern)
-      .filter((x) => !inStockOnly || x.inStock)
       .filter((x) => !q || [x.name, x.name_ar, x.description, x.description_ar, x.material, x.material_ar, x.id].join(' ').toLowerCase().includes(q))
       .sort((a, b) => SORTS[sort].fn(a, b, L))
-  }, [collection, color, pattern, query, sort, inStockOnly, L])
+  }, [collection, color, pattern, query, sort, L])
 
-  const active = collection !== 'all' || color || pattern !== 'all' || query || inStockOnly
+  const active = collection !== 'all' || color || pattern !== 'all' || query
   const reset = () => {
     setCollection('all')
     setColor(null)
     setPattern('all')
     setQuery('')
-    setInStockOnly(false)
   }
   const current = collections.find((c) => c.id === collection)
 
@@ -168,14 +165,6 @@ export default function Catalog() {
                       </button>
                     ))}
                   </div>
-                </div>
-                <div className="flex flex-col gap-3">
-                  <span className={filterLabel}>{t('availability')}</span>
-                  <label className="flex cursor-pointer items-center gap-3 text-[0.9rem]">
-                    <input type="checkbox" className="peer sr-only" checked={inStockOnly} onChange={(e) => setInStockOnly(e.target.checked)} />
-                    <span className="relative h-[22px] w-10 rounded-full border border-line bg-cream-2 transition-colors peer-checked:bg-burgundy peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-gold after:absolute after:start-0.5 after:top-0.5 after:h-4 after:w-4 after:rounded-full after:bg-white after:shadow after:transition-transform peer-checked:after:translate-x-[18px] rtl:peer-checked:after:-translate-x-[18px]" />
-                    {t('inStockOnly')}
-                  </label>
                 </div>
               </div>
             </motion.div>
