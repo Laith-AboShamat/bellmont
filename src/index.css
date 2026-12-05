@@ -60,7 +60,11 @@
   html {
     scroll-behavior: smooth;
     -webkit-text-size-adjust: 100%;
+    /* no visible scrollbar: avoids the layout jump when the curtain opens */
+    scrollbar-width: none;
   }
+  html::-webkit-scrollbar,
+  body::-webkit-scrollbar { display: none; }
   html[lang='ar'] {
     --font-serif: 'Amiri', 'Cormorant Garamond', serif;
     --font-sans: 'Tajawal', 'Jost', system-ui, sans-serif;

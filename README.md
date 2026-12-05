@@ -54,9 +54,9 @@ Product pages and the home page show the visitor's *Recently viewed* ties.
 
 ## Tie guide — `src/data/guide.json`
 
-Knots (name, level, time, occasion, collar, steps — English + Arabic) and the golden rules.
+Knots (name, level, time, occasion, collar, description — English + Arabic), each with a how-to video, plus the golden rules.
 Put a video link in a knot's `video` field: a YouTube link (incl. Shorts), an Instagram reel link, or a file in `public/videos/` (e.g. `"/videos/windsor.mp4"`).
-Without a video, the knot plays as an animated step-by-step guide.
+A knot without a video shows a placeholder until one is added.
 
 ## Visitor analytics (optional)
 

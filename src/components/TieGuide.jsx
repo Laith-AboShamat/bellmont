@@ -1,13 +1,10 @@
-import { useEffect, useState } from 'react'
-import { AnimatePresence, motion } from 'framer-motion'
-import { ChevronLeft, ChevronRight, Clock, Pause, Play, Shirt, Sparkles } from 'lucide-react'
+import { useState } from 'react'
+import { Clock, PlayCircle, Shirt, Sparkles } from 'lucide-react'
 import guide from '../data/guide.json'
 import { useLang } from '../i18n'
 import { track } from '../analytics'
 import Reveal from './Reveal'
 import { container, cx, eyebrow, sectionHead } from '../ui'
-
-const STEP_MS = 4500
 
 /** Turns a YouTube / Instagram / video-file link into something playable. */
 function media(url) {
@@ -30,34 +27,14 @@ function Level({ n }) {
 }
 
 export default function TieGuide() {
-  const { t, L, lang } = useLang()
+  const { t, L } = useLang()
   const [active, setActive] = useState(guide.knots[0].id)
-  const [step, setStep] = useState(0)
-  const [playing, setPlaying] = useState(false)
   const knot = guide.knots.find((k) => k.id === active)
-  const steps = (lang === 'ar' && knot.steps_ar) || knot.steps
   const video = media(knot.video)
 
   const choose = (id) => {
     setActive(id)
-    setStep(0)
-    setPlaying(false)
     track('tie_guide', { knot: id })
-  }
-
-  // step-by-step player (used while a knot has no video)
-  useEffect(() => {
-    if (!playing) return
-    const tm = setTimeout(() => {
-      if (step >= steps.length - 1) setPlaying(false)
-      else setStep(step + 1)
-    }, STEP_MS)
-    return () => clearTimeout(tm)
-  }, [playing, step, steps.length])
-
-  const play = () => {
-    if (step >= steps.length - 1) setStep(0)
-    setPlaying((p) => !p)
   }
 
   return (
@@ -87,67 +64,24 @@ export default function TieGuide() {
           ))}
         </div>
 
-        <div className="grid items-start gap-8 lg:grid-cols-[1.1fr_1fr] lg:gap-14">
-          {/* media */}
-          <div className="relative overflow-hidden border border-gold/30 bg-black/30">
-            {video ? (
-              video.type === 'iframe' ? (
-                <iframe
-                  key={video.src}
-                  src={video.src}
-                  title={L(knot, 'name')}
-                  className={cx('block w-full', video.tall ? 'mx-auto aspect-[9/16] max-h-[640px]' : 'aspect-video')}
-                  allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen"
-                  allowFullScreen
-                  loading="lazy"
-                />
-              ) : (
-                <video key={video.src} src={video.src} controls playsInline preload="metadata" className="block aspect-video w-full bg-black" />
-              )
+        <div className="grid items-center gap-8 lg:grid-cols-[1.5fr_1fr] lg:gap-14">
+          {/* video */}
+          <div className="relative overflow-hidden border border-gold/30 bg-black/40">
+            {video?.type === 'iframe' ? (
+              <iframe
+                key={video.src}
+                src={video.src}
+                title={L(knot, 'name')}
+                className={cx('block w-full', video.tall ? 'mx-auto aspect-[9/16] max-h-[640px]' : 'aspect-video')}
+                allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+                allowFullScreen
+                loading="lazy"
+              />
+            ) : video ? (
+              <video key={video.src} src={video.src} controls playsInline preload="metadata" className="block aspect-video w-full bg-black" />
             ) : (
-              <div className="relative flex aspect-[4/5] flex-col justify-between p-7 sm:aspect-[16/11] md:p-10">
-                <div className="flex items-center justify-between text-[0.66rem] uppercase tracking-[0.3em] text-gold ar:text-[0.85rem]">
-                  <span>{t('guideStep')} {step + 1} / {steps.length}</span>
-                  <span className="text-cream/45">{t('guideVideoSoon')}</span>
-                </div>
-                <AnimatePresence mode="wait">
-                  <motion.div
-                    key={`${active}-${step}-${lang}`}
-                    initial={{ opacity: 0, y: 24 }}
-                    animate={{ opacity: 1, y: 0 }}
-                    exit={{ opacity: 0, y: -16 }}
-                    transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
-                    className="flex flex-col gap-5"
-                  >
-                    <span className="latin font-caps text-[clamp(4.5rem,12vw,8rem)] leading-none text-gold/90">{String(step + 1).padStart(2, '0')}</span>
-                    <p className="max-w-[520px] font-serif text-[clamp(1.35rem,2.6vw,1.9rem)] leading-snug text-cream">{steps[step]}</p>
-                  </motion.div>
-                </AnimatePresence>
-                <div className="flex flex-col gap-4">
-                  <div className="flex gap-1.5">
-                    {steps.map((_, i) => (
-                      <button key={i} onClick={() => setStep(i)} className="h-1 flex-1 overflow-hidden bg-cream/15" aria-label={`${t('guideStep')} ${i + 1}`}>
-                        <motion.i
-                          className="block h-full bg-gold"
-                          initial={false}
-                          animate={{ width: i < step ? '100%' : i === step ? (playing ? '100%' : '35%') : '0%' }}
-                          transition={{ duration: i === step && playing ? STEP_MS / 1000 : 0.3, ease: 'linear' }}
-                        />
-                      </button>
-                    ))}
-                  </div>
-                  <div className="flex items-center gap-2">
-                    <button className="grid h-11 w-11 place-items-center border border-cream/20 hover:border-gold disabled:opacity-30" disabled={step === 0} onClick={() => setStep(step - 1)} aria-label={t('guidePrev')}>
-                      <ChevronLeft size={18} className="rtl:-scale-x-100" />
-                    </button>
-                    <button className="flex h-11 flex-1 items-center justify-center gap-2 bg-gold text-[0.72rem] uppercase tracking-[0.25em] text-burgundy-night hover:bg-gold-light ar:text-[0.9rem]" onClick={play}>
-                      {playing ? <Pause size={16} /> : <Play size={16} />} {playing ? t('guidePause') : t('guidePlay')}
-                    </button>
-                    <button className="grid h-11 w-11 place-items-center border border-cream/20 hover:border-gold disabled:opacity-30" disabled={step === steps.length - 1} onClick={() => setStep(step + 1)} aria-label={t('guideNext')}>
-                      <ChevronRight size={18} className="rtl:-scale-x-100" />
-                    </button>
-                  </div>
-                </div>
+              <div className="grid aspect-video place-items-center text-cream/40">
+                <PlayCircle size={56} strokeWidth={1} />
               </div>
             )}
           </div>
@@ -158,7 +92,7 @@ export default function TieGuide() {
               <h3 className="font-serif text-[2.4rem] font-normal leading-tight text-gold-light">{L(knot, 'name')}</h3>
               <p className="text-cream/70">{L(knot, 'description')}</p>
             </div>
-            <dl className="grid grid-cols-1 gap-3 border-y border-cream/12 py-5 text-[0.9rem] sm:grid-cols-2">
+            <dl className="flex flex-col gap-3.5 border-t border-cream/12 pt-5 text-[0.92rem]">
               <div className="flex items-center gap-3">
                 <Level n={knot.level} />
                 <span className="text-cream/80">{t('guideLevels')[knot.level - 1]}</span>
@@ -166,32 +100,13 @@ export default function TieGuide() {
               <div className="flex items-center gap-3 text-cream/80">
                 <Clock size={15} className="text-gold" /> {L(knot, 'time')}
               </div>
-              <div className="flex items-start gap-3 text-cream/80 sm:col-span-2">
+              <div className="flex items-start gap-3 text-cream/80">
                 <Sparkles size={15} className="mt-1 shrink-0 text-gold" /> {L(knot, 'occasion')}
               </div>
-              <div className="flex items-start gap-3 text-cream/80 sm:col-span-2">
+              <div className="flex items-start gap-3 text-cream/80">
                 <Shirt size={15} className="mt-1 shrink-0 text-gold" /> {L(knot, 'collar')}
               </div>
             </dl>
-            <ol className="flex flex-col">
-              {steps.map((s, i) => (
-                <li key={i}>
-                  <button
-                    onClick={() => {
-                      setStep(i)
-                      setPlaying(false)
-                    }}
-                    className={cx(
-                      'grid w-full grid-cols-[34px_1fr] gap-3 border-b border-cream/8 py-3 text-start transition-colors',
-                      !video && i === step ? 'text-cream' : 'text-cream/55 hover:text-cream/85',
-                    )}
-                  >
-                    <span className={cx('latin font-caps text-[0.95rem]', !video && i === step ? 'text-gold' : 'text-gold/50')}>{String(i + 1).padStart(2, '0')}</span>
-                    <span className="text-[0.93rem] leading-relaxed">{s}</span>
-                  </button>
-                </li>
-              ))}
-            </ol>
           </div>
         </div>
 
