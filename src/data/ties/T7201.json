@@ -1,0 +1,59 @@
+{
+  "id": "T7201",
+  "slug": "t7201-plum-stripe",
+  "active": true,
+  "name": "Plum Stripe",
+  "name_ar": "خطوط البرقوق",
+  "description": "Fine berry and violet stripes on textured plum.",
+  "description_ar": "خطوط رفيعة بلون التوت والبنفسج على برقوقي بارز النسيج.",
+  "collection": "heritage",
+  "color": "purple",
+  "accentColors": [
+    "burgundy",
+    "navy"
+  ],
+  "pattern": "stripe",
+  "price": 50,
+  "compareAt": null,
+  "material": null,
+  "material_ar": null,
+  "width": null,
+  "width_ar": null,
+  "length": null,
+  "length_ar": null,
+  "style": {
+    "occasions": [
+      "evening",
+      "wedding",
+      "work"
+    ],
+    "suits": [
+      "charcoal",
+      "navy",
+      "grey"
+    ],
+    "shirts": [
+      "white",
+      "pink",
+      "light-grey"
+    ],
+    "season": "all",
+    "knot": "half-windsor"
+  },
+  "featured": null,
+  "addedOn": "2026-12-15",
+  "tags": [],
+  "palette": {
+    "base": "#3b2636",
+    "accent": "#6b1424"
+  },
+  "images": [
+    "/ties/T7201-1.webp",
+    "/ties/T7201-2.webp"
+  ],
+  "thumb": "/ties/T7201-small.webp",
+  "sourcePhotos": [
+    "ربطة عنق جاكار أرجوانية مخططة-1.png",
+    "BELLMONT_42.jpg"
+  ]
+}

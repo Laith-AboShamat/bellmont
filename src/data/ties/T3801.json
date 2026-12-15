@@ -1,0 +1,55 @@
+{
+  "id": "T3801",
+  "slug": "t3801-riviera-paisley",
+  "active": true,
+  "name": "Riviera Paisley",
+  "name_ar": "بيزلي الريفييرا",
+  "description": "Pale paisley and petals on soft blue. Light, airy and made for celebrations.",
+  "description_ar": "بيزلي وبتلات فاتحة على أزرق ناعم. خفيفة ومنعشة ومثالية للاحتفالات.",
+  "collection": "garden",
+  "color": "blue",
+  "accentColors": [],
+  "pattern": "paisley",
+  "price": 50,
+  "compareAt": null,
+  "material": null,
+  "material_ar": null,
+  "width": null,
+  "width_ar": null,
+  "length": null,
+  "length_ar": null,
+  "style": {
+    "occasions": [
+      "wedding",
+      "casual",
+      "ceremony"
+    ],
+    "suits": [
+      "navy",
+      "grey",
+      "beige"
+    ],
+    "shirts": [
+      "white",
+      "light-blue"
+    ],
+    "season": "warm",
+    "knot": "windsor"
+  },
+  "featured": null,
+  "addedOn": "2026-12-15",
+  "tags": [],
+  "palette": {
+    "base": "#578aa3",
+    "accent": "#578aa3"
+  },
+  "images": [
+    "/ties/T3801-1.webp",
+    "/ties/T3801-2.webp"
+  ],
+  "thumb": "/ties/T3801-small.webp",
+  "sourcePhotos": [
+    "ربطة عنق حريرية زرقاء بنقوش نباتية-2.png",
+    "BELLMONT_25.jpg"
+  ]
+}

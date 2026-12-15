@@ -1,0 +1,58 @@
+{
+  "id": "T3601",
+  "slug": "t3601-plum-medallion",
+  "active": true,
+  "name": "Plum Medallion",
+  "name_ar": "ميدالية البرقوق",
+  "description": "Plum medallions with small cream flowers on woven petrol blue.",
+  "description_ar": "ميداليات بلون البرقوق بزهور كريمية صغيرة على أزرق بترولي منسوج.",
+  "collection": "atelier",
+  "color": "blue",
+  "accentColors": [
+    "burgundy",
+    "beige"
+  ],
+  "pattern": "medallion",
+  "price": 50,
+  "compareAt": null,
+  "material": null,
+  "material_ar": null,
+  "width": null,
+  "width_ar": null,
+  "length": null,
+  "length_ar": null,
+  "style": {
+    "occasions": [
+      "work",
+      "wedding",
+      "casual"
+    ],
+    "suits": [
+      "navy",
+      "grey",
+      "beige"
+    ],
+    "shirts": [
+      "white",
+      "light-blue"
+    ],
+    "season": "cool",
+    "knot": "half-windsor"
+  },
+  "featured": null,
+  "addedOn": "2026-12-15",
+  "tags": [],
+  "palette": {
+    "base": "#253547",
+    "accent": "#6b1424"
+  },
+  "images": [
+    "/ties/T3601-1.webp",
+    "/ties/T3601-2.webp"
+  ],
+  "thumb": "/ties/T3601-small.webp",
+  "sourcePhotos": [
+    "ربطة عنق ساتان أزرق بترولي بنقوش هندسية-1.png",
+    "BELLMONT_50.jpg"
+  ]
+}

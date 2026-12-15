@@ -1,0 +1,57 @@
+{
+  "id": "T8204",
+  "slug": "t8204-cocoa-pinstripe",
+  "active": true,
+  "name": "Cocoa Pinstripe",
+  "name_ar": "خطوط الكاكاو",
+  "description": "Slim double pinstripes in rose-beige on cocoa brown.",
+  "description_ar": "خطوط رفيعة مزدوجة بلون البيج الوردي على بني الكاكاو.",
+  "collection": "heritage",
+  "color": "brown",
+  "accentColors": [
+    "beige"
+  ],
+  "pattern": "stripe",
+  "price": 50,
+  "compareAt": null,
+  "material": null,
+  "material_ar": null,
+  "width": null,
+  "width_ar": null,
+  "length": null,
+  "length_ar": null,
+  "style": {
+    "occasions": [
+      "work",
+      "ceremony"
+    ],
+    "suits": [
+      "navy",
+      "brown",
+      "beige"
+    ],
+    "shirts": [
+      "white",
+      "cream",
+      "light-blue"
+    ],
+    "season": "all",
+    "knot": "half-windsor"
+  },
+  "featured": null,
+  "addedOn": "2026-12-15",
+  "tags": [],
+  "palette": {
+    "base": "#53443e",
+    "accent": "#b99468"
+  },
+  "images": [
+    "/ties/T8204-1.webp",
+    "/ties/T8204-2.webp"
+  ],
+  "thumb": "/ties/T8204-small.webp",
+  "sourcePhotos": [
+    "ربطة عنق فاخرة ملتفة على سطح أبيض-3.png",
+    "BELLMONT_54.jpg"
+  ]
+}

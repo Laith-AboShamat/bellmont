@@ -1,0 +1,55 @@
+{
+  "id": "T3001",
+  "slug": "t3001-petrol-twill",
+  "active": true,
+  "name": "Petrol Twill",
+  "name_ar": "تويل بترولي",
+  "description": "Deep petrol blue with a fine diagonal rib. A fresh alternative to navy.",
+  "description_ar": "أزرق بترولي عميق بتضليع قطري ناعم. بديل متجدد للكحلي.",
+  "collection": "signature",
+  "color": "blue",
+  "accentColors": [],
+  "pattern": "solid",
+  "price": 50,
+  "compareAt": null,
+  "material": null,
+  "material_ar": null,
+  "width": null,
+  "width_ar": null,
+  "length": null,
+  "length_ar": null,
+  "style": {
+    "occasions": [
+      "work",
+      "wedding",
+      "casual"
+    ],
+    "suits": [
+      "navy",
+      "grey",
+      "beige"
+    ],
+    "shirts": [
+      "white",
+      "light-blue"
+    ],
+    "season": "all",
+    "knot": "half-windsor"
+  },
+  "featured": null,
+  "addedOn": "2026-12-15",
+  "tags": [],
+  "palette": {
+    "base": "#083d4d",
+    "accent": "#083d4d"
+  },
+  "images": [
+    "/ties/T3001-1.webp",
+    "/ties/T3001-2.webp"
+  ],
+  "thumb": "/ties/T3001-small.webp",
+  "sourcePhotos": [
+    "ربطة عنق حريرية بلون بترولي-2.png",
+    "BELLMONT_46.jpg"
+  ]
+}

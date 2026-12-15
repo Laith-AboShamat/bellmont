@@ -1,0 +1,55 @@
+{
+  "id": "T0001",
+  "slug": "t0001-black-twill",
+  "active": true,
+  "name": "Black Twill",
+  "name_ar": "تويل أسود",
+  "description": "Plain black with a fine diagonal twill. The tie every wardrobe starts with.",
+  "description_ar": "أسود سادة بنسيج تويل قطري ناعم. الربطة التي تبدأ بها كل خزانة.",
+  "collection": "evening",
+  "color": "black",
+  "accentColors": [],
+  "pattern": "solid",
+  "price": 50,
+  "compareAt": null,
+  "material": null,
+  "material_ar": null,
+  "width": null,
+  "width_ar": null,
+  "length": null,
+  "length_ar": null,
+  "style": {
+    "occasions": [
+      "work",
+      "ceremony",
+      "evening"
+    ],
+    "suits": [
+      "black",
+      "charcoal",
+      "grey"
+    ],
+    "shirts": [
+      "white",
+      "light-grey"
+    ],
+    "season": "all",
+    "knot": "half-windsor"
+  },
+  "featured": null,
+  "addedOn": "2026-12-15",
+  "tags": [],
+  "palette": {
+    "base": "#181918",
+    "accent": "#181918"
+  },
+  "images": [
+    "/ties/T0001-1.webp",
+    "/ties/T0001-2.webp"
+  ],
+  "thumb": "/ties/T0001-small.webp",
+  "sourcePhotos": [
+    "ربطة عنق سوداء أنيقة ملفوفة قطريًا-2.png",
+    "BELLMONT_01.jpg"
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "T0602",
+  "slug": "t0602-ember-medallion",
+  "active": true,
+  "name": "Ember Medallion",
+  "name_ar": "ميدالية الجمر",
+  "description": "Shadowy medallions lit by small points of red.",
+  "description_ar": "ميداليات بلون الظل تضيئها نقاط حمراء صغيرة.",
+  "collection": "evening",
+  "color": "black",
+  "accentColors": [
+    "grey",
+    "burgundy"
+  ],
+  "pattern": "medallion",
+  "price": 50,
+  "compareAt": null,
+  "material": null,
+  "material_ar": null,
+  "width": null,
+  "width_ar": null,
+  "length": null,
+  "length_ar": null,
+  "style": {
+    "occasions": [
+      "evening",
+      "ceremony",
+      "work"
+    ],
+    "suits": [
+      "black",
+      "charcoal",
+      "grey"
+    ],
+    "shirts": [
+      "white",
+      "light-grey"
+    ],
+    "season": "all",
+    "knot": "half-windsor"
+  },
+  "featured": null,
+  "addedOn": "2026-12-15",
+  "tags": [],
+  "palette": {
+    "base": "#1f1e1d",
+    "accent": "#4b5154"
+  },
+  "images": [
+    "/ties/T0602-1.webp",
+    "/ties/T0602-2.webp"
+  ],
+  "thumb": "/ties/T0602-small.webp",
+  "sourcePhotos": [
+    "ربطة عنق سوداء بنقوش هندسية دقيقة-1.png",
+    "BELLMONT_10.jpg"
+  ]
+}

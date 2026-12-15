@@ -1,0 +1,58 @@
+{
+  "id": "T5601",
+  "slug": "t5601-house-medallion",
+  "active": true,
+  "name": "House Medallion",
+  "name_ar": "ميدالية الدار",
+  "description": "Navy medallions ringed in blue on our house colour, burgundy.",
+  "description_ar": "ميداليات كحلية بإطار أزرق على لون الدار العنابي.",
+  "collection": "atelier",
+  "color": "burgundy",
+  "accentColors": [
+    "navy"
+  ],
+  "pattern": "medallion",
+  "price": 50,
+  "compareAt": null,
+  "material": null,
+  "material_ar": null,
+  "width": null,
+  "width_ar": null,
+  "length": null,
+  "length_ar": null,
+  "style": {
+    "occasions": [
+      "work",
+      "wedding",
+      "ceremony"
+    ],
+    "suits": [
+      "navy",
+      "charcoal",
+      "grey"
+    ],
+    "shirts": [
+      "white",
+      "light-blue",
+      "pink"
+    ],
+    "season": "all",
+    "knot": "half-windsor"
+  },
+  "featured": 1,
+  "addedOn": "2026-12-15",
+  "tags": [],
+  "palette": {
+    "base": "#4e2835",
+    "accent": "#1c2a44"
+  },
+  "images": [
+    "/ties/T5601-1.webp",
+    "/ties/T5601-2.webp"
+  ],
+  "thumb": "/ties/T5601-small.webp",
+  "sourcePhotos": [
+    "ربطة عنق فاخرة ملفوفة قطريًا-4.png",
+    "BELLMONT_53.jpg"
+  ]
+}

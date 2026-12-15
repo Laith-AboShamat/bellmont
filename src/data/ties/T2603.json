@@ -1,0 +1,58 @@
+{
+  "id": "T2603",
+  "slug": "t2603-silver-ornament",
+  "active": true,
+  "name": "Silver Ornament",
+  "name_ar": "زخرفة فضية",
+  "description": "Large silver diamonds and octagons on navy. A pattern that leads the outfit.",
+  "description_ar": "ماسات ومثمّنات فضية كبيرة على الكحلي. نقشة تقود الإطلالة.",
+  "collection": "atelier",
+  "color": "navy",
+  "accentColors": [
+    "grey"
+  ],
+  "pattern": "medallion",
+  "price": 50,
+  "compareAt": null,
+  "material": null,
+  "material_ar": null,
+  "width": null,
+  "width_ar": null,
+  "length": null,
+  "length_ar": null,
+  "style": {
+    "occasions": [
+      "wedding",
+      "ceremony",
+      "evening"
+    ],
+    "suits": [
+      "navy",
+      "grey",
+      "charcoal"
+    ],
+    "shirts": [
+      "white",
+      "light-blue",
+      "pink"
+    ],
+    "season": "all",
+    "knot": "windsor"
+  },
+  "featured": 2,
+  "addedOn": "2026-12-15",
+  "tags": [],
+  "palette": {
+    "base": "#383c41",
+    "accent": "#4b5154"
+  },
+  "images": [
+    "/ties/T2603-1.webp",
+    "/ties/T2603-2.webp"
+  ],
+  "thumb": "/ties/T2603-small.webp",
+  "sourcePhotos": [
+    "ربطة عنق كحلية بنقوش فضية-2.png",
+    "BELLMONT_40.jpg"
+  ]
+}

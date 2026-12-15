@@ -5,14 +5,14 @@ import { Gift, MessageCircle, Sparkles, Truck } from 'lucide-react'
 import Reveal from './Reveal'
 import TieVisual from './TieVisual'
 import { InstagramIcon, Monogram, WhatsAppIcon } from './Icons'
-import { formatPrice, instagramDmLink, instagramLink, site, ties, whatsappLink } from '../lib'
+import { byFeatured, formatPrice, instagramDmLink, instagramLink, site, ties, whatsappLink } from '../lib'
 import { useLang } from '../i18n'
 import { btn, container, cx, eyebrow, sectionHead, sectionTitle } from '../ui'
 
 /* ---------- House favourites ---------- */
 export function Spotlight() {
   const { t, L } = useLang()
-  const picks = ties.filter((x) => x.tags.includes('bestseller') || x.tags.includes('new')).slice(0, 3)
+  const picks = [...ties].sort(byFeatured).slice(0, 3)
   return (
     <section className="bg-linear-to-b from-burgundy-night to-[#1c070b] py-[90px] text-cream md:pb-[120px] md:pt-[110px]">
       <div className={container}>
@@ -24,13 +24,14 @@ export function Spotlight() {
           {picks.map((x, i) => (
             <Reveal key={x.slug} delay={i * 0.12}>
               <Link to={`/tie/${x.slug}`} className="group flex flex-col items-center text-center">
-                <div className="relative mb-[22px] grid aspect-[3/4] w-full place-items-center overflow-hidden border border-gold/20 bg-[radial-gradient(circle_at_50%_40%,rgb(201_162_122/0.16),transparent_65%)] transition-colors duration-500 group-hover:border-gold">
-                  <span className="absolute start-[22px] top-[18px] font-serif text-[1.6rem] italic text-gold ar:not-italic">0{i + 1}</span>
+                <div className="relative mb-[22px] grid aspect-[4/5] w-full place-items-center overflow-hidden border border-gold/20 bg-[radial-gradient(circle_at_50%_40%,rgb(201_162_122/0.16),transparent_65%)] transition-colors duration-500 group-hover:border-gold">
+                  <span className="absolute start-[22px] top-[18px] z-1 font-serif text-[1.6rem] italic text-gold-deep ar:not-italic">0{i + 1}</span>
                   <TieVisual
                     tie={x}
                     alt={L(x, 'name')}
                     artClass="h-[82%] w-auto transition-transform duration-1000 ease-lux group-hover:-translate-y-2.5 group-hover:-rotate-4 group-hover:scale-104"
                     photoClass="h-full w-full object-cover transition-transform duration-1000 ease-lux group-hover:scale-106"
+                    sizes="(min-width: 768px) 400px, 360px"
                   />
                 </div>
                 <h3 className="mb-1 font-serif text-[1.6rem] font-normal">{L(x, 'name')}</h3>

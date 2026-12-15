@@ -1,0 +1,56 @@
+{
+  "id": "T2101",
+  "slug": "t2101-midnight-lace",
+  "active": true,
+  "name": "Midnight Lace",
+  "name_ar": "دانتيل منتصف الليل",
+  "description": "Looks plain from a distance. Up close, a delicate tonal pattern covers the midnight ground.",
+  "description_ar": "يبدو سادة من بعيد، وعن قرب تظهر نقشة رقيقة بلون الأرضية الليلية.",
+  "collection": "signature",
+  "color": "navy",
+  "accentColors": [],
+  "pattern": "weave",
+  "price": 50,
+  "compareAt": null,
+  "material": null,
+  "material_ar": null,
+  "width": null,
+  "width_ar": null,
+  "length": null,
+  "length_ar": null,
+  "style": {
+    "occasions": [
+      "work",
+      "ceremony",
+      "evening"
+    ],
+    "suits": [
+      "navy",
+      "grey",
+      "charcoal"
+    ],
+    "shirts": [
+      "white",
+      "light-blue",
+      "pink"
+    ],
+    "season": "all",
+    "knot": "half-windsor"
+  },
+  "featured": null,
+  "addedOn": "2026-12-15",
+  "tags": [],
+  "palette": {
+    "base": "#1f2429",
+    "accent": "#1f2429"
+  },
+  "images": [
+    "/ties/T2101-1.webp",
+    "/ties/T2101-2.webp"
+  ],
+  "thumb": "/ties/T2101-small.webp",
+  "sourcePhotos": [
+    "ربطة عنق جاكار فحمي أنيقة-1.png",
+    "BELLMONT_15.jpg"
+  ]
+}

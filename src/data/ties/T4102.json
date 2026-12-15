@@ -1,0 +1,58 @@
+{
+  "id": "T4102",
+  "slug": "t4102-golden-fleck",
+  "active": true,
+  "name": "Golden Fleck",
+  "name_ar": "ومضة ذهبية",
+  "description": "Dark forest weave sprinkled with tiny golden flecks.",
+  "description_ar": "نسيج أخضر غابي داكن تتناثر فيه ومضات ذهبية صغيرة.",
+  "collection": "signature",
+  "color": "green",
+  "accentColors": [
+    "beige"
+  ],
+  "pattern": "weave",
+  "price": 50,
+  "compareAt": null,
+  "material": null,
+  "material_ar": null,
+  "width": null,
+  "width_ar": null,
+  "length": null,
+  "length_ar": null,
+  "style": {
+    "occasions": [
+      "work",
+      "casual",
+      "evening"
+    ],
+    "suits": [
+      "navy",
+      "brown",
+      "grey"
+    ],
+    "shirts": [
+      "white",
+      "cream",
+      "light-blue"
+    ],
+    "season": "cool",
+    "knot": "half-windsor"
+  },
+  "featured": null,
+  "addedOn": "2026-12-15",
+  "tags": [],
+  "palette": {
+    "base": "#1f3131",
+    "accent": "#b99468"
+  },
+  "images": [
+    "/ties/T4102-1.webp",
+    "/ties/T4102-2.webp"
+  ],
+  "thumb": "/ties/T4102-small.webp",
+  "sourcePhotos": [
+    "ربطة عنق خضراء بنقشة ماسية دقيقة-4.png",
+    "BELLMONT_13.jpg"
+  ]
+}

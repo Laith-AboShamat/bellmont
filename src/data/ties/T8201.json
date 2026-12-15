@@ -1,0 +1,58 @@
+{
+  "id": "T8201",
+  "slug": "t8201-walnut-stripe",
+  "active": true,
+  "name": "Walnut Stripe",
+  "name_ar": "خطوط الجوز",
+  "description": "Sand-coloured stripes edged in black on soft walnut brown.",
+  "description_ar": "خطوط رملية بحواف سوداء على بني جوزي ناعم.",
+  "collection": "heritage",
+  "color": "brown",
+  "accentColors": [
+    "beige",
+    "black"
+  ],
+  "pattern": "stripe",
+  "price": 50,
+  "compareAt": null,
+  "material": null,
+  "material_ar": null,
+  "width": null,
+  "width_ar": null,
+  "length": null,
+  "length_ar": null,
+  "style": {
+    "occasions": [
+      "work",
+      "casual"
+    ],
+    "suits": [
+      "navy",
+      "brown",
+      "beige"
+    ],
+    "shirts": [
+      "white",
+      "cream",
+      "light-blue"
+    ],
+    "season": "cool",
+    "knot": "half-windsor"
+  },
+  "featured": null,
+  "addedOn": "2026-12-15",
+  "tags": [],
+  "palette": {
+    "base": "#5e4f46",
+    "accent": "#b99468"
+  },
+  "images": [
+    "/ties/T8201-1.webp",
+    "/ties/T8201-2.webp"
+  ],
+  "thumb": "/ties/T8201-small.webp",
+  "sourcePhotos": [
+    "ربطة عنق بنية بخطوط قطرية-3.png",
+    "BELLMONT_03.jpg"
+  ]
+}

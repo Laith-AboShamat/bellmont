@@ -1,0 +1,58 @@
+{
+  "id": "T2602",
+  "slug": "t2602-azure-medallion",
+  "active": true,
+  "name": "Azure Medallion",
+  "name_ar": "ميدالية لازوردية",
+  "description": "Bright blue medallions over a finely lined navy ground.",
+  "description_ar": "ميداليات زرقاء زاهية على أرضية كحلية دقيقة الخطوط.",
+  "collection": "atelier",
+  "color": "navy",
+  "accentColors": [
+    "blue"
+  ],
+  "pattern": "medallion",
+  "price": 50,
+  "compareAt": null,
+  "material": null,
+  "material_ar": null,
+  "width": null,
+  "width_ar": null,
+  "length": null,
+  "length_ar": null,
+  "style": {
+    "occasions": [
+      "work",
+      "wedding",
+      "evening"
+    ],
+    "suits": [
+      "navy",
+      "grey",
+      "charcoal"
+    ],
+    "shirts": [
+      "white",
+      "light-blue",
+      "pink"
+    ],
+    "season": "all",
+    "knot": "half-windsor"
+  },
+  "featured": null,
+  "addedOn": "2026-12-15",
+  "tags": [],
+  "palette": {
+    "base": "#21303e",
+    "accent": "#2f6ea3"
+  },
+  "images": [
+    "/ties/T2602-1.webp",
+    "/ties/T2602-2.webp"
+  ],
+  "thumb": "/ties/T2602-small.webp",
+  "sourcePhotos": [
+    "ربطة عنق كحلية بنقشة هندسية-4.png",
+    "BELLMONT_16.jpg"
+  ]
+}

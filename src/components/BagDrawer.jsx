@@ -190,8 +190,8 @@ export default function BagDrawer() {
                         animate={{ opacity: 1, x: 0 }}
                         exit={{ opacity: 0, x: 40, height: 0 }}
                       >
-                        <div className="grid aspect-[3/4] place-items-center overflow-hidden bg-linear-160 from-cream to-cream-2">
-                          <TieVisual tie={tie} alt={L(tie, 'name')} artClass="h-[88%] w-auto" />
+                        <div className="grid aspect-[4/5] place-items-center overflow-hidden bg-linear-160 from-cream to-cream-2">
+                          <TieVisual tie={tie} alt={L(tie, 'name')} artClass="h-[88%] w-auto" sizes="72px" />
                         </div>
                         <div className="flex flex-col gap-0.5">
                           <strong className="font-serif text-[1.2rem] font-medium">{L(tie, 'name')}</strong>

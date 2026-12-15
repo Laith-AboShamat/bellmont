@@ -1,0 +1,57 @@
+{
+  "id": "T2103",
+  "slug": "t2103-midnight-basketweave",
+  "active": true,
+  "name": "Midnight Basketweave",
+  "name_ar": "نسيج سلة ليلي",
+  "description": "A dark basketweave flecked with pale blue pin points.",
+  "description_ar": "نسيج سلة داكن تتخلله نقاط زرقاء فاتحة دقيقة.",
+  "collection": "signature",
+  "color": "navy",
+  "accentColors": [
+    "blue"
+  ],
+  "pattern": "weave",
+  "price": 50,
+  "compareAt": null,
+  "material": null,
+  "material_ar": null,
+  "width": null,
+  "width_ar": null,
+  "length": null,
+  "length_ar": null,
+  "style": {
+    "occasions": [
+      "work",
+      "casual"
+    ],
+    "suits": [
+      "navy",
+      "grey",
+      "charcoal"
+    ],
+    "shirts": [
+      "white",
+      "light-blue",
+      "pink"
+    ],
+    "season": "cool",
+    "knot": "half-windsor"
+  },
+  "featured": null,
+  "addedOn": "2026-12-15",
+  "tags": [],
+  "palette": {
+    "base": "#1f2228",
+    "accent": "#2f6ea3"
+  },
+  "images": [
+    "/ties/T2103-1.webp",
+    "/ties/T2103-2.webp"
+  ],
+  "thumb": "/ties/T2103-small.webp",
+  "sourcePhotos": [
+    "ربطة عنق كحلية بنسيج سلة دقيق-1.png",
+    "BELLMONT_21.jpg"
+  ]
+}

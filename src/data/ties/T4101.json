@@ -1,0 +1,56 @@
+{
+  "id": "T4101",
+  "slug": "t4101-emerald-basketweave",
+  "active": true,
+  "name": "Emerald Basketweave",
+  "name_ar": "نسيج سلة زمردي",
+  "description": "Rich emerald with a gentle sheen. Strong colour, simple design.",
+  "description_ar": "زمردي غني بلمعة خفيفة. لون قوي وتصميم بسيط.",
+  "collection": "signature",
+  "color": "green",
+  "accentColors": [],
+  "pattern": "weave",
+  "price": 50,
+  "compareAt": null,
+  "material": null,
+  "material_ar": null,
+  "width": null,
+  "width_ar": null,
+  "length": null,
+  "length_ar": null,
+  "style": {
+    "occasions": [
+      "wedding",
+      "ceremony",
+      "evening"
+    ],
+    "suits": [
+      "navy",
+      "brown",
+      "grey"
+    ],
+    "shirts": [
+      "white",
+      "cream",
+      "light-blue"
+    ],
+    "season": "all",
+    "knot": "windsor"
+  },
+  "featured": 3,
+  "addedOn": "2026-12-15",
+  "tags": [],
+  "palette": {
+    "base": "#0a412b",
+    "accent": "#0a412b"
+  },
+  "images": [
+    "/ties/T4101-1.webp",
+    "/ties/T4101-2.webp"
+  ],
+  "thumb": "/ties/T4101-small.webp",
+  "sourcePhotos": [
+    "ربطة عنق زمردية بنسيج سلة دقيق-5.png",
+    "BELLMONT_26.jpg"
+  ]
+}

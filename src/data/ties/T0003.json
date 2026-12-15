@@ -1,0 +1,55 @@
+{
+  "id": "T0003",
+  "slug": "t0003-matte-black",
+  "active": true,
+  "name": "Matte Black",
+  "name_ar": "أسود مطفي",
+  "description": "Deep black in a fine, matte grain. Quiet, exact and always right.",
+  "description_ar": "أسود عميق بنسيج دقيق مطفي. هادئ ومتقن ومناسب دائماً.",
+  "collection": "evening",
+  "color": "black",
+  "accentColors": [],
+  "pattern": "solid",
+  "price": 50,
+  "compareAt": null,
+  "material": null,
+  "material_ar": null,
+  "width": null,
+  "width_ar": null,
+  "length": null,
+  "length_ar": null,
+  "style": {
+    "occasions": [
+      "work",
+      "ceremony",
+      "evening"
+    ],
+    "suits": [
+      "black",
+      "charcoal",
+      "grey"
+    ],
+    "shirts": [
+      "white",
+      "light-grey"
+    ],
+    "season": "all",
+    "knot": "half-windsor"
+  },
+  "featured": null,
+  "addedOn": "2026-12-15",
+  "tags": [],
+  "palette": {
+    "base": "#151615",
+    "accent": "#151615"
+  },
+  "images": [
+    "/ties/T0003-1.webp",
+    "/ties/T0003-2.webp"
+  ],
+  "thumb": "/ties/T0003-small.webp",
+  "sourcePhotos": [
+    "ربطة عنق سوداء ملفوفة بانسياب قطري-4.png",
+    "BELLMONT_02.jpg"
+  ]
+}

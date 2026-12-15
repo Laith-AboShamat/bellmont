@@ -1,0 +1,56 @@
+{
+  "id": "T0603",
+  "slug": "t0603-garnet-circles",
+  "active": true,
+  "name": "Garnet Circles",
+  "name_ar": "دوائر العقيق",
+  "description": "Burgundy circles, large and small, on a charcoal-black ground.",
+  "description_ar": "دوائر عنابية كبيرة وصغيرة على أرضية سوداء مائلة للفحمي.",
+  "collection": "evening",
+  "color": "black",
+  "accentColors": [
+    "burgundy"
+  ],
+  "pattern": "medallion",
+  "price": 50,
+  "compareAt": null,
+  "material": null,
+  "material_ar": null,
+  "width": null,
+  "width_ar": null,
+  "length": null,
+  "length_ar": null,
+  "style": {
+    "occasions": [
+      "evening",
+      "work"
+    ],
+    "suits": [
+      "black",
+      "charcoal",
+      "grey"
+    ],
+    "shirts": [
+      "white",
+      "light-grey"
+    ],
+    "season": "cool",
+    "knot": "half-windsor"
+  },
+  "featured": null,
+  "addedOn": "2026-12-15",
+  "tags": [],
+  "palette": {
+    "base": "#342629",
+    "accent": "#6b1424"
+  },
+  "images": [
+    "/ties/T0603-1.webp",
+    "/ties/T0603-2.webp"
+  ],
+  "thumb": "/ties/T0603-small.webp",
+  "sourcePhotos": [
+    "ربطة عنق فاخرة ملفوفة وممتدة-4.png",
+    "BELLMONT_60.jpg"
+  ]
+}

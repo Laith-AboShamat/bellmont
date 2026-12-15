@@ -1,7 +1,7 @@
 import { createElement } from 'react'
 import { renderToStaticMarkup } from 'react-dom/server'
 import TieArt from './components/TieArt'
-import { formatPrice, site } from './lib'
+import { findColor, findPattern, formatPrice, site } from './lib'
 import { formatDate } from './orderFile'
 
 /* ------------------------------------------------------------------ */
@@ -33,7 +33,7 @@ const loadImage = (src) =>
   })
 
 function tieThumb(tie) {
-  if (tie.images?.[0]) return loadImage(tie.images[0])
+  if (tie.images?.[0]) return loadImage(tie.thumb ?? tie.images[0])
   const svg = renderToStaticMarkup(createElement(TieArt, { base: tie.palette.base, accent: tie.palette.accent, pattern: tie.pattern }))
     .replace('<svg ', '<svg width="200" height="520" ')
   return loadImage(`data:image/svg+xml;charset=utf-8,${encodeURIComponent(svg)}`)
@@ -257,7 +257,7 @@ export async function renderOrderFile({ orderId, date, items, total, customer, l
     ctx.fillText(L(tie, 'name'), X(PAD + 130), top + 52)
     ctx.fillStyle = C.muted
     ctx.font = `400 24px ${sans}`
-    ctx.fillText(`${tie.id}  ·  ${L(tie, 'material')}`, X(PAD + 130), top + 92)
+    ctx.fillText(`${tie.id}  ·  ${L(findColor(tie.color), 'name')}  ·  ${L(findPattern(tie.pattern), 'name')}`, X(PAD + 130), top + 92)
     ctx.fillText(`${t('qty')}: ${qty}  ×  ${formatPrice(tie.price)}`, X(PAD + 130), top + 126)
 
     ctx.textAlign = 'end'

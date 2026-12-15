@@ -1,0 +1,57 @@
+{
+  "id": "T8401",
+  "slug": "t8401-copper-check",
+  "active": true,
+  "name": "Copper Check",
+  "name_ar": "مربعات نحاسية",
+  "description": "Warm copper squares and dark dots in a lively small check.",
+  "description_ar": "مربعات نحاسية دافئة ونقاط داكنة في نقشة صغيرة حيوية.",
+  "collection": "atelier",
+  "color": "brown",
+  "accentColors": [
+    "black"
+  ],
+  "pattern": "check",
+  "price": 50,
+  "compareAt": null,
+  "material": null,
+  "material_ar": null,
+  "width": null,
+  "width_ar": null,
+  "length": null,
+  "length_ar": null,
+  "style": {
+    "occasions": [
+      "casual",
+      "work"
+    ],
+    "suits": [
+      "navy",
+      "brown",
+      "beige"
+    ],
+    "shirts": [
+      "white",
+      "cream",
+      "light-blue"
+    ],
+    "season": "cool",
+    "knot": "four-in-hand"
+  },
+  "featured": null,
+  "addedOn": "2026-12-15",
+  "tags": [],
+  "palette": {
+    "base": "#734c38",
+    "accent": "#151515"
+  },
+  "images": [
+    "/ties/T8401-1.webp",
+    "/ties/T8401-2.webp"
+  ],
+  "thumb": "/ties/T8401-small.webp",
+  "sourcePhotos": [
+    "ربطة عنق بنسيج نحاسي بنقشة مربعة-2.png",
+    "BELLMONT_45.jpg"
+  ]
+}

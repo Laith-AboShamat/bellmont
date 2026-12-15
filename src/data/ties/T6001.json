@@ -1,0 +1,55 @@
+{
+  "id": "T6001",
+  "slug": "t6001-crimson-satin",
+  "active": true,
+  "name": "Crimson Satin",
+  "name_ar": "ساتان قرمزي",
+  "description": "Smooth crimson satin with a soft shine. Impossible to miss.",
+  "description_ar": "ساتان قرمزي أملس بلمعة ناعمة. حضور لا يمكن تجاهله.",
+  "collection": "signature",
+  "color": "red",
+  "accentColors": [],
+  "pattern": "solid",
+  "price": 50,
+  "compareAt": null,
+  "material": null,
+  "material_ar": null,
+  "width": null,
+  "width_ar": null,
+  "length": null,
+  "length_ar": null,
+  "style": {
+    "occasions": [
+      "evening",
+      "wedding",
+      "ceremony"
+    ],
+    "suits": [
+      "navy",
+      "charcoal",
+      "black"
+    ],
+    "shirts": [
+      "white",
+      "light-blue"
+    ],
+    "season": "all",
+    "knot": "windsor"
+  },
+  "featured": null,
+  "addedOn": "2026-12-15",
+  "tags": [],
+  "palette": {
+    "base": "#b91943",
+    "accent": "#b91943"
+  },
+  "images": [
+    "/ties/T6001-1.webp",
+    "/ties/T6001-2.webp"
+  ],
+  "thumb": "/ties/T6001-small.webp",
+  "sourcePhotos": [
+    "ربطة عنق ساتان قرمزية بلمعان ناعم-5.png",
+    "BELLMONT_44.jpg"
+  ]
+}

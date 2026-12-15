@@ -10,9 +10,10 @@ import RecentlyViewed from '../components/RecentlyViewed'
 import { useWishlist } from '../context/WishlistContext'
 import { gaItem, track } from '../analytics'
 import { InstagramIcon, WhatsAppIcon } from '../components/Icons'
-import { findCollection, findColor, findTie, formatPrice, instagramDmLink, tieOrderLine, ties, whatsappLink } from '../lib'
+import { findCollection, findColor, findPattern, findTie, styleList, formatPrice, instagramDmLink, tieOrderLine, ties, whatsappLink } from '../lib'
 import { useBag } from '../context/BagContext'
 import { useLang } from '../i18n'
+import guide from '../data/guide.json'
 import { Specs, btn, container, cx, eyebrow, sectionTitle } from '../ui'
 
 export default function ProductPage() {
@@ -20,7 +21,7 @@ export default function ProductPage() {
   const tie = findTie(slug)
   const { add } = useBag()
   const { viewed } = useWishlist()
-  const { t, L } = useLang()
+  const { t, L, isAr } = useLang()
   const [img, setImg] = useState(0)
   const [quick, setQuick] = useState(null)
   const closeQuick = useCallback(() => setQuick(null), [])
@@ -52,7 +53,13 @@ export default function ProductPage() {
 
   const collection = findCollection(tie.collection)
   const color = findColor(tie.color)
-  const related = ties.filter((x) => x.slug !== tie.slug && (x.collection === tie.collection || x.color === tie.color)).slice(0, 4)
+  const closeness = (x) => (x.color === tie.color) * 3 + (x.pattern === tie.pattern) * 2 + (x.collection === tie.collection)
+  const related = ties
+    .filter((x) => x.slug !== tie.slug && closeness(x) > 0)
+    .sort((a, b) => closeness(b) - closeness(a))
+    .slice(0, 4)
+  const names = (kind, ids) => styleList(kind, ids).map((x) => L(x, 'name')).join(isAr ? '، ' : ', ')
+  const knot = guide.knots.find((k) => k.id === tie.style?.knot)
   const gallery = tie.images.length ? tie.images : [null]
   const name = L(tie, 'name')
 
@@ -79,7 +86,7 @@ export default function ProductPage() {
                   exit={{ opacity: 0, y: 40 }}
                   transition={{ duration: 0.9, ease: [0.22, 1, 0.36, 1] }}
                 >
-                  <TieVisual tie={tie} index={img} alt={name} artClass="h-[88%] w-auto" />
+                  <TieVisual tie={tie} index={img} alt={name} artClass="h-[88%] w-auto" sizes="(min-width: 1024px) 590px, 100vw" />
                 </motion.div>
               </AnimatePresence>
             </div>
@@ -88,10 +95,10 @@ export default function ProductPage() {
                 {gallery.map((_, i) => (
                   <button
                     key={i}
-                    className={cx('grid aspect-[3/4] w-[74px] place-items-center overflow-hidden border bg-cream', img === i ? 'border-burgundy' : 'border-transparent')}
+                    className={cx('grid aspect-[4/5] w-[74px] place-items-center overflow-hidden border bg-cream', img === i ? 'border-burgundy' : 'border-transparent')}
                     onClick={() => setImg(i)}
                   >
-                    <TieVisual tie={tie} index={i} alt={`${name} ${i + 1}`} artClass="h-[85%] w-auto" />
+                    <TieVisual tie={tie} index={i} alt={`${name} ${i + 1}`} artClass="h-[85%] w-auto" sizes="74px" />
                   </button>
                 ))}
               </div>
@@ -112,12 +119,35 @@ export default function ProductPage() {
               items={[
                 [t('material'), L(tie, 'material')],
                 [t('colour'), <><i className="inline-block h-3 w-3 rounded-full shadow-[0_0_0_1px_var(--color-line)]" style={{ background: color?.hex }} />{L(color, 'name')}</>],
-                [t('pattern'), t('patterns')[tie.pattern]],
+                [t('pattern'), L(findPattern(tie.pattern), 'name')],
                 [t('width'), L(tie, 'width')],
                 [t('length'), L(tie, 'length')],
                 [t('reference'), tie.id],
               ]}
             />
+
+            {tie.style && (
+              <div className="mt-[22px]">
+                <h2 className="mb-3 font-serif text-[1.5rem] text-burgundy-deep">{t('howToWear')}</h2>
+                <Specs
+                  large
+                  items={[
+                    [t('suits'), names('suits', tie.style.suits)],
+                    [t('shirts'), names('shirts', tie.style.shirts)],
+                    [t('occasion'), names('occasions', tie.style.occasions)],
+                    [t('season'), names('seasons', [tie.style.season])],
+                    [
+                      t('knot'),
+                      knot && (
+                        <Link to="/" state={{ scrollTo: 'guide' }} className="underline decoration-gold underline-offset-4 hover:text-burgundy">
+                          {L(knot, 'name')}
+                        </Link>
+                      ),
+                    ],
+                  ]}
+                />
+              </div>
+            )}
 
             <div className="mt-[26px] flex flex-wrap gap-2.5">
               <button className={btn.burgundy} onClick={() => add(tie.slug)}>

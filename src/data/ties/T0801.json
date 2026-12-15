@@ -1,0 +1,59 @@
+{
+  "id": "T0801",
+  "slug": "t0801-noir-paisley",
+  "active": true,
+  "name": "Noir Paisley",
+  "name_ar": "بيزلي أسود",
+  "description": "Fine grey paisley and leaves traced on black. Romantic, but restrained.",
+  "description_ar": "بيزلي وأوراق مرسومة بخطوط رمادية رفيعة على الأسود. رومانسية بهدوء.",
+  "collection": "evening",
+  "color": "black",
+  "accentColors": [
+    "grey"
+  ],
+  "pattern": "paisley",
+  "price": 50,
+  "compareAt": null,
+  "material": null,
+  "material_ar": null,
+  "width": null,
+  "width_ar": null,
+  "length": null,
+  "length_ar": null,
+  "style": {
+    "occasions": [
+      "evening",
+      "wedding",
+      "ceremony"
+    ],
+    "suits": [
+      "black",
+      "charcoal",
+      "grey"
+    ],
+    "shirts": [
+      "white",
+      "light-grey"
+    ],
+    "season": "all",
+    "knot": "windsor"
+  },
+  "featured": null,
+  "addedOn": "2026-12-15",
+  "tags": [],
+  "palette": {
+    "base": "#242424",
+    "accent": "#4b5154"
+  },
+  "images": [
+    "/ties/T0801-1.webp",
+    "/ties/T0801-3.webp",
+    "/ties/T0801-2.webp"
+  ],
+  "thumb": "/ties/T0801-small.webp",
+  "sourcePhotos": [
+    "ربطة عنق فاخرة ملتفة على خلفية بيضاء-5.png",
+    "صورة ChatGPT 14 ديسمبر 2026، 10_50_18 م-4.png",
+    "BELLMONT_64.jpg"
+  ]
+}

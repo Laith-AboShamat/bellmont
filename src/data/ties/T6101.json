@@ -1,0 +1,55 @@
+{
+  "id": "T6101",
+  "slug": "t6101-crimson-basketweave",
+  "active": true,
+  "name": "Crimson Basketweave",
+  "name_ar": "نسيج سلة قرمزي",
+  "description": "Vivid crimson in a close basketweave with a matte finish.",
+  "description_ar": "قرمزي زاهٍ بنسيج سلة متقارب ولمسة مطفية.",
+  "collection": "signature",
+  "color": "red",
+  "accentColors": [],
+  "pattern": "weave",
+  "price": 50,
+  "compareAt": null,
+  "material": null,
+  "material_ar": null,
+  "width": null,
+  "width_ar": null,
+  "length": null,
+  "length_ar": null,
+  "style": {
+    "occasions": [
+      "work",
+      "wedding",
+      "casual"
+    ],
+    "suits": [
+      "navy",
+      "charcoal",
+      "black"
+    ],
+    "shirts": [
+      "white",
+      "light-blue"
+    ],
+    "season": "all",
+    "knot": "half-windsor"
+  },
+  "featured": null,
+  "addedOn": "2026-12-15",
+  "tags": [],
+  "palette": {
+    "base": "#ae1041",
+    "accent": "#ae1041"
+  },
+  "images": [
+    "/ties/T6101-1.webp",
+    "/ties/T6101-2.webp"
+  ],
+  "thumb": "/ties/T6101-small.webp",
+  "sourcePhotos": [
+    "ربطة عنق قرمزية بنسيج سلة دقيق-1.png",
+    "BELLMONT_32.jpg"
+  ]
+}

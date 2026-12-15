@@ -1,0 +1,55 @@
+{
+  "id": "T8001",
+  "slug": "t8001-espresso-twill",
+  "active": true,
+  "name": "Espresso Twill",
+  "name_ar": "تويل الإسبريسو",
+  "description": "Dark espresso brown with a crisp diagonal rib.",
+  "description_ar": "بني إسبريسو داكن بتضليع قطري واضح.",
+  "collection": "signature",
+  "color": "brown",
+  "accentColors": [],
+  "pattern": "solid",
+  "price": 50,
+  "compareAt": null,
+  "material": null,
+  "material_ar": null,
+  "width": null,
+  "width_ar": null,
+  "length": null,
+  "length_ar": null,
+  "style": {
+    "occasions": [
+      "work",
+      "casual"
+    ],
+    "suits": [
+      "navy",
+      "brown",
+      "beige"
+    ],
+    "shirts": [
+      "white",
+      "cream",
+      "light-blue"
+    ],
+    "season": "cool",
+    "knot": "half-windsor"
+  },
+  "featured": null,
+  "addedOn": "2026-12-15",
+  "tags": [],
+  "palette": {
+    "base": "#392821",
+    "accent": "#392821"
+  },
+  "images": [
+    "/ties/T8001-1.webp",
+    "/ties/T8001-2.webp"
+  ],
+  "thumb": "/ties/T8001-small.webp",
+  "sourcePhotos": [
+    "ربطة عنق بنية ملفوفة ومنسدلة-1.png",
+    "BELLMONT_05.jpg"
+  ]
+}

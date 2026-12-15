@@ -1,0 +1,59 @@
+{
+  "id": "T8203",
+  "slug": "t8203-paisley-stripe",
+  "active": true,
+  "name": "Paisley Stripe",
+  "name_ar": "خطوط البيزلي",
+  "description": "Hidden navy paisley runs between ivory lines on blackened brown.",
+  "description_ar": "بيزلي كحلي خفي يمتد بين خطوط عاجية على بني مائل للسواد.",
+  "collection": "heritage",
+  "color": "brown",
+  "accentColors": [
+    "navy",
+    "beige"
+  ],
+  "pattern": "stripe",
+  "price": 50,
+  "compareAt": null,
+  "material": null,
+  "material_ar": null,
+  "width": null,
+  "width_ar": null,
+  "length": null,
+  "length_ar": null,
+  "style": {
+    "occasions": [
+      "evening",
+      "work",
+      "wedding"
+    ],
+    "suits": [
+      "navy",
+      "brown",
+      "beige"
+    ],
+    "shirts": [
+      "white",
+      "cream",
+      "light-blue"
+    ],
+    "season": "cool",
+    "knot": "half-windsor"
+  },
+  "featured": null,
+  "addedOn": "2026-12-15",
+  "tags": [],
+  "palette": {
+    "base": "#2f292d",
+    "accent": "#1c2a44"
+  },
+  "images": [
+    "/ties/T8203-1.webp",
+    "/ties/T8203-2.webp"
+  ],
+  "thumb": "/ties/T8203-small.webp",
+  "sourcePhotos": [
+    "ربطة عنق بيزلي داكنة-2.png",
+    "BELLMONT_33.jpg"
+  ]
+}

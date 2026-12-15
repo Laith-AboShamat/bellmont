@@ -1,0 +1,61 @@
+{
+  "id": "T5202",
+  "slug": "t5202-crimson-pulse",
+  "active": true,
+  "name": "Crimson Pulse",
+  "name_ar": "نبض قرمزي",
+  "description": "Bright crimson bands and white pinlines on dark plum. Full of energy.",
+  "description_ar": "أشرطة قرمزية زاهية وخطوط بيضاء رفيعة على برقوقي داكن. مفعمة بالطاقة.",
+  "collection": "heritage",
+  "color": "burgundy",
+  "accentColors": [
+    "red",
+    "black"
+  ],
+  "pattern": "stripe",
+  "price": 50,
+  "compareAt": null,
+  "material": null,
+  "material_ar": null,
+  "width": null,
+  "width_ar": null,
+  "length": null,
+  "length_ar": null,
+  "style": {
+    "occasions": [
+      "evening",
+      "wedding",
+      "casual"
+    ],
+    "suits": [
+      "navy",
+      "charcoal",
+      "grey"
+    ],
+    "shirts": [
+      "white",
+      "light-blue",
+      "pink"
+    ],
+    "season": "all",
+    "knot": "half-windsor"
+  },
+  "featured": null,
+  "addedOn": "2026-12-15",
+  "tags": [],
+  "palette": {
+    "base": "#6c2d44",
+    "accent": "#b80f3c"
+  },
+  "images": [
+    "/ties/T5202-1.webp",
+    "/ties/T5202-3.webp",
+    "/ties/T5202-2.webp"
+  ],
+  "thumb": "/ties/T5202-small.webp",
+  "sourcePhotos": [
+    "ربطة عنق فاخرة ملفوفة-1.png",
+    "صورة ChatGPT 14 ديسمبر 2026، 10_50_16 م-1.png",
+    "BELLMONT_61.jpg"
+  ]
+}

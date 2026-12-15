@@ -10,25 +10,69 @@ npm run dev      # http://localhost:5173
 npm run build    # production build in dist/
 ```
 
-## Edit the catalog — `src/data/catalog.json`
+## The ties — `src/data/ties/`
 
-Each tie:
+Every tie has its own file named after its code, e.g. `src/data/ties/T5601.json`. All codes, with photos, are listed in [TIE-CODES.md](TIE-CODES.md).
+
+### What a code means
+
+`T` + **colour digit** + **pattern digit** + **two-digit number**. `T2801` = navy (2), paisley (8), number 01.
+
+| digit | 1st: colour | 2nd: pattern |
+|---|---|---|
+| 0 | Black | Solid |
+| 1 | Grey | Textured |
+| 2 | Navy | Stripe |
+| 3 | Blue | Dots |
+| 4 | Green | Check |
+| 5 | Burgundy | Geometric |
+| 6 | Red | Medallion |
+| 7 | Purple | Floral |
+| 8 | Brown | Paisley |
+| 9 | Beige | Special (anything else) |
+
+There is room for 99 ties in each colour + pattern pair. The digits are the `code` fields in `src/data/catalog.json`; don't change them once ties use them.
+
+### Add a new tie
+
+```bash
+npm run tie:add -- "photo.png" --color navy --pattern stripe --name "Harbour Stripe" --name-ar "خطوط الميناء"
+```
+
+This gives the tie the next free code, makes the web-sized photos in `public/ties/`, writes its JSON file and updates `TIE-CODES.md`. Optional: more photos after the first, `--description`, `--description-ar`, `--price` (default 50). Then open the new file and adjust the styling details. Photos look best in 4:5 portrait.
+
+To add another photo to a tie you already have (it becomes the second photo on its page):
+
+```bash
+npm run tie:photo -- T5601 "photo.jpg"
+```
+
+`npm run ties:check` finds mistakes in the tie files (it also runs before every build). `npm run ties:index` refreshes `TIE-CODES.md` after you edit names by hand.
+
+### Search words
+
+The search understands English and Arabic. A colour word finds ties by their main `color` only, not by `accentColors`. Other words customers may type for a colour, pattern or occasion (e.g. *maroon*, *خمري*) are the `words` lists in `src/data/catalog.json`; add more there.
+
+### Fields
 
 | field | meaning |
 |---|---|
-| `id` | reference code shown to customers and in order messages |
-| `slug` | URL of the product page: `/tie/<slug>` (unique, no spaces) |
-| `name`, `description`, `material`, `width`, `length` | English text |
-| `name_ar`, `description_ar`, `material_ar`, `width_ar`, `length_ar` | Arabic text (falls back to English if missing) |
-| `collection` | one of the `collections[].id` |
+| `id` | the code, shown to customers and in order messages |
+| `slug` | URL of the product page: `/tie/<slug>` (don't change it after sharing links) |
+| `active` | `false` hides the tie from the shop. Prefer this to deleting the file: the code is never reused and old order links still work |
+| `name`, `description` + `_ar` | English and Arabic text |
+| `collection`, `color`, `pattern`, `accentColors` | ids from `src/data/catalog.json` |
 | `price`, `compareAt` | price; `compareAt` shows a crossed-out old price (or `null`) |
-| `color` | one of the `colors[].id` (used by the colour filter) |
-| `pattern` | `solid`, `weave`, `twill`, `stripe`, `dots`, `check`, `herringbone`, `foulard` |
-| `palette` | `base` / `accent` colours for the illustrated tie (used while there is no photo) |
-| `images` | list of photo paths, e.g. `["/ties/bm-001-front.jpg", "/ties/bm-001-detail.jpg"]` |
-| `tags` | `bestseller`, `new`, `limited` |
+| `material`, `width`, `length` + `_ar` | hidden on the site while `null`. Fill them in to show them |
+| `style` | `occasions`, `suits`, `shirts`, `season` (ids from `catalog.json`) and `knot` (id from `guide.json`) |
+| `featured` | `1`, `2`, `3`… = order in "Featured"; the first three appear on the home page. `null` = not featured |
+| `addedOn` | date, used by the "Newest" sort |
+| `tags` | badge on the card: `bestseller`, `new`, `limited` |
+| `images`, `thumb` | photos, and the small version for the grid |
+| `palette` | colours for the illustrated tie, used only if there is no photo |
+| `sourcePhotos` | original file names of the full-size photos |
 
-**Adding photos:** put the files in `public/ties/` and list them in `images`. Once a tie has photos they replace the illustration everywhere. Portrait 3:4 photos look best.
+The full-size originals are not part of this project; the site only uses the web copies in `public/ties/`.
 
 There is no stock / sold-out system on purpose: customers can order any tie, and if one isn't available you suggest an alternative in the chat.
 

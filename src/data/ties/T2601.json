@@ -1,0 +1,58 @@
+{
+  "id": "T2601",
+  "slug": "t2601-tonal-rosette",
+  "active": true,
+  "name": "Tonal Rosette",
+  "name_ar": "وردة كحلية",
+  "description": "Rounded rosettes drawn in lighter blue on navy.",
+  "description_ar": "وريدات دائرية مرسومة بأزرق أفتح على أرضية كحلية.",
+  "collection": "atelier",
+  "color": "navy",
+  "accentColors": [
+    "blue"
+  ],
+  "pattern": "medallion",
+  "price": 50,
+  "compareAt": null,
+  "material": null,
+  "material_ar": null,
+  "width": null,
+  "width_ar": null,
+  "length": null,
+  "length_ar": null,
+  "style": {
+    "occasions": [
+      "work",
+      "ceremony",
+      "wedding"
+    ],
+    "suits": [
+      "navy",
+      "grey",
+      "charcoal"
+    ],
+    "shirts": [
+      "white",
+      "light-blue",
+      "pink"
+    ],
+    "season": "all",
+    "knot": "half-windsor"
+  },
+  "featured": null,
+  "addedOn": "2026-12-15",
+  "tags": [],
+  "palette": {
+    "base": "#1d2737",
+    "accent": "#2f6ea3"
+  },
+  "images": [
+    "/ties/T2601-1.webp",
+    "/ties/T2601-2.webp"
+  ],
+  "thumb": "/ties/T2601-small.webp",
+  "sourcePhotos": [
+    "ربطة عنق جاكار كحلية بنقوش دائرية-4.png",
+    "BELLMONT_39.jpg"
+  ]
+}

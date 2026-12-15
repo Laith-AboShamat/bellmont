@@ -1,0 +1,55 @@
+{
+  "id": "T4001",
+  "slug": "t4001-meadow-twill",
+  "active": true,
+  "name": "Meadow Twill",
+  "name_ar": "تويل المروج",
+  "description": "Fresh grass green with a bold diagonal rib.",
+  "description_ar": "أخضر عشبي منعش بتضليع قطري واضح.",
+  "collection": "signature",
+  "color": "green",
+  "accentColors": [],
+  "pattern": "solid",
+  "price": 50,
+  "compareAt": null,
+  "material": null,
+  "material_ar": null,
+  "width": null,
+  "width_ar": null,
+  "length": null,
+  "length_ar": null,
+  "style": {
+    "occasions": [
+      "casual",
+      "wedding"
+    ],
+    "suits": [
+      "navy",
+      "brown",
+      "grey"
+    ],
+    "shirts": [
+      "white",
+      "cream",
+      "light-blue"
+    ],
+    "season": "warm",
+    "knot": "four-in-hand"
+  },
+  "featured": null,
+  "addedOn": "2026-12-15",
+  "tags": [],
+  "palette": {
+    "base": "#556939",
+    "accent": "#556939"
+  },
+  "images": [
+    "/ties/T4001-1.webp",
+    "/ties/T4001-2.webp"
+  ],
+  "thumb": "/ties/T4001-small.webp",
+  "sourcePhotos": [
+    "ربطة عنق فاخرة بلفّة أنيقة-1.png",
+    "BELLMONT_58.jpg"
+  ]
+}

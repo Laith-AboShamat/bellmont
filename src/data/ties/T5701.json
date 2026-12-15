@@ -1,0 +1,56 @@
+{
+  "id": "T5701",
+  "slug": "t5701-burgundy-bloom",
+  "active": true,
+  "name": "Burgundy Bloom",
+  "name_ar": "زهور عنابية",
+  "description": "Dark burgundy branches in flower over a rose-tinted twill.",
+  "description_ar": "أغصان مزهرة بلون عنابي داكن على تويل مائل للوردي.",
+  "collection": "garden",
+  "color": "burgundy",
+  "accentColors": [],
+  "pattern": "floral",
+  "price": 50,
+  "compareAt": null,
+  "material": null,
+  "material_ar": null,
+  "width": null,
+  "width_ar": null,
+  "length": null,
+  "length_ar": null,
+  "style": {
+    "occasions": [
+      "wedding",
+      "evening",
+      "ceremony"
+    ],
+    "suits": [
+      "navy",
+      "charcoal",
+      "grey"
+    ],
+    "shirts": [
+      "white",
+      "light-blue",
+      "pink"
+    ],
+    "season": "all",
+    "knot": "windsor"
+  },
+  "featured": null,
+  "addedOn": "2026-12-15",
+  "tags": [],
+  "palette": {
+    "base": "#582f35",
+    "accent": "#582f35"
+  },
+  "images": [
+    "/ties/T5701-1.webp",
+    "/ties/T5701-2.webp"
+  ],
+  "thumb": "/ties/T5701-small.webp",
+  "sourcePhotos": [
+    "ربطة عنق بورغندية بنقوش داماسك زهرية-1.png",
+    "BELLMONT_37.jpg"
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "id": "T2106",
+  "slug": "t2106-copper-dusk",
+  "active": true,
+  "name": "Copper Dusk",
+  "name_ar": "غسق نحاسي",
+  "description": "Navy and copper threads woven together, shifting tone as the light moves.",
+  "description_ar": "خيوط كحلية ونحاسية منسوجة معاً، يتبدّل لونها مع حركة الضوء.",
+  "collection": "signature",
+  "color": "navy",
+  "accentColors": [
+    "brown"
+  ],
+  "pattern": "weave",
+  "price": 50,
+  "compareAt": null,
+  "material": null,
+  "material_ar": null,
+  "width": null,
+  "width_ar": null,
+  "length": null,
+  "length_ar": null,
+  "style": {
+    "occasions": [
+      "work",
+      "evening",
+      "casual"
+    ],
+    "suits": [
+      "navy",
+      "grey",
+      "charcoal"
+    ],
+    "shirts": [
+      "white",
+      "light-blue",
+      "pink"
+    ],
+    "season": "cool",
+    "knot": "half-windsor"
+  },
+  "featured": 4,
+  "addedOn": "2026-12-15",
+  "tags": [],
+  "palette": {
+    "base": "#373641",
+    "accent": "#4b3026"
+  },
+  "images": [
+    "/ties/T2106-1.webp",
+    "/ties/T2106-3.webp",
+    "/ties/T2106-2.webp"
+  ],
+  "thumb": "/ties/T2106-small.webp",
+  "sourcePhotos": [
+    "ربطة عنق فاخرة ملفوفة-3.png",
+    "صورة ChatGPT 14 ديسمبر 2026، 10_50_18 م-3.png",
+    "BELLMONT_63.jpg"
+  ]
+}

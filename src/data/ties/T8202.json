@@ -1,0 +1,58 @@
+{
+  "id": "T8202",
+  "slug": "t8202-copper-regiment",
+  "active": true,
+  "name": "Copper Regiment",
+  "name_ar": "خطوط نحاسية",
+  "description": "Copper bands and paired ivory lines on dark brown.",
+  "description_ar": "أشرطة نحاسية وخطوط عاجية مزدوجة على بني داكن.",
+  "collection": "heritage",
+  "color": "brown",
+  "accentColors": [
+    "beige"
+  ],
+  "pattern": "stripe",
+  "price": 50,
+  "compareAt": null,
+  "material": null,
+  "material_ar": null,
+  "width": null,
+  "width_ar": null,
+  "length": null,
+  "length_ar": null,
+  "style": {
+    "occasions": [
+      "work",
+      "casual",
+      "wedding"
+    ],
+    "suits": [
+      "navy",
+      "brown",
+      "beige"
+    ],
+    "shirts": [
+      "white",
+      "cream",
+      "light-blue"
+    ],
+    "season": "cool",
+    "knot": "half-windsor"
+  },
+  "featured": null,
+  "addedOn": "2026-12-15",
+  "tags": [],
+  "palette": {
+    "base": "#593e33",
+    "accent": "#b99468"
+  },
+  "images": [
+    "/ties/T8202-1.webp",
+    "/ties/T8202-2.webp"
+  ],
+  "thumb": "/ties/T8202-small.webp",
+  "sourcePhotos": [
+    "ربطة عنق بنية بخطوط نحاسية وعاجية-4.png",
+    "BELLMONT_08.jpg"
+  ]
+}

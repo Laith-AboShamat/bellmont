@@ -1,0 +1,58 @@
+{
+  "id": "T2801",
+  "slug": "t2801-navy-paisley",
+  "active": true,
+  "name": "Navy Paisley",
+  "name_ar": "بيزلي كحلي",
+  "description": "Paisley in thin blue outline, barely lighter than its navy ground.",
+  "description_ar": "بيزلي بخطوط زرقاء رفيعة، أفتح بقليل من أرضيته الكحلية.",
+  "collection": "garden",
+  "color": "navy",
+  "accentColors": [
+    "blue"
+  ],
+  "pattern": "paisley",
+  "price": 50,
+  "compareAt": null,
+  "material": null,
+  "material_ar": null,
+  "width": null,
+  "width_ar": null,
+  "length": null,
+  "length_ar": null,
+  "style": {
+    "occasions": [
+      "work",
+      "wedding",
+      "ceremony"
+    ],
+    "suits": [
+      "navy",
+      "grey",
+      "charcoal"
+    ],
+    "shirts": [
+      "white",
+      "light-blue",
+      "pink"
+    ],
+    "season": "all",
+    "knot": "half-windsor"
+  },
+  "featured": null,
+  "addedOn": "2026-12-15",
+  "tags": [],
+  "palette": {
+    "base": "#121d2d",
+    "accent": "#2f6ea3"
+  },
+  "images": [
+    "/ties/T2801-1.webp",
+    "/ties/T2801-2.webp"
+  ],
+  "thumb": "/ties/T2801-small.webp",
+  "sourcePhotos": [
+    "ربطة عنق كحلية بنقوش بايزلي دقيقة-4.png",
+    "BELLMONT_35.jpg"
+  ]
+}

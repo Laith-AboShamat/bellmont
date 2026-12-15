@@ -1,0 +1,56 @@
+{
+  "id": "T2105",
+  "slug": "t2105-pebbled-navy",
+  "active": true,
+  "name": "Pebbled Navy",
+  "name_ar": "كحلي مرصوف",
+  "description": "A raised, pebble-like weave in rich navy.",
+  "description_ar": "نسيج بارز يشبه الحصى بلون كحلي غني.",
+  "collection": "signature",
+  "color": "navy",
+  "accentColors": [],
+  "pattern": "weave",
+  "price": 50,
+  "compareAt": null,
+  "material": null,
+  "material_ar": null,
+  "width": null,
+  "width_ar": null,
+  "length": null,
+  "length_ar": null,
+  "style": {
+    "occasions": [
+      "work",
+      "ceremony",
+      "wedding"
+    ],
+    "suits": [
+      "navy",
+      "grey",
+      "charcoal"
+    ],
+    "shirts": [
+      "white",
+      "light-blue",
+      "pink"
+    ],
+    "season": "all",
+    "knot": "half-windsor"
+  },
+  "featured": null,
+  "addedOn": "2026-12-15",
+  "tags": [],
+  "palette": {
+    "base": "#1d232f",
+    "accent": "#1d232f"
+  },
+  "images": [
+    "/ties/T2105-1.webp",
+    "/ties/T2105-2.webp"
+  ],
+  "thumb": "/ties/T2105-small.webp",
+  "sourcePhotos": [
+    "صورة ChatGPT 14 ديسمبر 2026، 10_50_19 م-5.png",
+    "BELLMONT_65.jpg"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "id": "T1101",
+  "slug": "t1101-charcoal-weave",
+  "active": true,
+  "name": "Charcoal Weave",
+  "name_ar": "نسيج فحمي",
+  "description": "Solid charcoal with a visible, matte weave. An easy partner for any suit.",
+  "description_ar": "فحمي سادة بنسيج بارز مطفي. سهل التنسيق مع أي بدلة.",
+  "collection": "signature",
+  "color": "grey",
+  "accentColors": [],
+  "pattern": "weave",
+  "price": 50,
+  "compareAt": null,
+  "material": null,
+  "material_ar": null,
+  "width": null,
+  "width_ar": null,
+  "length": null,
+  "length_ar": null,
+  "style": {
+    "occasions": [
+      "work",
+      "casual"
+    ],
+    "suits": [
+      "charcoal",
+      "navy",
+      "black"
+    ],
+    "shirts": [
+      "white",
+      "light-blue",
+      "pink"
+    ],
+    "season": "all",
+    "knot": "four-in-hand"
+  },
+  "featured": null,
+  "addedOn": "2026-12-15",
+  "tags": [],
+  "palette": {
+    "base": "#3e4345",
+    "accent": "#3e4345"
+  },
+  "images": [
+    "/ties/T1101-1.webp",
+    "/ties/T1101-2.webp"
+  ],
+  "thumb": "/ties/T1101-small.webp",
+  "sourcePhotos": [
+    "ربطة عنق رمادية بنسيج جاكار-2.png",
+    "BELLMONT_06.jpg"
+  ]
+}

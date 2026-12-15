@@ -1,0 +1,58 @@
+{
+  "id": "T0702",
+  "slug": "t0702-scattered-bloom",
+  "active": true,
+  "name": "Scattered Bloom",
+  "name_ar": "زهور متناثرة",
+  "description": "Small outlined flowers with burgundy hearts, scattered lightly on black.",
+  "description_ar": "زهور صغيرة محدّدة بقلوب عنابية، متناثرة بخفة على الأسود.",
+  "collection": "evening",
+  "color": "black",
+  "accentColors": [
+    "burgundy",
+    "grey"
+  ],
+  "pattern": "floral",
+  "price": 50,
+  "compareAt": null,
+  "material": null,
+  "material_ar": null,
+  "width": null,
+  "width_ar": null,
+  "length": null,
+  "length_ar": null,
+  "style": {
+    "occasions": [
+      "work",
+      "evening",
+      "casual"
+    ],
+    "suits": [
+      "black",
+      "charcoal",
+      "grey"
+    ],
+    "shirts": [
+      "white",
+      "light-grey"
+    ],
+    "season": "all",
+    "knot": "four-in-hand"
+  },
+  "featured": null,
+  "addedOn": "2026-12-15",
+  "tags": [],
+  "palette": {
+    "base": "#1e1e1e",
+    "accent": "#6b1424"
+  },
+  "images": [
+    "/ties/T0702-1.webp",
+    "/ties/T0702-2.webp"
+  ],
+  "thumb": "/ties/T0702-small.webp",
+  "sourcePhotos": [
+    "ربطة عنق فحمية بزخارف زهرية-3.png",
+    "BELLMONT_14.jpg"
+  ]
+}

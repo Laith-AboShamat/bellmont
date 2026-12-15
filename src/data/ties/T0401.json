@@ -1,0 +1,56 @@
+{
+  "id": "T0401",
+  "slug": "t0401-chainlink-check",
+  "active": true,
+  "name": "Chainlink Check",
+  "name_ar": "مربعات السلسلة",
+  "description": "Black squares alternate with fine silver ringwork in a crisp miniature check.",
+  "description_ar": "مربعات سوداء تتناوب مع حلقات فضية دقيقة في نقشة مربعات مصغّرة.",
+  "collection": "evening",
+  "color": "black",
+  "accentColors": [
+    "grey"
+  ],
+  "pattern": "check",
+  "price": 50,
+  "compareAt": null,
+  "material": null,
+  "material_ar": null,
+  "width": null,
+  "width_ar": null,
+  "length": null,
+  "length_ar": null,
+  "style": {
+    "occasions": [
+      "work",
+      "evening"
+    ],
+    "suits": [
+      "black",
+      "charcoal",
+      "grey"
+    ],
+    "shirts": [
+      "white",
+      "light-grey"
+    ],
+    "season": "all",
+    "knot": "half-windsor"
+  },
+  "featured": null,
+  "addedOn": "2026-12-15",
+  "tags": [],
+  "palette": {
+    "base": "#36383a",
+    "accent": "#4b5154"
+  },
+  "images": [
+    "/ties/T0401-1.webp",
+    "/ties/T0401-2.webp"
+  ],
+  "thumb": "/ties/T0401-small.webp",
+  "sourcePhotos": [
+    "ربطة عنق فاخرة مطوية على خلفية بيضاء-5.png",
+    "BELLMONT_59.jpg"
+  ]
+}

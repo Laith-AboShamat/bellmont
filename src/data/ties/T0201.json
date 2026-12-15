@@ -1,0 +1,56 @@
+{
+  "id": "T0201",
+  "slug": "t0201-shadow-stripe",
+  "active": true,
+  "name": "Shadow Stripe",
+  "name_ar": "خطوط الظل",
+  "description": "Charcoal stripes over a textured black ground. Black on black, seen up close.",
+  "description_ar": "خطوط فحمية على أرضية سوداء بارزة النسيج. أسود على أسود، يظهر جماله عن قرب.",
+  "collection": "heritage",
+  "color": "black",
+  "accentColors": [
+    "grey"
+  ],
+  "pattern": "stripe",
+  "price": 50,
+  "compareAt": null,
+  "material": null,
+  "material_ar": null,
+  "width": null,
+  "width_ar": null,
+  "length": null,
+  "length_ar": null,
+  "style": {
+    "occasions": [
+      "work",
+      "evening"
+    ],
+    "suits": [
+      "black",
+      "charcoal",
+      "grey"
+    ],
+    "shirts": [
+      "white",
+      "light-grey"
+    ],
+    "season": "all",
+    "knot": "half-windsor"
+  },
+  "featured": null,
+  "addedOn": "2026-12-15",
+  "tags": [],
+  "palette": {
+    "base": "#212324",
+    "accent": "#4b5154"
+  },
+  "images": [
+    "/ties/T0201-1.webp",
+    "/ties/T0201-2.webp"
+  ],
+  "thumb": "/ties/T0201-small.webp",
+  "sourcePhotos": [
+    "ربطة عنق جاكار سوداء بخطوط مائلة-2.png",
+    "BELLMONT_18.jpg"
+  ]
+}

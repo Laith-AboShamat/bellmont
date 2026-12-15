@@ -5,7 +5,7 @@ import { X } from 'lucide-react'
 import TieVisual from './TieVisual'
 import HeartButton from './HeartButton'
 import { WhatsAppIcon } from './Icons'
-import { findCollection, formatPrice, tieOrderLine, whatsappLink } from '../lib'
+import { findCollection, findColor, findPattern, formatPrice, tieOrderLine, whatsappLink } from '../lib'
 import { useBag } from '../context/BagContext'
 import { useLang } from '../i18n'
 import { Specs, btn, cx, eyebrow, linkUnderline, overlay } from '../ui'
@@ -43,8 +43,8 @@ export default function QuickView({ tie, onClose }) {
             <button className="absolute end-3.5 top-3.5 z-2 grid h-10 w-10 place-items-center" onClick={onClose} aria-label={t('close')}>
               <X size={22} strokeWidth={1.3} />
             </button>
-            <div className="grid min-h-[300px] place-items-center bg-linear-160 from-cream to-cream-2 p-10 lg:min-h-[420px]">
-              <TieVisual tie={tie} alt={L(tie, 'name')} artClass="h-[300px] max-h-[60vh] w-auto lg:h-[440px]" />
+            <div className="grid min-h-[300px] place-items-center overflow-hidden bg-linear-160 from-cream to-cream-2 lg:min-h-[420px]">
+              <TieVisual tie={tie} alt={L(tie, 'name')} artClass="h-[300px] max-h-[60vh] w-auto lg:h-[440px]" photoClass="aspect-[4/5] h-full w-full object-cover max-lg:max-h-[46vh]" sizes="(min-width: 1024px) 450px, 100vw" />
             </div>
             <div className="flex flex-col items-start gap-3.5 px-6 py-[30px] lg:px-10 lg:py-12">
               <span className={cx(eyebrow, 'text-gold-deep')}>{L(findCollection(tie.collection), 'name')}</span>
@@ -56,6 +56,8 @@ export default function QuickView({ tie, onClose }) {
               <p className="text-muted">{L(tie, 'description')}</p>
               <Specs
                 items={[
+                  [t('colour'), L(findColor(tie.color), 'name')],
+                  [t('pattern'), L(findPattern(tie.pattern), 'name')],
                   [t('material'), L(tie, 'material')],
                   [t('width'), L(tie, 'width')],
                   [t('length'), L(tie, 'length')],

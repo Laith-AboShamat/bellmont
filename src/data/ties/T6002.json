@@ -1,0 +1,55 @@
+{
+  "id": "T6002",
+  "slug": "t6002-ruby-twill",
+  "active": true,
+  "name": "Ruby Twill",
+  "name_ar": "تويل ياقوتي",
+  "description": "Deep ruby with a fine diagonal texture. A power tie with polish.",
+  "description_ar": "ياقوتي عميق بملمس قطري ناعم. ربطة القوة بلمسة راقية.",
+  "collection": "signature",
+  "color": "red",
+  "accentColors": [],
+  "pattern": "solid",
+  "price": 50,
+  "compareAt": null,
+  "material": null,
+  "material_ar": null,
+  "width": null,
+  "width_ar": null,
+  "length": null,
+  "length_ar": null,
+  "style": {
+    "occasions": [
+      "work",
+      "wedding",
+      "ceremony"
+    ],
+    "suits": [
+      "navy",
+      "charcoal",
+      "black"
+    ],
+    "shirts": [
+      "white",
+      "light-blue"
+    ],
+    "season": "all",
+    "knot": "half-windsor"
+  },
+  "featured": null,
+  "addedOn": "2026-12-15",
+  "tags": [],
+  "palette": {
+    "base": "#8b1536",
+    "accent": "#8b1536"
+  },
+  "images": [
+    "/ties/T6002-1.webp",
+    "/ties/T6002-2.webp"
+  ],
+  "thumb": "/ties/T6002-small.webp",
+  "sourcePhotos": [
+    "ربطة عنق فاخرة ملفوفة على خلفية بيضاء-5.png",
+    "BELLMONT_51.jpg"
+  ]
+}

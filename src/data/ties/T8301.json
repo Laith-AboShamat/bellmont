@@ -1,0 +1,60 @@
+{
+  "id": "T8301",
+  "slug": "t8301-mocha-pindot",
+  "active": true,
+  "name": "Mocha Pindot",
+  "name_ar": "نقاط الموكا",
+  "description": "Rows of pale pin dots on near-black mocha.",
+  "description_ar": "صفوف من النقاط الفاتحة الدقيقة على موكا قريب من الأسود.",
+  "collection": "atelier",
+  "color": "brown",
+  "accentColors": [
+    "beige"
+  ],
+  "pattern": "dots",
+  "price": 50,
+  "compareAt": null,
+  "material": null,
+  "material_ar": null,
+  "width": null,
+  "width_ar": null,
+  "length": null,
+  "length_ar": null,
+  "style": {
+    "occasions": [
+      "work",
+      "evening",
+      "casual"
+    ],
+    "suits": [
+      "navy",
+      "brown",
+      "beige"
+    ],
+    "shirts": [
+      "white",
+      "cream",
+      "light-blue"
+    ],
+    "season": "cool",
+    "knot": "half-windsor"
+  },
+  "featured": null,
+  "addedOn": "2026-12-15",
+  "tags": [],
+  "palette": {
+    "base": "#352d2c",
+    "accent": "#b99468"
+  },
+  "images": [
+    "/ties/T8301-1.webp",
+    "/ties/T8301-3.webp",
+    "/ties/T8301-2.webp"
+  ],
+  "thumb": "/ties/T8301-small.webp",
+  "sourcePhotos": [
+    "ربطة عنق فاخرة ملفوفة بأناقة-4.png",
+    "صورة ChatGPT 14 ديسمبر 2026، 10_50_17 م-2.png",
+    "BELLMONT_62.jpg"
+  ]
+}

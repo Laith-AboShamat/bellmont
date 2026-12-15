@@ -1,0 +1,53 @@
+{
+  "id": "T2102",
+  "slug": "t2102-navy-grain",
+  "active": true,
+  "name": "Navy Grain",
+  "name_ar": "كحلي محبّب",
+  "description": "Deep navy with a fine, grainy texture. Your Monday-to-Friday tie.",
+  "description_ar": "كحلي عميق بملمس محبّب ناعم. ربطتك لكل أيام العمل.",
+  "collection": "signature",
+  "color": "navy",
+  "accentColors": [],
+  "pattern": "weave",
+  "price": 50,
+  "compareAt": null,
+  "material": null,
+  "material_ar": null,
+  "width": null,
+  "width_ar": null,
+  "length": null,
+  "length_ar": null,
+  "style": {
+    "occasions": [
+      "work",
+      "ceremony"
+    ],
+    "suits": [
+      "navy",
+      "grey",
+      "charcoal"
+    ],
+    "shirts": [
+      "white",
+      "light-blue",
+      "pink"
+    ],
+    "season": "all",
+    "knot": "half-windsor"
+  },
+  "featured": null,
+  "addedOn": "2026-12-15",
+  "tags": [],
+  "palette": {
+    "base": "#1e242f",
+    "accent": "#1e242f"
+  },
+  "images": [
+    "/ties/T2102-1.webp"
+  ],
+  "thumb": "/ties/T2102-small.webp",
+  "sourcePhotos": [
+    "ربطة عنق فاخرة ملفوفة ومتدلية-2.png"
+  ]
+}

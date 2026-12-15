@@ -1,0 +1,58 @@
+{
+  "id": "T8205",
+  "slug": "t8205-ember-stripe",
+  "active": true,
+  "name": "Ember Stripe",
+  "name_ar": "خطوط الجمر",
+  "description": "Copper and black satin stripes across a chunky brown weave.",
+  "description_ar": "خطوط ساتان نحاسية وسوداء على نسيج بني بارز.",
+  "collection": "heritage",
+  "color": "brown",
+  "accentColors": [
+    "black"
+  ],
+  "pattern": "stripe",
+  "price": 50,
+  "compareAt": null,
+  "material": null,
+  "material_ar": null,
+  "width": null,
+  "width_ar": null,
+  "length": null,
+  "length_ar": null,
+  "style": {
+    "occasions": [
+      "work",
+      "casual",
+      "evening"
+    ],
+    "suits": [
+      "navy",
+      "brown",
+      "beige"
+    ],
+    "shirts": [
+      "white",
+      "cream",
+      "light-blue"
+    ],
+    "season": "cool",
+    "knot": "four-in-hand"
+  },
+  "featured": null,
+  "addedOn": "2026-12-15",
+  "tags": [],
+  "palette": {
+    "base": "#463936",
+    "accent": "#151515"
+  },
+  "images": [
+    "/ties/T8205-1.webp",
+    "/ties/T8205-2.webp"
+  ],
+  "thumb": "/ties/T8205-small.webp",
+  "sourcePhotos": [
+    "ربطة عنق فاخرة ملفوفة بأناقة-1.png",
+    "BELLMONT_55.jpg"
+  ]
+}

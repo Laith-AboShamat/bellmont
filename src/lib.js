@@ -3,13 +3,26 @@ import site from './data/site.json'
 
 export { catalog, site }
 
-export const ties = catalog.ties
+/** One file per tie: src/data/ties/<code>.json */
+const allTies = Object.values(import.meta.glob('./data/ties/*.json', { eager: true, import: 'default' })).sort((a, b) => a.id.localeCompare(b.id))
+
+/** Ties shown in the shop. A tie with "active": false is hidden, but old order links to it keep working. */
+export const ties = allTies.filter((t) => t.active !== false)
 export const collections = catalog.collections
 export const colors = catalog.colors
+export const patterns = catalog.patterns
+export const occasions = catalog.occasions
 
-export const findTie = (slug) => ties.find((t) => t.slug === slug)
+export const findTie = (slug) => allTies.find((t) => t.slug === slug)
 export const findCollection = (id) => collections.find((c) => c.id === id)
 export const findColor = (id) => colors.find((c) => c.id === id)
+export const findPattern = (id) => patterns.find((p) => p.id === id)
+
+/** Catalog entries for a tie's style ids, e.g. styleList('suits', ['navy']) */
+export const styleList = (kind, ids = []) => ids.map((id) => catalog[kind].find((x) => x.id === id)).filter(Boolean)
+
+/** The shop's picks first, in the order of their "featured" number. */
+export const byFeatured = (a, b) => (a.featured ?? Infinity) - (b.featured ?? Infinity) || a.id.localeCompare(b.id)
 
 export const formatPrice = (n) => `${Number(n).toLocaleString('en')} ${site.currency}`
 
@@ -58,8 +71,6 @@ function legacyCopy(text) {
   }
 }
 
-/** One line of an order message, e.g. "• Grenadine Burgundy (BM-001) × 1 — 50 ₪" */
+/** One line of an order message, e.g. "• House Medallion (T5601) × 1 — 50 ₪" */
 export const tieOrderLine = (tie, qty = 1, L = (o, f) => o[f]) =>
   `• ${L(tie, 'name')} (${tie.id}) × ${qty} — ${formatPrice(tie.price * qty)}`
-
-export const PATTERNS = ['solid', 'weave', 'twill', 'stripe', 'dots', 'check', 'herringbone', 'foulard']

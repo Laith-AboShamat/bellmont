@@ -1,0 +1,59 @@
+{
+  "id": "T5201",
+  "slug": "t5201-club-stripe",
+  "active": true,
+  "name": "Club Stripe",
+  "name_ar": "خطوط النادي",
+  "description": "Black bars and twin white lines on wine red. A true classic.",
+  "description_ar": "أشرطة سوداء وخطوط بيضاء مزدوجة على لون النبيذ. كلاسيكية أصيلة.",
+  "collection": "heritage",
+  "color": "burgundy",
+  "accentColors": [
+    "black",
+    "grey"
+  ],
+  "pattern": "stripe",
+  "price": 50,
+  "compareAt": null,
+  "material": null,
+  "material_ar": null,
+  "width": null,
+  "width_ar": null,
+  "length": null,
+  "length_ar": null,
+  "style": {
+    "occasions": [
+      "work",
+      "ceremony",
+      "wedding"
+    ],
+    "suits": [
+      "navy",
+      "charcoal",
+      "grey"
+    ],
+    "shirts": [
+      "white",
+      "light-blue",
+      "pink"
+    ],
+    "season": "all",
+    "knot": "half-windsor"
+  },
+  "featured": 5,
+  "addedOn": "2026-12-15",
+  "tags": [],
+  "palette": {
+    "base": "#46252e",
+    "accent": "#151515"
+  },
+  "images": [
+    "/ties/T5201-1.webp",
+    "/ties/T5201-2.webp"
+  ],
+  "thumb": "/ties/T5201-small.webp",
+  "sourcePhotos": [
+    "ربطة عنق خمريّة بخطوط مائلة-3.png",
+    "BELLMONT_41.jpg"
+  ]
+}

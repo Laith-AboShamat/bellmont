@@ -40,7 +40,7 @@ export function Specs({ items, large = false }) {
         large ? 'grid-cols-2 border-y border-line py-[22px] md:grid-cols-3' : 'my-1.5 grid-cols-2 border-t border-line pt-4',
       )}
     >
-      {items.map(([label, value]) => (
+      {items.filter(([, value]) => value).map(([label, value]) => (
         <div key={label} className="flex flex-col">
           <dt className="text-[0.6rem] uppercase tracking-[0.28em] text-gold-deep ar:text-[0.85rem]">{label}</dt>
           <dd className="mt-0.5 flex items-center gap-2 text-[0.95rem]">{value}</dd>

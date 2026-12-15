@@ -1,0 +1,57 @@
+{
+  "id": "T0701",
+  "slug": "t0701-copper-blossom",
+  "active": true,
+  "name": "Copper Blossom",
+  "name_ar": "زهور نحاسية",
+  "description": "Rows of copper blossoms over a dark, patterned ground.",
+  "description_ar": "صفوف من الزهور النحاسية على أرضية داكنة منقوشة.",
+  "collection": "evening",
+  "color": "black",
+  "accentColors": [
+    "brown"
+  ],
+  "pattern": "floral",
+  "price": 50,
+  "compareAt": null,
+  "material": null,
+  "material_ar": null,
+  "width": null,
+  "width_ar": null,
+  "length": null,
+  "length_ar": null,
+  "style": {
+    "occasions": [
+      "evening",
+      "wedding",
+      "casual"
+    ],
+    "suits": [
+      "black",
+      "charcoal",
+      "grey"
+    ],
+    "shirts": [
+      "white",
+      "light-grey"
+    ],
+    "season": "cool",
+    "knot": "half-windsor"
+  },
+  "featured": null,
+  "addedOn": "2026-12-15",
+  "tags": [],
+  "palette": {
+    "base": "#413533",
+    "accent": "#4b3026"
+  },
+  "images": [
+    "/ties/T0701-1.webp",
+    "/ties/T0701-2.webp"
+  ],
+  "thumb": "/ties/T0701-small.webp",
+  "sourcePhotos": [
+    "ربطة عنق فاخرة ملتفة-3.png",
+    "BELLMONT_57.jpg"
+  ]
+}

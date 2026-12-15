@@ -1,0 +1,57 @@
+{
+  "id": "T3202",
+  "slug": "t3202-herringbone-stripe",
+  "active": true,
+  "name": "Herringbone Stripe",
+  "name_ar": "خطوط عظم السمكة",
+  "description": "Silver herringbone bands across bright blue.",
+  "description_ar": "أشرطة فضية بنقشة عظم السمكة على أزرق زاهٍ.",
+  "collection": "heritage",
+  "color": "blue",
+  "accentColors": [
+    "grey"
+  ],
+  "pattern": "stripe",
+  "price": 50,
+  "compareAt": null,
+  "material": null,
+  "material_ar": null,
+  "width": null,
+  "width_ar": null,
+  "length": null,
+  "length_ar": null,
+  "style": {
+    "occasions": [
+      "work",
+      "wedding",
+      "casual"
+    ],
+    "suits": [
+      "navy",
+      "grey",
+      "beige"
+    ],
+    "shirts": [
+      "white",
+      "light-blue"
+    ],
+    "season": "all",
+    "knot": "half-windsor"
+  },
+  "featured": null,
+  "addedOn": "2026-12-15",
+  "tags": [],
+  "palette": {
+    "base": "#4b6781",
+    "accent": "#4b5154"
+  },
+  "images": [
+    "/ties/T3202-1.webp",
+    "/ties/T3202-2.webp"
+  ],
+  "thumb": "/ties/T3202-small.webp",
+  "sourcePhotos": [
+    "ربطة عنق زرقاء بنقش متعرج فضي-5.png",
+    "BELLMONT_38.jpg"
+  ]
+}

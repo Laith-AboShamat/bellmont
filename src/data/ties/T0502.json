@@ -1,0 +1,56 @@
+{
+  "id": "T0502",
+  "slug": "t0502-midnight-mosaic",
+  "active": true,
+  "name": "Midnight Mosaic",
+  "name_ar": "فسيفساء الليل",
+  "description": "A faint mosaic of stars and circles with a hint of burgundy, almost hidden in the black.",
+  "description_ar": "فسيفساء خافتة من النجوم والدوائر بلمسة عنابية، تكاد تختفي في الأسود.",
+  "collection": "evening",
+  "color": "black",
+  "accentColors": [
+    "burgundy"
+  ],
+  "pattern": "geometric",
+  "price": 50,
+  "compareAt": null,
+  "material": null,
+  "material_ar": null,
+  "width": null,
+  "width_ar": null,
+  "length": null,
+  "length_ar": null,
+  "style": {
+    "occasions": [
+      "work",
+      "evening"
+    ],
+    "suits": [
+      "black",
+      "charcoal",
+      "grey"
+    ],
+    "shirts": [
+      "white",
+      "light-grey"
+    ],
+    "season": "cool",
+    "knot": "half-windsor"
+  },
+  "featured": null,
+  "addedOn": "2026-12-15",
+  "tags": [],
+  "palette": {
+    "base": "#1f1f1f",
+    "accent": "#6b1424"
+  },
+  "images": [
+    "/ties/T0502-1.webp",
+    "/ties/T0502-2.webp"
+  ],
+  "thumb": "/ties/T0502-small.webp",
+  "sourcePhotos": [
+    "ربطة عنق فحمية بنقوش هندسية ولمسات بورغندية-3.png",
+    "BELLMONT_30.jpg"
+  ]
+}

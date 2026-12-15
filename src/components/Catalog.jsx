@@ -1,22 +1,28 @@
-import { useCallback, useMemo, useState } from 'react'
+import { useCallback, useEffect, useMemo, useState } from 'react'
 import { AnimatePresence, LayoutGroup, motion } from 'framer-motion'
 import { ChevronDown, Search, SlidersHorizontal, X } from 'lucide-react'
 import TieCard from './TieCard'
 import QuickView from './QuickView'
 import Reveal from './Reveal'
-import { collections, colors, PATTERNS, ties } from '../lib'
+import { byFeatured, catalog, collections, colors, occasions, patterns, ties } from '../lib'
+import { createSearch } from '../search'
 import { useLang } from '../i18n'
 import { btn, container, cx, eyebrow, linkUnderline, sectionHead, sectionTitle } from '../ui'
 
 const SORTS = {
-  featured: { key: 'sortFeatured', fn: (a, b) => b.tags.includes('bestseller') - a.tags.includes('bestseller') },
-  new: { key: 'sortNew', fn: (a, b) => b.tags.includes('new') - a.tags.includes('new') },
+  featured: { key: 'sortFeatured', fn: byFeatured },
+  new: { key: 'sortNew', fn: (a, b) => b.addedOn.localeCompare(a.addedOn) || byFeatured(a, b) },
   name: { key: 'sortName', fn: (a, b, L) => L(a, 'name').localeCompare(L(b, 'name')) },
 }
 
-const usedPatterns = PATTERNS.filter((p) => ties.some((t) => t.pattern === p))
+const PAGE = 16
+const usedPatterns = patterns.filter((p) => ties.some((t) => t.pattern === p.id))
+const usedOccasions = occasions.filter((o) => ties.some((t) => t.style?.occasions.includes(o.id)))
 const usedColors = colors.filter((c) => ties.some((t) => t.color === c.id))
 
+const search = createSearch(ties, catalog)
+
+const chip = (on) => cx('rounded-full border px-[15px] py-[7px] text-[0.78rem] transition', on ? 'border-burgundy bg-burgundy text-cream' : 'border-line hover:border-burgundy')
 const toolBtn =
   'inline-flex flex-1 items-center justify-center gap-2 border px-[18px] py-2.5 text-[0.72rem] uppercase tracking-[0.18em] text-burgundy-deep transition-colors hover:border-burgundy md:flex-none ar:text-[0.85rem]'
 const filterLabel = 'text-[0.66rem] uppercase tracking-[0.3em] text-muted ar:text-[0.85rem]'
@@ -26,6 +32,8 @@ export default function Catalog() {
   const [collection, setCollection] = useState('all')
   const [color, setColor] = useState(null)
   const [pattern, setPattern] = useState('all')
+  const [occasion, setOccasion] = useState('all')
+  const [limit, setLimit] = useState(PAGE)
   const [query, setQuery] = useState('')
   const [sort, setSort] = useState('featured')
   const [quick, setQuick] = useState(null)
@@ -33,20 +41,25 @@ export default function Catalog() {
   const closeQuick = useCallback(() => setQuick(null), [])
 
   const results = useMemo(() => {
-    const q = query.trim().toLowerCase()
+    const found = search(query)
     return ties
       .filter((x) => collection === 'all' || x.collection === collection)
       .filter((x) => !color || x.color === color)
       .filter((x) => pattern === 'all' || x.pattern === pattern)
-      .filter((x) => !q || [x.name, x.name_ar, x.description, x.description_ar, x.material, x.material_ar, x.id].join(' ').toLowerCase().includes(q))
+      .filter((x) => occasion === 'all' || x.style?.occasions.includes(occasion))
+      .filter(found)
       .sort((a, b) => SORTS[sort].fn(a, b, L))
-  }, [collection, color, pattern, query, sort, L])
+  }, [collection, color, pattern, occasion, query, sort, L])
 
-  const active = collection !== 'all' || color || pattern !== 'all' || query
+  // a new selection starts again from the first page
+  useEffect(() => setLimit(PAGE), [collection, color, pattern, occasion, query, sort])
+
+  const active = collection !== 'all' || color || pattern !== 'all' || occasion !== 'all' || query
   const reset = () => {
     setCollection('all')
     setColor(null)
     setPattern('all')
+    setOccasion('all')
     setQuery('')
   }
   const current = collections.find((c) => c.id === collection)
@@ -130,38 +143,36 @@ export default function Catalog() {
               <div className="flex flex-wrap gap-9 border-b border-line py-[26px]">
                 <div className="flex flex-col gap-3">
                   <span className={filterLabel}>{t('colour')}</span>
-                  <div className="flex flex-wrap gap-2.5">
+                  <div className="flex flex-wrap gap-2">
                     {usedColors.map((c) => (
                       <button
                         key={c.id}
-                        className={cx(
-                          'h-[30px] w-[30px] rounded-full bg-(--sw) transition hover:scale-110',
-                          color === c.id
-                            ? 'shadow-[0_0_0_2px_var(--color-paper),0_0_0_3px_var(--color-burgundy)]'
-                            : 'shadow-[0_0_0_1px_var(--color-line)]',
-                        )}
-                        style={{ '--sw': c.hex }}
+                        className={cx(chip(color === c.id), 'inline-flex items-center gap-2 ps-[9px]')}
                         onClick={() => setColor(color === c.id ? null : c.id)}
-                        title={L(c, 'name')}
-                        aria-label={L(c, 'name')}
                         aria-pressed={color === c.id}
-                      />
+                      >
+                        <i className="h-[18px] w-[18px] rounded-full shadow-[0_0_0_1px_rgb(255_255_255/0.5),0_0_0_2px_var(--color-line)]" style={{ background: c.hex }} />
+                        {L(c, 'name')}
+                      </button>
                     ))}
                   </div>
                 </div>
                 <div className="flex flex-col gap-3">
                   <span className={filterLabel}>{t('pattern')}</span>
                   <div className="flex flex-wrap gap-2">
-                    {['all', ...usedPatterns].map((p) => (
-                      <button
-                        key={p}
-                        className={cx(
-                          'rounded-full border px-[15px] py-[7px] text-[0.78rem] transition',
-                          pattern === p ? 'border-burgundy bg-burgundy text-cream' : 'border-line hover:border-burgundy',
-                        )}
-                        onClick={() => setPattern(p)}
-                      >
-                        {p === 'all' ? t('all') : t('patterns')[p]}
+                    {[{ id: 'all', name: t('all') }, ...usedPatterns].map((p) => (
+                      <button key={p.id} className={chip(pattern === p.id)} onClick={() => setPattern(p.id)} aria-pressed={pattern === p.id}>
+                        {L(p, 'name')}
+                      </button>
+                    ))}
+                  </div>
+                </div>
+                <div className="flex flex-col gap-3">
+                  <span className={filterLabel}>{t('occasion')}</span>
+                  <div className="flex flex-wrap gap-2">
+                    {[{ id: 'all', name: t('all') }, ...usedOccasions].map((o) => (
+                      <button key={o.id} className={chip(occasion === o.id)} onClick={() => setOccasion(o.id)} aria-pressed={occasion === o.id}>
+                        {L(o, 'name')}
                       </button>
                     ))}
                   </div>
@@ -183,12 +194,19 @@ export default function Catalog() {
         </div>
 
         <motion.div layout className="grid grid-cols-2 gap-x-3.5 gap-y-8 md:grid-cols-3 md:gap-x-[26px] md:gap-y-11 xl:grid-cols-4">
-          <AnimatePresence mode="popLayout">
-            {results.map((x, i) => (
-              <TieCard key={x.slug} tie={x} index={i} onQuickView={setQuick} />
-            ))}
-          </AnimatePresence>
+          {/* no exit animation: ties that don't match must disappear at once */}
+          {results.slice(0, limit).map((x, i) => (
+            <TieCard key={x.slug} tie={x} index={i % PAGE} onQuickView={setQuick} />
+          ))}
         </motion.div>
+
+        {results.length > limit && (
+          <div className="mt-14 flex justify-center">
+            <button className={btn.outline} onClick={() => setLimit((n) => n + PAGE)}>
+              {t('showMore')} ({results.length - limit})
+            </button>
+          </div>
+        )}
 
         {results.length === 0 && (
           <motion.div className="flex flex-col items-center gap-4 py-[60px] text-center text-muted" initial={{ opacity: 0 }} animate={{ opacity: 1 }}>

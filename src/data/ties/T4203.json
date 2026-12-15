@@ -1,0 +1,59 @@
+{
+  "id": "T4203",
+  "slug": "t4203-forest-bar-stripe",
+  "active": true,
+  "name": "Forest Bar Stripe",
+  "name_ar": "خطوط الغابة العريضة",
+  "description": "Wide bars of forest green and charcoal, edged with a thin copper line.",
+  "description_ar": "أشرطة عريضة من الأخضر الغابي والفحمي، يحدّها خط نحاسي رفيع.",
+  "collection": "heritage",
+  "color": "green",
+  "accentColors": [
+    "grey",
+    "brown"
+  ],
+  "pattern": "stripe",
+  "price": 50,
+  "compareAt": null,
+  "material": null,
+  "material_ar": null,
+  "width": null,
+  "width_ar": null,
+  "length": null,
+  "length_ar": null,
+  "style": {
+    "occasions": [
+      "work",
+      "casual",
+      "evening"
+    ],
+    "suits": [
+      "navy",
+      "brown",
+      "grey"
+    ],
+    "shirts": [
+      "white",
+      "cream",
+      "light-blue"
+    ],
+    "season": "cool",
+    "knot": "half-windsor"
+  },
+  "featured": null,
+  "addedOn": "2026-12-15",
+  "tags": [],
+  "palette": {
+    "base": "#29312c",
+    "accent": "#4b5154"
+  },
+  "images": [
+    "/ties/T4203-1.webp",
+    "/ties/T4203-2.webp"
+  ],
+  "thumb": "/ties/T4203-small.webp",
+  "sourcePhotos": [
+    "ربطة عنق مخططة بالأخضر الغابي والفحمي-3.png",
+    "BELLMONT_09.jpg"
+  ]
+}

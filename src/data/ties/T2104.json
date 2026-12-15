@@ -1,0 +1,56 @@
+{
+  "id": "T2104",
+  "slug": "t2104-linen-look-navy",
+  "active": true,
+  "name": "Linen-Look Navy",
+  "name_ar": "كحلي بمظهر الكتان",
+  "description": "Soft navy with the slubby look of linen. Relaxed, yet still sharp.",
+  "description_ar": "كحلي ناعم بمظهر خيوط الكتان. مريح للعين ومرتب في آن واحد.",
+  "collection": "signature",
+  "color": "navy",
+  "accentColors": [],
+  "pattern": "weave",
+  "price": 50,
+  "compareAt": null,
+  "material": null,
+  "material_ar": null,
+  "width": null,
+  "width_ar": null,
+  "length": null,
+  "length_ar": null,
+  "style": {
+    "occasions": [
+      "work",
+      "casual",
+      "wedding"
+    ],
+    "suits": [
+      "navy",
+      "grey",
+      "charcoal"
+    ],
+    "shirts": [
+      "white",
+      "light-blue",
+      "pink"
+    ],
+    "season": "all",
+    "knot": "four-in-hand"
+  },
+  "featured": null,
+  "addedOn": "2026-12-15",
+  "tags": [],
+  "palette": {
+    "base": "#1f2835",
+    "accent": "#1f2835"
+  },
+  "images": [
+    "/ties/T2104-1.webp",
+    "/ties/T2104-2.webp"
+  ],
+  "thumb": "/ties/T2104-small.webp",
+  "sourcePhotos": [
+    "ربطة عنق كحلية بنسيج كتاني-3.png",
+    "BELLMONT_48.jpg"
+  ]
+}

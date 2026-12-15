@@ -1,0 +1,55 @@
+{
+  "id": "T0002",
+  "slug": "t0002-black-satin",
+  "active": true,
+  "name": "Black Satin",
+  "name_ar": "ساتان أسود",
+  "description": "Smooth black satin with a soft glow. Made for formal evenings.",
+  "description_ar": "ساتان أسود أملس بلمعة ناعمة. مثالي للسهرات الرسمية.",
+  "collection": "evening",
+  "color": "black",
+  "accentColors": [],
+  "pattern": "solid",
+  "price": 50,
+  "compareAt": null,
+  "material": null,
+  "material_ar": null,
+  "width": null,
+  "width_ar": null,
+  "length": null,
+  "length_ar": null,
+  "style": {
+    "occasions": [
+      "evening",
+      "ceremony",
+      "wedding"
+    ],
+    "suits": [
+      "black",
+      "charcoal",
+      "grey"
+    ],
+    "shirts": [
+      "white",
+      "light-grey"
+    ],
+    "season": "all",
+    "knot": "windsor"
+  },
+  "featured": null,
+  "addedOn": "2026-12-15",
+  "tags": [],
+  "palette": {
+    "base": "#1e1e1e",
+    "accent": "#1e1e1e"
+  },
+  "images": [
+    "/ties/T0002-1.webp",
+    "/ties/T0002-2.webp"
+  ],
+  "thumb": "/ties/T0002-small.webp",
+  "sourcePhotos": [
+    "ربطة عنق سوداء من الساتان-4.png",
+    "BELLMONT_29.jpg"
+  ]
+}

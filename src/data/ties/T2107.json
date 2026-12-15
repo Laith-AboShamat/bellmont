@@ -1,0 +1,59 @@
+{
+  "id": "T2107",
+  "slug": "t2107-rain-on-slate",
+  "active": true,
+  "name": "Rain on Slate",
+  "name_ar": "مطر على الحجر",
+  "description": "Woven midnight blocks broken by short, pale dashes.",
+  "description_ar": "مربعات منسوجة بلون الليل تقطعها خطوط قصيرة فاتحة.",
+  "collection": "signature",
+  "color": "navy",
+  "accentColors": [
+    "beige",
+    "black"
+  ],
+  "pattern": "weave",
+  "price": 50,
+  "compareAt": null,
+  "material": null,
+  "material_ar": null,
+  "width": null,
+  "width_ar": null,
+  "length": null,
+  "length_ar": null,
+  "style": {
+    "occasions": [
+      "work",
+      "evening",
+      "casual"
+    ],
+    "suits": [
+      "navy",
+      "grey",
+      "charcoal"
+    ],
+    "shirts": [
+      "white",
+      "light-blue",
+      "pink"
+    ],
+    "season": "cool",
+    "knot": "half-windsor"
+  },
+  "featured": null,
+  "addedOn": "2026-12-15",
+  "tags": [],
+  "palette": {
+    "base": "#212227",
+    "accent": "#b99468"
+  },
+  "images": [
+    "/ties/T2107-1.webp",
+    "/ties/T2107-2.webp"
+  ],
+  "thumb": "/ties/T2107-small.webp",
+  "sourcePhotos": [
+    "ربطة عنق كحلية بنقشة سلة-3.png",
+    "BELLMONT_36.jpg"
+  ]
+}

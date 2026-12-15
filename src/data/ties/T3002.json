@@ -1,0 +1,55 @@
+{
+  "id": "T3002",
+  "slug": "t3002-sky-twill",
+  "active": true,
+  "name": "Sky Twill",
+  "name_ar": "تويل سماوي",
+  "description": "Clear sky blue for daytime weddings and bright mornings.",
+  "description_ar": "أزرق سماوي صافٍ لأعراس النهار والصباحات المشرقة.",
+  "collection": "signature",
+  "color": "blue",
+  "accentColors": [],
+  "pattern": "solid",
+  "price": 50,
+  "compareAt": null,
+  "material": null,
+  "material_ar": null,
+  "width": null,
+  "width_ar": null,
+  "length": null,
+  "length_ar": null,
+  "style": {
+    "occasions": [
+      "wedding",
+      "casual",
+      "work"
+    ],
+    "suits": [
+      "navy",
+      "grey",
+      "beige"
+    ],
+    "shirts": [
+      "white",
+      "light-blue"
+    ],
+    "season": "warm",
+    "knot": "half-windsor"
+  },
+  "featured": null,
+  "addedOn": "2026-12-15",
+  "tags": [],
+  "palette": {
+    "base": "#5db2de",
+    "accent": "#5db2de"
+  },
+  "images": [
+    "/ties/T3002-1.webp",
+    "/ties/T3002-2.webp"
+  ],
+  "thumb": "/ties/T3002-small.webp",
+  "sourcePhotos": [
+    "ربطة عنق حريرية زرقاء سماوية-5.png",
+    "BELLMONT_34.jpg"
+  ]
+}

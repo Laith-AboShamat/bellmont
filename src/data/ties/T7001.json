@@ -1,0 +1,56 @@
+{
+  "id": "T7001",
+  "slug": "t7001-aubergine-twill",
+  "active": true,
+  "name": "Aubergine Twill",
+  "name_ar": "تويل باذنجاني",
+  "description": "Dark aubergine in a fine twill. As easy to wear as black, but richer.",
+  "description_ar": "باذنجاني داكن بتويل ناعم. سهل كالأسود لكنه أغنى.",
+  "collection": "signature",
+  "color": "purple",
+  "accentColors": [],
+  "pattern": "solid",
+  "price": 50,
+  "compareAt": null,
+  "material": null,
+  "material_ar": null,
+  "width": null,
+  "width_ar": null,
+  "length": null,
+  "length_ar": null,
+  "style": {
+    "occasions": [
+      "work",
+      "evening",
+      "ceremony"
+    ],
+    "suits": [
+      "charcoal",
+      "navy",
+      "grey"
+    ],
+    "shirts": [
+      "white",
+      "pink",
+      "light-grey"
+    ],
+    "season": "all",
+    "knot": "half-windsor"
+  },
+  "featured": null,
+  "addedOn": "2026-12-15",
+  "tags": [],
+  "palette": {
+    "base": "#2c2128",
+    "accent": "#2c2128"
+  },
+  "images": [
+    "/ties/T7001-1.webp",
+    "/ties/T7001-2.webp"
+  ],
+  "thumb": "/ties/T7001-small.webp",
+  "sourcePhotos": [
+    "ربطة عنق باذنجانية داكنة بتويل رقيق-5.png",
+    "BELLMONT_47.jpg"
+  ]
+}

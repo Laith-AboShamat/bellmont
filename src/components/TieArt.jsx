@@ -2,7 +2,7 @@ import { useId } from 'react'
 
 /**
  * Renders a tie illustration from palette + pattern.
- * Used as a placeholder until real photos are added to `images` in catalog.json.
+ * Used as a placeholder until a photo is added to `images` in the tie's file.
  */
 export default function TieArt({ base = '#6b1424', accent = '#8a2233', pattern = 'solid', className = '', style }) {
   const raw = useId()
@@ -105,7 +105,10 @@ function patternDef(pattern, id, base, accent) {
           <circle cx="4.5" cy="4.5" r="0.6" fill="#000" opacity="0.25" />
         </pattern>
       )
-    case 'foulard':
+    case 'geometric':
+    case 'medallion':
+    case 'floral':
+    case 'paisley':
       return (
         <pattern id={id} width="28" height="28" patternUnits="userSpaceOnUse">
           <rect width="28" height="28" fill={base} />

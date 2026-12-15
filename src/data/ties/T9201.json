@@ -1,0 +1,57 @@
+{
+  "id": "T9201",
+  "slug": "t9201-desert-stripe",
+  "active": true,
+  "name": "Desert Stripe",
+  "name_ar": "خطوط الصحراء",
+  "description": "White pinstripes and golden ribbing on warm sand.",
+  "description_ar": "خطوط بيضاء رفيعة وتضليع ذهبي على لون رملي دافئ.",
+  "collection": "heritage",
+  "color": "beige",
+  "accentColors": [
+    "grey"
+  ],
+  "pattern": "stripe",
+  "price": 50,
+  "compareAt": null,
+  "material": null,
+  "material_ar": null,
+  "width": null,
+  "width_ar": null,
+  "length": null,
+  "length_ar": null,
+  "style": {
+    "occasions": [
+      "wedding",
+      "casual",
+      "work"
+    ],
+    "suits": [
+      "navy",
+      "brown",
+      "beige"
+    ],
+    "shirts": [
+      "white",
+      "light-blue"
+    ],
+    "season": "warm",
+    "knot": "half-windsor"
+  },
+  "featured": 7,
+  "addedOn": "2026-12-15",
+  "tags": [],
+  "palette": {
+    "base": "#c0a288",
+    "accent": "#4b5154"
+  },
+  "images": [
+    "/ties/T9201-1.webp",
+    "/ties/T9201-2.webp"
+  ],
+  "thumb": "/ties/T9201-small.webp",
+  "sourcePhotos": [
+    "ربطة عنق فاخرة ملفوفة بأناقة-2.png",
+    "BELLMONT_52.jpg"
+  ]
+}

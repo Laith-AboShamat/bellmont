@@ -1,0 +1,57 @@
+{
+  "id": "T0302",
+  "slug": "t0302-copper-halo",
+  "active": true,
+  "name": "Copper Halo",
+  "name_ar": "هالة نحاسية",
+  "description": "Small copper rings, each with a pale centre, spaced across textured black.",
+  "description_ar": "حلقات نحاسية صغيرة بقلب فاتح، موزّعة على أسود بارز النسيج.",
+  "collection": "evening",
+  "color": "black",
+  "accentColors": [
+    "brown"
+  ],
+  "pattern": "dots",
+  "price": 50,
+  "compareAt": null,
+  "material": null,
+  "material_ar": null,
+  "width": null,
+  "width_ar": null,
+  "length": null,
+  "length_ar": null,
+  "style": {
+    "occasions": [
+      "work",
+      "evening",
+      "casual"
+    ],
+    "suits": [
+      "black",
+      "charcoal",
+      "grey"
+    ],
+    "shirts": [
+      "white",
+      "light-grey"
+    ],
+    "season": "all",
+    "knot": "four-in-hand"
+  },
+  "featured": null,
+  "addedOn": "2026-12-15",
+  "tags": [],
+  "palette": {
+    "base": "#242322",
+    "accent": "#4b3026"
+  },
+  "images": [
+    "/ties/T0302-1.webp",
+    "/ties/T0302-2.webp"
+  ],
+  "thumb": "/ties/T0302-small.webp",
+  "sourcePhotos": [
+    "ربطة عنق فاخرة ملفوفة بأناقة-2 (1).png",
+    "BELLMONT_56.jpg"
+  ]
+}

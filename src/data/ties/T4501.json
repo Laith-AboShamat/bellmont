@@ -1,0 +1,58 @@
+{
+  "id": "T4501",
+  "slug": "t4501-burgundy-keystone",
+  "active": true,
+  "name": "Burgundy Keystone",
+  "name_ar": "مربعات عنابية",
+  "description": "Nested squares with burgundy centres on deep green.",
+  "description_ar": "مربعات متداخلة بقلوب عنابية على أخضر عميق.",
+  "collection": "atelier",
+  "color": "green",
+  "accentColors": [
+    "burgundy"
+  ],
+  "pattern": "geometric",
+  "price": 50,
+  "compareAt": null,
+  "material": null,
+  "material_ar": null,
+  "width": null,
+  "width_ar": null,
+  "length": null,
+  "length_ar": null,
+  "style": {
+    "occasions": [
+      "work",
+      "wedding",
+      "casual"
+    ],
+    "suits": [
+      "navy",
+      "brown",
+      "grey"
+    ],
+    "shirts": [
+      "white",
+      "cream",
+      "light-blue"
+    ],
+    "season": "cool",
+    "knot": "half-windsor"
+  },
+  "featured": null,
+  "addedOn": "2026-12-15",
+  "tags": [],
+  "palette": {
+    "base": "#27302d",
+    "accent": "#6b1424"
+  },
+  "images": [
+    "/ties/T4501-1.webp",
+    "/ties/T4501-2.webp"
+  ],
+  "thumb": "/ties/T4501-small.webp",
+  "sourcePhotos": [
+    "ربطة عنق خضراء بنقوش مربعة بورجندية-2.png",
+    "BELLMONT_11.jpg"
+  ]
+}

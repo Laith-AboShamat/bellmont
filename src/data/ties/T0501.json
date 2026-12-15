@@ -1,0 +1,57 @@
+{
+  "id": "T0501",
+  "slug": "t0501-silver-diamond",
+  "active": true,
+  "name": "Silver Diamond",
+  "name_ar": "الماسة الفضية",
+  "description": "Bold silver diamonds, widely spaced on black. Clean and confident.",
+  "description_ar": "ماسات فضية بارزة متباعدة على أرضية سوداء. تصميم واضح وواثق.",
+  "collection": "evening",
+  "color": "black",
+  "accentColors": [
+    "grey"
+  ],
+  "pattern": "geometric",
+  "price": 50,
+  "compareAt": null,
+  "material": null,
+  "material_ar": null,
+  "width": null,
+  "width_ar": null,
+  "length": null,
+  "length_ar": null,
+  "style": {
+    "occasions": [
+      "evening",
+      "wedding",
+      "work"
+    ],
+    "suits": [
+      "black",
+      "charcoal",
+      "grey"
+    ],
+    "shirts": [
+      "white",
+      "light-grey"
+    ],
+    "season": "all",
+    "knot": "windsor"
+  },
+  "featured": 6,
+  "addedOn": "2026-12-15",
+  "tags": [],
+  "palette": {
+    "base": "#212222",
+    "accent": "#4b5154"
+  },
+  "images": [
+    "/ties/T0501-1.webp",
+    "/ties/T0501-2.webp"
+  ],
+  "thumb": "/ties/T0501-small.webp",
+  "sourcePhotos": [
+    "ربطة عنق سوداء بنقش ماسي فضي-4.png",
+    "BELLMONT_22.jpg"
+  ]
+}

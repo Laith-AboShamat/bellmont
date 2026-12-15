@@ -1,0 +1,58 @@
+{
+  "id": "T2501",
+  "slug": "t2501-copper-tile",
+  "active": true,
+  "name": "Copper Tile",
+  "name_ar": "بلاط نحاسي",
+  "description": "Copper tile motifs arranged neatly on ribbed navy.",
+  "description_ar": "زخارف نحاسية تشبه البلاط، مرتبة بعناية على كحلي مضلّع.",
+  "collection": "atelier",
+  "color": "navy",
+  "accentColors": [
+    "brown"
+  ],
+  "pattern": "geometric",
+  "price": 50,
+  "compareAt": null,
+  "material": null,
+  "material_ar": null,
+  "width": null,
+  "width_ar": null,
+  "length": null,
+  "length_ar": null,
+  "style": {
+    "occasions": [
+      "work",
+      "wedding",
+      "casual"
+    ],
+    "suits": [
+      "navy",
+      "grey",
+      "charcoal"
+    ],
+    "shirts": [
+      "white",
+      "light-blue",
+      "pink"
+    ],
+    "season": "all",
+    "knot": "half-windsor"
+  },
+  "featured": null,
+  "addedOn": "2026-12-15",
+  "tags": [],
+  "palette": {
+    "base": "#292930",
+    "accent": "#4b3026"
+  },
+  "images": [
+    "/ties/T2501-1.webp",
+    "/ties/T2501-2.webp"
+  ],
+  "thumb": "/ties/T2501-small.webp",
+  "sourcePhotos": [
+    "ربطة عنق ملفوفة كحلية بنقشة نحاسية-5.png",
+    "BELLMONT_07.jpg"
+  ]
+}

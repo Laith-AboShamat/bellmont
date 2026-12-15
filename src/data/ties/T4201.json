@@ -1,0 +1,58 @@
+{
+  "id": "T4201",
+  "slug": "t4201-gilded-emerald",
+  "active": true,
+  "name": "Gilded Emerald",
+  "name_ar": "زمرد مذهّب",
+  "description": "Emerald crossed by golden bands and a fine chain of flowers.",
+  "description_ar": "زمردي تعبره أشرطة ذهبية وسلسلة رفيعة من الزهور.",
+  "collection": "heritage",
+  "color": "green",
+  "accentColors": [
+    "beige"
+  ],
+  "pattern": "stripe",
+  "price": 50,
+  "compareAt": null,
+  "material": null,
+  "material_ar": null,
+  "width": null,
+  "width_ar": null,
+  "length": null,
+  "length_ar": null,
+  "style": {
+    "occasions": [
+      "wedding",
+      "evening",
+      "ceremony"
+    ],
+    "suits": [
+      "navy",
+      "brown",
+      "grey"
+    ],
+    "shirts": [
+      "white",
+      "cream",
+      "light-blue"
+    ],
+    "season": "all",
+    "knot": "windsor"
+  },
+  "featured": null,
+  "addedOn": "2026-12-15",
+  "tags": [],
+  "palette": {
+    "base": "#2b5537",
+    "accent": "#b99468"
+  },
+  "images": [
+    "/ties/T4201-1.webp",
+    "/ties/T4201-2.webp"
+  ],
+  "thumb": "/ties/T4201-small.webp",
+  "sourcePhotos": [
+    "ربطة عنق حريرية خضراء بخطوط ذهبية-1.png",
+    "BELLMONT_28.jpg"
+  ]
+}

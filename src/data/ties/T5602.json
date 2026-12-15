@@ -1,0 +1,58 @@
+{
+  "id": "T5602",
+  "slug": "t5602-antique-medallion",
+  "active": true,
+  "name": "Antique Medallion",
+  "name_ar": "ميدالية عتيقة",
+  "description": "Shaded stars and flowers around tiny mint centres on wine red.",
+  "description_ar": "نجوم وزهور مظللة حول نقاط بلون النعناع على لون النبيذ.",
+  "collection": "atelier",
+  "color": "burgundy",
+  "accentColors": [
+    "green"
+  ],
+  "pattern": "medallion",
+  "price": 50,
+  "compareAt": null,
+  "material": null,
+  "material_ar": null,
+  "width": null,
+  "width_ar": null,
+  "length": null,
+  "length_ar": null,
+  "style": {
+    "occasions": [
+      "work",
+      "wedding",
+      "evening"
+    ],
+    "suits": [
+      "navy",
+      "charcoal",
+      "grey"
+    ],
+    "shirts": [
+      "white",
+      "light-blue",
+      "pink"
+    ],
+    "season": "cool",
+    "knot": "half-windsor"
+  },
+  "featured": null,
+  "addedOn": "2026-12-15",
+  "tags": [],
+  "palette": {
+    "base": "#55262e",
+    "accent": "#1a5236"
+  },
+  "images": [
+    "/ties/T5602-1.webp",
+    "/ties/T5602-2.webp"
+  ],
+  "thumb": "/ties/T5602-small.webp",
+  "sourcePhotos": [
+    "ربطة عنق نبيذية بنقوش جاكار فاخرة-4.png",
+    "BELLMONT_49.jpg"
+  ]
+}
