@@ -1,0 +1,58 @@
+{
+  "id": "T0703",
+  "slug": "t0703-midnight-posy",
+  "active": true,
+  "name": "Midnight Posy",
+  "name_ar": "باقة منتصف الليل",
+  "description": "Small blue-edged flowers with burgundy petals, widely spaced on black.",
+  "description_ar": "زهور صغيرة بحواف زرقاء وبتلات عنابية، متباعدة على الأسود.",
+  "collection": "evening",
+  "color": "black",
+  "accentColors": [
+    "blue",
+    "burgundy"
+  ],
+  "pattern": "floral",
+  "price": 50,
+  "compareAt": null,
+  "material": null,
+  "material_ar": null,
+  "width": null,
+  "width_ar": null,
+  "length": null,
+  "length_ar": null,
+  "style": {
+    "occasions": [
+      "work",
+      "evening",
+      "casual"
+    ],
+    "suits": [
+      "black",
+      "charcoal",
+      "grey"
+    ],
+    "shirts": [
+      "white",
+      "light-grey"
+    ],
+    "season": "all",
+    "knot": "four-in-hand"
+  },
+  "featured": null,
+  "addedOn": "2026-12-17",
+  "tags": [],
+  "palette": {
+    "base": "#232429",
+    "accent": "#6d86b8"
+  },
+  "images": [
+    "/ties/T0703-1.webp",
+    "/ties/T0703-2.webp"
+  ],
+  "thumb": "/ties/T0703-small.webp",
+  "sourcePhotos": [
+    "T0703-1.png",
+    "T0703-2.png"
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "T6601",
+  "slug": "t6601-terracotta-tiles",
+  "active": true,
+  "name": "Terracotta Tiles",
+  "name_ar": "بلاط التيراكوتا",
+  "description": "Navy-edged medallions and dots on warm terracotta red.",
+  "description_ar": "ميداليات ونقاط بحواف كحلية على أحمر تيراكوتا دافئ.",
+  "collection": "atelier",
+  "color": "red",
+  "accentColors": [
+    "navy",
+    "brown"
+  ],
+  "pattern": "medallion",
+  "price": 50,
+  "compareAt": null,
+  "material": null,
+  "material_ar": null,
+  "width": null,
+  "width_ar": null,
+  "length": null,
+  "length_ar": null,
+  "style": {
+    "occasions": [
+      "work",
+      "wedding",
+      "casual"
+    ],
+    "suits": [
+      "navy",
+      "charcoal",
+      "black"
+    ],
+    "shirts": [
+      "white",
+      "light-blue"
+    ],
+    "season": "all",
+    "knot": "half-windsor"
+  },
+  "featured": null,
+  "addedOn": "2026-12-17",
+  "tags": [],
+  "palette": {
+    "base": "#7e4043",
+    "accent": "#2a2f5c"
+  },
+  "images": [
+    "/ties/T6601-1.webp",
+    "/ties/T6601-2.webp"
+  ],
+  "thumb": "/ties/T6601-small.webp",
+  "sourcePhotos": [
+    "T6601-1.png",
+    "T6601-2.png"
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "id": "T5601",
   "slug": "t5601-house-medallion",
-  "active": true,
+  "active": false,
   "name": "House Medallion",
   "name_ar": "ميدالية الدار",
   "description": "Navy medallions ringed in blue on our house colour, burgundy.",
@@ -39,18 +39,15 @@
     "season": "all",
     "knot": "half-windsor"
   },
-  "featured": 1,
+  "featured": null,
   "addedOn": "2026-12-15",
   "tags": [],
   "palette": {
     "base": "#4e2835",
     "accent": "#1c2a44"
   },
-  "images": [
-    "/ties/T5601-1.webp",
-    "/ties/T5601-2.webp"
-  ],
-  "thumb": "/ties/T5601-small.webp",
+  "images": [],
+  "thumb": null,
   "sourcePhotos": [
     "ربطة عنق فاخرة ملفوفة قطريًا-4.png",
     "BELLMONT_53.jpg"

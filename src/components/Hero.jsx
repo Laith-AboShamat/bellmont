@@ -104,7 +104,7 @@ const luxBtn =
 
 export default function Hero({ ready }) {
   const ref = useRef(null)
-  const { t } = useLang()
+  const { t, isAr } = useLang()
 
   const { scrollYProgress } = useScroll({ target: ref, offset: ['start start', 'end start'] })
   const contentY = useTransform(scrollYProgress, [0, 1], [0, -160])
@@ -229,14 +229,17 @@ export default function Hero({ ready }) {
           <Monogram size={52} className="h-[42px] w-[42px] sm:h-[52px] sm:w-[52px]" />
         </motion.div>
 
-        <motion.p
-          className="mb-2.5 flex items-center gap-2.5 ps-[0.55em] text-[0.62rem] uppercase tracking-[0.35em] text-gold-light sm:gap-4 sm:text-[0.7rem] sm:tracking-[0.55em] ar:text-[0.95rem]"
-          variants={fadeUp(0.4)}
-        >
-          <span className="h-px w-6 bg-linear-to-r from-transparent to-gold sm:w-[46px]" />
-          {t('motto')}
-          <span className="h-px w-6 bg-linear-to-r from-gold to-transparent sm:w-[46px]" />
-        </motion.p>
+        {/* Arabic keeps the first screen to the subtitle and slogan; its motto is in the banner lower down */}
+        {!isAr && (
+          <motion.p
+            className="mb-2.5 flex items-center gap-2.5 ps-[0.55em] text-[0.62rem] uppercase tracking-[0.35em] text-gold-light sm:gap-4 sm:text-[0.7rem] sm:tracking-[0.55em] ar:text-[0.95rem]"
+            variants={fadeUp(0.4)}
+          >
+            <span className="h-px w-6 bg-linear-to-r from-transparent to-gold sm:w-[46px]" />
+            {t('motto')}
+            <span className="h-px w-6 bg-linear-to-r from-gold to-transparent sm:w-[46px]" />
+          </motion.p>
+        )}
 
         <h1
           className="latin m-0 flex ps-[0.08em] font-caps text-[clamp(3.2rem,12.5vw,11.5rem)] font-normal leading-none tracking-[0.08em] drop-shadow-[0_10px_40px_rgba(0,0,0,0.55)] [direction:ltr]"

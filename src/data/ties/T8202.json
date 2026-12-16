@@ -1,7 +1,7 @@
 {
   "id": "T8202",
   "slug": "t8202-copper-regiment",
-  "active": true,
+  "active": false,
   "name": "Copper Regiment",
   "name_ar": "خطوط نحاسية",
   "description": "Copper bands and paired ivory lines on dark brown.",
@@ -46,11 +46,8 @@
     "base": "#593e33",
     "accent": "#b99468"
   },
-  "images": [
-    "/ties/T8202-1.webp",
-    "/ties/T8202-2.webp"
-  ],
-  "thumb": "/ties/T8202-small.webp",
+  "images": [],
+  "thumb": null,
   "sourcePhotos": [
     "ربطة عنق بنية بخطوط نحاسية وعاجية-4.png",
     "BELLMONT_08.jpg"

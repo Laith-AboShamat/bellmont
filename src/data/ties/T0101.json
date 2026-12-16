@@ -1,7 +1,7 @@
 {
   "id": "T0101",
   "slug": "t0101-black-crosshatch",
-  "active": true,
+  "active": false,
   "name": "Black Crosshatch",
   "name_ar": "أسود بنسيج متقاطع",
   "description": "A close crosshatch weave gives plain black a little depth.",
@@ -43,11 +43,8 @@
     "base": "#191919",
     "accent": "#191919"
   },
-  "images": [
-    "/ties/T0101-1.webp",
-    "/ties/T0101-2.webp"
-  ],
-  "thumb": "/ties/T0101-small.webp",
+  "images": [],
+  "thumb": null,
   "sourcePhotos": [
     "ربطة عنق سوداء بنسيج متقاطع-3.png",
     "BELLMONT_23.jpg"

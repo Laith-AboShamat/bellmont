@@ -1,0 +1,57 @@
+{
+  "id": "T0606",
+  "slug": "t0606-rose-relief",
+  "active": true,
+  "name": "Rose Relief",
+  "name_ar": "نقش وردي",
+  "description": "Raised medallions with bright rose centres on black.",
+  "description_ar": "ميداليات بارزة بقلوب وردية زاهية على الأسود.",
+  "collection": "evening",
+  "color": "black",
+  "accentColors": [
+    "burgundy",
+    "grey"
+  ],
+  "pattern": "medallion",
+  "price": 50,
+  "compareAt": null,
+  "material": null,
+  "material_ar": null,
+  "width": null,
+  "width_ar": null,
+  "length": null,
+  "length_ar": null,
+  "style": {
+    "occasions": [
+      "evening",
+      "wedding"
+    ],
+    "suits": [
+      "black",
+      "charcoal",
+      "grey"
+    ],
+    "shirts": [
+      "white",
+      "light-grey"
+    ],
+    "season": "all",
+    "knot": "half-windsor"
+  },
+  "featured": null,
+  "addedOn": "2026-12-17",
+  "tags": [],
+  "palette": {
+    "base": "#27262e",
+    "accent": "#c03a6b"
+  },
+  "images": [
+    "/ties/T0606-1.webp",
+    "/ties/T0606-2.webp"
+  ],
+  "thumb": "/ties/T0606-small.webp",
+  "sourcePhotos": [
+    "T0606-1.png",
+    "T0606-2.png"
+  ]
+}

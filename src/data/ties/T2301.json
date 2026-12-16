@@ -1,0 +1,58 @@
+{
+  "id": "T2301",
+  "slug": "t2301-navy-pindot",
+  "active": true,
+  "name": "Navy Pindot",
+  "name_ar": "نقاط كحلية دقيقة",
+  "description": "Neat rows of tiny pale dots on deep navy.",
+  "description_ar": "صفوف مرتبة من النقاط الفاتحة الصغيرة على كحلي عميق.",
+  "collection": "atelier",
+  "color": "navy",
+  "accentColors": [
+    "beige"
+  ],
+  "pattern": "dots",
+  "price": 50,
+  "compareAt": null,
+  "material": null,
+  "material_ar": null,
+  "width": null,
+  "width_ar": null,
+  "length": null,
+  "length_ar": null,
+  "style": {
+    "occasions": [
+      "work",
+      "ceremony",
+      "wedding"
+    ],
+    "suits": [
+      "navy",
+      "grey",
+      "charcoal"
+    ],
+    "shirts": [
+      "white",
+      "light-blue",
+      "pink"
+    ],
+    "season": "all",
+    "knot": "half-windsor"
+  },
+  "featured": null,
+  "addedOn": "2026-12-17",
+  "tags": [],
+  "palette": {
+    "base": "#1a1f3c",
+    "accent": "#b7b3ad"
+  },
+  "images": [
+    "/ties/T2301-1.webp",
+    "/ties/T2301-2.webp"
+  ],
+  "thumb": "/ties/T2301-small.webp",
+  "sourcePhotos": [
+    "T2301-1.png",
+    "T2301-2.png"
+  ]
+}

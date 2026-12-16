@@ -1,7 +1,7 @@
 {
   "id": "T0302",
   "slug": "t0302-copper-halo",
-  "active": true,
+  "active": false,
   "name": "Copper Halo",
   "name_ar": "هالة نحاسية",
   "description": "Small copper rings, each with a pale centre, spaced across textured black.",
@@ -45,11 +45,8 @@
     "base": "#242322",
     "accent": "#4b3026"
   },
-  "images": [
-    "/ties/T0302-1.webp",
-    "/ties/T0302-2.webp"
-  ],
-  "thumb": "/ties/T0302-small.webp",
+  "images": [],
+  "thumb": null,
   "sourcePhotos": [
     "ربطة عنق فاخرة ملفوفة بأناقة-2 (1).png",
     "BELLMONT_56.jpg"

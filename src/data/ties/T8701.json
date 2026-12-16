@@ -1,0 +1,59 @@
+{
+  "id": "T8701",
+  "slug": "t8701-bluebell-brown",
+  "active": true,
+  "name": "Bluebell Brown",
+  "name_ar": "زهور زرقاء على البني",
+  "description": "Small blue flowers outlined in gold on heathered brown.",
+  "description_ar": "زهور زرقاء صغيرة بإطار ذهبي على بني منسوج.",
+  "collection": "garden",
+  "color": "brown",
+  "accentColors": [
+    "navy",
+    "beige"
+  ],
+  "pattern": "floral",
+  "price": 50,
+  "compareAt": null,
+  "material": null,
+  "material_ar": null,
+  "width": null,
+  "width_ar": null,
+  "length": null,
+  "length_ar": null,
+  "style": {
+    "occasions": [
+      "work",
+      "wedding",
+      "casual"
+    ],
+    "suits": [
+      "navy",
+      "brown",
+      "beige"
+    ],
+    "shirts": [
+      "white",
+      "cream",
+      "light-blue"
+    ],
+    "season": "cool",
+    "knot": "four-in-hand"
+  },
+  "featured": null,
+  "addedOn": "2026-12-17",
+  "tags": [],
+  "palette": {
+    "base": "#4a3934",
+    "accent": "#2f3f78"
+  },
+  "images": [
+    "/ties/T8701-1.webp",
+    "/ties/T8701-2.webp"
+  ],
+  "thumb": "/ties/T8701-small.webp",
+  "sourcePhotos": [
+    "T8701-1.png",
+    "T8701-2.png"
+  ]
+}

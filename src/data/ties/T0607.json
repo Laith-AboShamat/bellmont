@@ -1,0 +1,57 @@
+{
+  "id": "T0607",
+  "slug": "t0607-night-tiles",
+  "active": true,
+  "name": "Night Tiles",
+  "name_ar": "بلاط الليل",
+  "description": "Slate-blue medallions and small coral squares on lined black.",
+  "description_ar": "ميداليات زرقاء رمادية ومربعات مرجانية صغيرة على أسود مخطط.",
+  "collection": "evening",
+  "color": "black",
+  "accentColors": [
+    "navy",
+    "red"
+  ],
+  "pattern": "medallion",
+  "price": 50,
+  "compareAt": null,
+  "material": null,
+  "material_ar": null,
+  "width": null,
+  "width_ar": null,
+  "length": null,
+  "length_ar": null,
+  "style": {
+    "occasions": [
+      "evening",
+      "work"
+    ],
+    "suits": [
+      "black",
+      "charcoal",
+      "grey"
+    ],
+    "shirts": [
+      "white",
+      "light-grey"
+    ],
+    "season": "cool",
+    "knot": "half-windsor"
+  },
+  "featured": null,
+  "addedOn": "2026-12-17",
+  "tags": [],
+  "palette": {
+    "base": "#2e2e34",
+    "accent": "#56607a"
+  },
+  "images": [
+    "/ties/T0607-1.webp",
+    "/ties/T0607-2.webp"
+  ],
+  "thumb": "/ties/T0607-small.webp",
+  "sourcePhotos": [
+    "T0607-1.png",
+    "T0607-2.png"
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "id": "T4501",
   "slug": "t4501-burgundy-keystone",
-  "active": true,
+  "active": false,
   "name": "Burgundy Keystone",
   "name_ar": "مربعات عنابية",
   "description": "Nested squares with burgundy centres on deep green.",
@@ -46,11 +46,8 @@
     "base": "#27302d",
     "accent": "#6b1424"
   },
-  "images": [
-    "/ties/T4501-1.webp",
-    "/ties/T4501-2.webp"
-  ],
-  "thumb": "/ties/T4501-small.webp",
+  "images": [],
+  "thumb": null,
   "sourcePhotos": [
     "ربطة عنق خضراء بنقوش مربعة بورجندية-2.png",
     "BELLMONT_11.jpg"

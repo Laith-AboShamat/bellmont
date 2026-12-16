@@ -1,7 +1,7 @@
 {
   "id": "T3202",
   "slug": "t3202-herringbone-stripe",
-  "active": true,
+  "active": false,
   "name": "Herringbone Stripe",
   "name_ar": "خطوط عظم السمكة",
   "description": "Silver herringbone bands across bright blue.",
@@ -45,11 +45,8 @@
     "base": "#4b6781",
     "accent": "#4b5154"
   },
-  "images": [
-    "/ties/T3202-1.webp",
-    "/ties/T3202-2.webp"
-  ],
-  "thumb": "/ties/T3202-small.webp",
+  "images": [],
+  "thumb": null,
   "sourcePhotos": [
     "ربطة عنق زرقاء بنقش متعرج فضي-5.png",
     "BELLMONT_38.jpg"

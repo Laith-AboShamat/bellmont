@@ -1,0 +1,57 @@
+{
+  "id": "T3602",
+  "slug": "t3602-slate-medallion",
+  "active": true,
+  "name": "Slate Medallion",
+  "name_ar": "ميدالية أزرق رمادي",
+  "description": "Navy medallions over a finely lined slate-blue ground.",
+  "description_ar": "ميداليات كحلية على أرضية زرقاء رمادية دقيقة الخطوط.",
+  "collection": "atelier",
+  "color": "blue",
+  "accentColors": [
+    "navy",
+    "beige"
+  ],
+  "pattern": "medallion",
+  "price": 50,
+  "compareAt": null,
+  "material": null,
+  "material_ar": null,
+  "width": null,
+  "width_ar": null,
+  "length": null,
+  "length_ar": null,
+  "style": {
+    "occasions": [
+      "work",
+      "wedding"
+    ],
+    "suits": [
+      "navy",
+      "grey",
+      "beige"
+    ],
+    "shirts": [
+      "white",
+      "light-blue"
+    ],
+    "season": "all",
+    "knot": "half-windsor"
+  },
+  "featured": null,
+  "addedOn": "2026-12-17",
+  "tags": [],
+  "palette": {
+    "base": "#4f5b71",
+    "accent": "#2f4477"
+  },
+  "images": [
+    "/ties/T3602-1.webp",
+    "/ties/T3602-2.webp"
+  ],
+  "thumb": "/ties/T3602-small.webp",
+  "sourcePhotos": [
+    "T3602-1.png",
+    "T3602-2.png"
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "T2502",
+  "slug": "t2502-ruby-point",
+  "active": true,
+  "name": "Ruby Point",
+  "name_ar": "نقطة ياقوتية",
+  "description": "Tiny red squares over fine blue tracery on petrol navy.",
+  "description_ar": "مربعات حمراء صغيرة فوق زخرفة زرقاء دقيقة على كحلي بترولي.",
+  "collection": "atelier",
+  "color": "navy",
+  "accentColors": [
+    "red",
+    "blue"
+  ],
+  "pattern": "geometric",
+  "price": 50,
+  "compareAt": null,
+  "material": null,
+  "material_ar": null,
+  "width": null,
+  "width_ar": null,
+  "length": null,
+  "length_ar": null,
+  "style": {
+    "occasions": [
+      "work",
+      "ceremony",
+      "wedding"
+    ],
+    "suits": [
+      "navy",
+      "grey",
+      "charcoal"
+    ],
+    "shirts": [
+      "white",
+      "light-blue",
+      "pink"
+    ],
+    "season": "all",
+    "knot": "half-windsor"
+  },
+  "featured": null,
+  "addedOn": "2026-12-17",
+  "tags": [],
+  "palette": {
+    "base": "#25313f",
+    "accent": "#b3303f"
+  },
+  "images": [
+    "/ties/T2502-1.webp",
+    "/ties/T2502-2.webp"
+  ],
+  "thumb": "/ties/T2502-small.webp",
+  "sourcePhotos": [
+    "T2502-1.png",
+    "T2502-2.png"
+  ]
+}

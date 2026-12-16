@@ -1,0 +1,55 @@
+{
+  "id": "T6102",
+  "slug": "t6102-ruby-slub",
+  "active": true,
+  "name": "Ruby Slub",
+  "name_ar": "ياقوتي محبّب",
+  "description": "Vivid red with a slubby, raw-silk look.",
+  "description_ar": "أحمر زاهٍ بمظهر خيوط الحرير الخام.",
+  "collection": "signature",
+  "color": "red",
+  "accentColors": [],
+  "pattern": "weave",
+  "price": 50,
+  "compareAt": null,
+  "material": null,
+  "material_ar": null,
+  "width": null,
+  "width_ar": null,
+  "length": null,
+  "length_ar": null,
+  "style": {
+    "occasions": [
+      "work",
+      "wedding",
+      "ceremony"
+    ],
+    "suits": [
+      "navy",
+      "charcoal",
+      "black"
+    ],
+    "shirts": [
+      "white",
+      "light-blue"
+    ],
+    "season": "all",
+    "knot": "half-windsor"
+  },
+  "featured": null,
+  "addedOn": "2026-12-17",
+  "tags": [],
+  "palette": {
+    "base": "#a11526",
+    "accent": "#d0202c"
+  },
+  "images": [
+    "/ties/T6102-1.webp",
+    "/ties/T6102-2.webp"
+  ],
+  "thumb": "/ties/T6102-small.webp",
+  "sourcePhotos": [
+    "T6102-1.png",
+    "T6102-2.png"
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "id": "T8206",
+  "slug": "t8206-chestnut-stripe",
+  "active": true,
+  "name": "Chestnut Stripe",
+  "name_ar": "خطوط الكستناء",
+  "description": "Sand-coloured stripes edged in dark brown on warm chestnut.",
+  "description_ar": "خطوط رملية بحواف بنية داكنة على كستنائي دافئ.",
+  "collection": "heritage",
+  "color": "brown",
+  "accentColors": [
+    "beige"
+  ],
+  "pattern": "stripe",
+  "price": 50,
+  "compareAt": null,
+  "material": null,
+  "material_ar": null,
+  "width": null,
+  "width_ar": null,
+  "length": null,
+  "length_ar": null,
+  "style": {
+    "occasions": [
+      "work",
+      "casual"
+    ],
+    "suits": [
+      "navy",
+      "brown",
+      "beige"
+    ],
+    "shirts": [
+      "white",
+      "cream",
+      "light-blue"
+    ],
+    "season": "cool",
+    "knot": "half-windsor"
+  },
+  "featured": null,
+  "addedOn": "2026-12-17",
+  "tags": [],
+  "palette": {
+    "base": "#634939",
+    "accent": "#cbb58a"
+  },
+  "images": [
+    "/ties/T8206-1.webp",
+    "/ties/T8206-2.webp"
+  ],
+  "thumb": "/ties/T8206-small.webp",
+  "sourcePhotos": [
+    "T8206-1.png",
+    "T8206-2.png"
+  ]
+}

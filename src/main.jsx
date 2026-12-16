@@ -7,6 +7,18 @@ import { LangProvider } from './i18n'
 import App from './App'
 import './index.css'
 
+/*
+ * A reload starts at the top of the page (the hero, on the homepage), not where the visitor left off.
+ * Only on reload: the Back button must still return to the same place in the collection.
+ */
+if (performance.getEntriesByType('navigation')[0]?.type === 'reload') {
+  window.history.scrollRestoration = 'manual'
+  // drop "#catalog" and any remembered scroll target, which would scroll the page down again
+  window.history.replaceState(null, '', window.location.pathname + window.location.search)
+  window.scrollTo(0, 0)
+  window.addEventListener('load', () => setTimeout(() => (window.history.scrollRestoration = 'auto'), 500), { once: true })
+}
+
 createRoot(document.getElementById('root')).render(
   <StrictMode>
     <BrowserRouter>

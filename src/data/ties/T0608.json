@@ -1,0 +1,57 @@
+{
+  "id": "T0608",
+  "slug": "t0608-copper-star",
+  "active": true,
+  "name": "Copper Star",
+  "name_ar": "نجمة نحاسية",
+  "description": "Copper stars linked by fine lines on textured black.",
+  "description_ar": "نجوم نحاسية تصلها خطوط رفيعة على أسود بارز النسيج.",
+  "collection": "evening",
+  "color": "black",
+  "accentColors": [
+    "brown"
+  ],
+  "pattern": "medallion",
+  "price": 50,
+  "compareAt": null,
+  "material": null,
+  "material_ar": null,
+  "width": null,
+  "width_ar": null,
+  "length": null,
+  "length_ar": null,
+  "style": {
+    "occasions": [
+      "evening",
+      "wedding",
+      "casual"
+    ],
+    "suits": [
+      "black",
+      "charcoal",
+      "grey"
+    ],
+    "shirts": [
+      "white",
+      "light-grey"
+    ],
+    "season": "cool",
+    "knot": "windsor"
+  },
+  "featured": null,
+  "addedOn": "2026-12-17",
+  "tags": [],
+  "palette": {
+    "base": "#493b36",
+    "accent": "#b5793f"
+  },
+  "images": [
+    "/ties/T0608-1.webp",
+    "/ties/T0608-2.webp"
+  ],
+  "thumb": "/ties/T0608-small.webp",
+  "sourcePhotos": [
+    "T0608-1.png",
+    "T0608-2.png"
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "id": "T0201",
   "slug": "t0201-shadow-stripe",
-  "active": true,
+  "active": false,
   "name": "Shadow Stripe",
   "name_ar": "خطوط الظل",
   "description": "Charcoal stripes over a textured black ground. Black on black, seen up close.",
@@ -44,11 +44,8 @@
     "base": "#212324",
     "accent": "#4b5154"
   },
-  "images": [
-    "/ties/T0201-1.webp",
-    "/ties/T0201-2.webp"
-  ],
-  "thumb": "/ties/T0201-small.webp",
+  "images": [],
+  "thumb": null,
   "sourcePhotos": [
     "ربطة عنق جاكار سوداء بخطوط مائلة-2.png",
     "BELLMONT_18.jpg"

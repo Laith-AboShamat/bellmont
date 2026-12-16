@@ -1,0 +1,57 @@
+{
+  "id": "T0202",
+  "slug": "t0202-steel-stripe",
+  "active": true,
+  "name": "Steel Stripe",
+  "name_ar": "خطوط فولاذية",
+  "description": "Steel-blue stripes over a black houndstooth weave.",
+  "description_ar": "خطوط بلون أزرق فولاذي على نسيج أسود بنقشة سن الكلب.",
+  "collection": "heritage",
+  "color": "black",
+  "accentColors": [
+    "blue",
+    "grey"
+  ],
+  "pattern": "stripe",
+  "price": 50,
+  "compareAt": null,
+  "material": null,
+  "material_ar": null,
+  "width": null,
+  "width_ar": null,
+  "length": null,
+  "length_ar": null,
+  "style": {
+    "occasions": [
+      "work",
+      "evening"
+    ],
+    "suits": [
+      "black",
+      "charcoal",
+      "grey"
+    ],
+    "shirts": [
+      "white",
+      "light-grey"
+    ],
+    "season": "all",
+    "knot": "half-windsor"
+  },
+  "featured": null,
+  "addedOn": "2026-12-17",
+  "tags": [],
+  "palette": {
+    "base": "#262c30",
+    "accent": "#5b6a80"
+  },
+  "images": [
+    "/ties/T0202-1.webp",
+    "/ties/T0202-2.webp"
+  ],
+  "thumb": "/ties/T0202-small.webp",
+  "sourcePhotos": [
+    "T0202-1.png",
+    "T0202-2.png"
+  ]
+}

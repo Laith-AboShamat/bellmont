@@ -1,7 +1,7 @@
 {
   "id": "T4702",
   "slug": "t4702-coral-garden",
-  "active": true,
+  "active": false,
   "name": "Coral Garden",
   "name_ar": "حديقة المرجان",
   "description": "Coral four-petal flowers edged in gold on olive green.",
@@ -39,18 +39,15 @@
     "season": "all",
     "knot": "four-in-hand"
   },
-  "featured": 8,
+  "featured": null,
   "addedOn": "2026-12-15",
   "tags": [],
   "palette": {
     "base": "#464228",
     "accent": "#b80f3c"
   },
-  "images": [
-    "/ties/T4702-1.webp",
-    "/ties/T4702-2.webp"
-  ],
-  "thumb": "/ties/T4702-small.webp",
+  "images": [],
+  "thumb": null,
   "sourcePhotos": [
     "ربطة عنق زيتونية بزخارف ذهبية ومرجانية-5.png",
     "BELLMONT_24.jpg"

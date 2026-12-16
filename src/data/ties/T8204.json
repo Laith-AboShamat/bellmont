@@ -1,7 +1,7 @@
 {
   "id": "T8204",
   "slug": "t8204-cocoa-pinstripe",
-  "active": true,
+  "active": false,
   "name": "Cocoa Pinstripe",
   "name_ar": "خطوط الكاكاو",
   "description": "Slim double pinstripes in rose-beige on cocoa brown.",
@@ -45,11 +45,8 @@
     "base": "#53443e",
     "accent": "#b99468"
   },
-  "images": [
-    "/ties/T8204-1.webp",
-    "/ties/T8204-2.webp"
-  ],
-  "thumb": "/ties/T8204-small.webp",
+  "images": [],
+  "thumb": null,
   "sourcePhotos": [
     "ربطة عنق فاخرة ملتفة على سطح أبيض-3.png",
     "BELLMONT_54.jpg"

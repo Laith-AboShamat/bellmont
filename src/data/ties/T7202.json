@@ -1,0 +1,59 @@
+{
+  "id": "T7202",
+  "slug": "t7202-scarlet-regiment",
+  "active": true,
+  "name": "Scarlet Regiment",
+  "name_ar": "خطوط قرمزية",
+  "description": "Scarlet bands edged in white on a deep purple weave.",
+  "description_ar": "أشرطة قرمزية بحواف بيضاء على نسيج بنفسجي عميق.",
+  "collection": "heritage",
+  "color": "purple",
+  "accentColors": [
+    "red",
+    "grey"
+  ],
+  "pattern": "stripe",
+  "price": 50,
+  "compareAt": null,
+  "material": null,
+  "material_ar": null,
+  "width": null,
+  "width_ar": null,
+  "length": null,
+  "length_ar": null,
+  "style": {
+    "occasions": [
+      "evening",
+      "wedding",
+      "casual"
+    ],
+    "suits": [
+      "charcoal",
+      "navy",
+      "grey"
+    ],
+    "shirts": [
+      "white",
+      "pink",
+      "light-grey"
+    ],
+    "season": "all",
+    "knot": "half-windsor"
+  },
+  "featured": null,
+  "addedOn": "2026-12-17",
+  "tags": [],
+  "palette": {
+    "base": "#6d3445",
+    "accent": "#d8322c"
+  },
+  "images": [
+    "/ties/T7202-1.webp",
+    "/ties/T7202-2.webp"
+  ],
+  "thumb": "/ties/T7202-small.webp",
+  "sourcePhotos": [
+    "T7202-1.png",
+    "T7202-2.png"
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "T2503",
+  "slug": "t2503-golden-bars",
+  "active": true,
+  "name": "Golden Bars",
+  "name_ar": "قضبان ذهبية",
+  "description": "Short golden bars set in rows on deep navy.",
+  "description_ar": "قضبان ذهبية قصيرة مصفوفة على كحلي عميق.",
+  "collection": "atelier",
+  "color": "navy",
+  "accentColors": [
+    "beige"
+  ],
+  "pattern": "geometric",
+  "price": 50,
+  "compareAt": null,
+  "material": null,
+  "material_ar": null,
+  "width": null,
+  "width_ar": null,
+  "length": null,
+  "length_ar": null,
+  "style": {
+    "occasions": [
+      "evening",
+      "work",
+      "casual"
+    ],
+    "suits": [
+      "navy",
+      "grey",
+      "charcoal"
+    ],
+    "shirts": [
+      "white",
+      "light-blue",
+      "pink"
+    ],
+    "season": "cool",
+    "knot": "half-windsor"
+  },
+  "featured": null,
+  "addedOn": "2026-12-17",
+  "tags": [],
+  "palette": {
+    "base": "#262636",
+    "accent": "#c6a06a"
+  },
+  "images": [
+    "/ties/T2503-1.webp",
+    "/ties/T2503-2.webp"
+  ],
+  "thumb": "/ties/T2503-small.webp",
+  "sourcePhotos": [
+    "T2503-1.png",
+    "T2503-2.png"
+  ]
+}

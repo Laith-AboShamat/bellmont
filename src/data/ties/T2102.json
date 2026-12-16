@@ -1,7 +1,7 @@
 {
   "id": "T2102",
   "slug": "t2102-navy-grain",
-  "active": true,
+  "active": false,
   "name": "Navy Grain",
   "name_ar": "كحلي محبّب",
   "description": "Deep navy with a fine, grainy texture. Your Monday-to-Friday tie.",
@@ -43,10 +43,8 @@
     "base": "#1e242f",
     "accent": "#1e242f"
   },
-  "images": [
-    "/ties/T2102-1.webp"
-  ],
-  "thumb": "/ties/T2102-small.webp",
+  "images": [],
+  "thumb": null,
   "sourcePhotos": [
     "ربطة عنق فاخرة ملفوفة ومتدلية-2.png"
   ]

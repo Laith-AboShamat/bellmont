@@ -1,7 +1,7 @@
 {
   "id": "T8205",
   "slug": "t8205-ember-stripe",
-  "active": true,
+  "active": false,
   "name": "Ember Stripe",
   "name_ar": "خطوط الجمر",
   "description": "Copper and black satin stripes across a chunky brown weave.",
@@ -46,11 +46,8 @@
     "base": "#463936",
     "accent": "#151515"
   },
-  "images": [
-    "/ties/T8205-1.webp",
-    "/ties/T8205-2.webp"
-  ],
-  "thumb": "/ties/T8205-small.webp",
+  "images": [],
+  "thumb": null,
   "sourcePhotos": [
     "ربطة عنق فاخرة ملفوفة بأناقة-1.png",
     "BELLMONT_55.jpg"

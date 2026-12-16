@@ -1,7 +1,7 @@
 {
   "id": "T2501",
   "slug": "t2501-copper-tile",
-  "active": true,
+  "active": false,
   "name": "Copper Tile",
   "name_ar": "بلاط نحاسي",
   "description": "Copper tile motifs arranged neatly on ribbed navy.",
@@ -46,11 +46,8 @@
     "base": "#292930",
     "accent": "#4b3026"
   },
-  "images": [
-    "/ties/T2501-1.webp",
-    "/ties/T2501-2.webp"
-  ],
-  "thumb": "/ties/T2501-small.webp",
+  "images": [],
+  "thumb": null,
   "sourcePhotos": [
     "ربطة عنق ملفوفة كحلية بنقشة نحاسية-5.png",
     "BELLMONT_07.jpg"

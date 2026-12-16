@@ -1,7 +1,7 @@
 {
   "id": "T3002",
   "slug": "t3002-sky-twill",
-  "active": true,
+  "active": false,
   "name": "Sky Twill",
   "name_ar": "تويل سماوي",
   "description": "Clear sky blue for daytime weddings and bright mornings.",
@@ -43,11 +43,8 @@
     "base": "#5db2de",
     "accent": "#5db2de"
   },
-  "images": [
-    "/ties/T3002-1.webp",
-    "/ties/T3002-2.webp"
-  ],
-  "thumb": "/ties/T3002-small.webp",
+  "images": [],
+  "thumb": null,
   "sourcePhotos": [
     "ربطة عنق حريرية زرقاء سماوية-5.png",
     "BELLMONT_34.jpg"

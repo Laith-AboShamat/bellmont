@@ -1,7 +1,7 @@
 {
   "id": "T2801",
   "slug": "t2801-navy-paisley",
-  "active": true,
+  "active": false,
   "name": "Navy Paisley",
   "name_ar": "بيزلي كحلي",
   "description": "Paisley in thin blue outline, barely lighter than its navy ground.",
@@ -46,11 +46,8 @@
     "base": "#121d2d",
     "accent": "#2f6ea3"
   },
-  "images": [
-    "/ties/T2801-1.webp",
-    "/ties/T2801-2.webp"
-  ],
-  "thumb": "/ties/T2801-small.webp",
+  "images": [],
+  "thumb": null,
   "sourcePhotos": [
     "ربطة عنق كحلية بنقوش بايزلي دقيقة-4.png",
     "BELLMONT_35.jpg"

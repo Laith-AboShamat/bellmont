@@ -1,7 +1,7 @@
 {
   "id": "T5501",
   "slug": "t5501-ivory-diamond",
-  "active": true,
+  "active": false,
   "name": "Ivory Diamond",
   "name_ar": "الماسة العاجية",
   "description": "Small ivory diamonds and pin dots on deep burgundy.",
@@ -46,11 +46,8 @@
     "base": "#412a2c",
     "accent": "#b99468"
   },
-  "images": [
-    "/ties/T5501-1.webp",
-    "/ties/T5501-2.webp"
-  ],
-  "thumb": "/ties/T5501-small.webp",
+  "images": [],
+  "thumb": null,
   "sourcePhotos": [
     "ربطة عنق بورغندية بنقوش ألماسية عاجية-3.png",
     "BELLMONT_31.jpg"

@@ -1,0 +1,58 @@
+{
+  "id": "T7203",
+  "slug": "t7203-violet-stripe",
+  "active": true,
+  "name": "Violet Stripe",
+  "name_ar": "خطوط بنفسجية",
+  "description": "Violet and indigo stripes on textured purple.",
+  "description_ar": "خطوط بنفسجية ونيلية على بنفسجي بارز النسيج.",
+  "collection": "heritage",
+  "color": "purple",
+  "accentColors": [
+    "navy"
+  ],
+  "pattern": "stripe",
+  "price": 50,
+  "compareAt": null,
+  "material": null,
+  "material_ar": null,
+  "width": null,
+  "width_ar": null,
+  "length": null,
+  "length_ar": null,
+  "style": {
+    "occasions": [
+      "evening",
+      "wedding",
+      "work"
+    ],
+    "suits": [
+      "charcoal",
+      "navy",
+      "grey"
+    ],
+    "shirts": [
+      "white",
+      "pink",
+      "light-grey"
+    ],
+    "season": "all",
+    "knot": "half-windsor"
+  },
+  "featured": null,
+  "addedOn": "2026-12-17",
+  "tags": [],
+  "palette": {
+    "base": "#3d2050",
+    "accent": "#7a2fa0"
+  },
+  "images": [
+    "/ties/T7203-1.webp",
+    "/ties/T7203-2.webp"
+  ],
+  "thumb": "/ties/T7203-small.webp",
+  "sourcePhotos": [
+    "T7203-1.png",
+    "T7203-2.png"
+  ]
+}

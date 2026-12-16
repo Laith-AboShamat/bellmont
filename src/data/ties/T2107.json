@@ -1,7 +1,7 @@
 {
   "id": "T2107",
   "slug": "t2107-rain-on-slate",
-  "active": true,
+  "active": false,
   "name": "Rain on Slate",
   "name_ar": "مطر على الحجر",
   "description": "Woven midnight blocks broken by short, pale dashes.",
@@ -47,11 +47,8 @@
     "base": "#212227",
     "accent": "#b99468"
   },
-  "images": [
-    "/ties/T2107-1.webp",
-    "/ties/T2107-2.webp"
-  ],
-  "thumb": "/ties/T2107-small.webp",
+  "images": [],
+  "thumb": null,
   "sourcePhotos": [
     "ربطة عنق كحلية بنقشة سلة-3.png",
     "BELLMONT_36.jpg"

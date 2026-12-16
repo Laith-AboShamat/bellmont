@@ -1,7 +1,7 @@
 {
   "id": "T2603",
   "slug": "t2603-silver-ornament",
-  "active": true,
+  "active": false,
   "name": "Silver Ornament",
   "name_ar": "زخرفة فضية",
   "description": "Large silver diamonds and octagons on navy. A pattern that leads the outfit.",
@@ -39,18 +39,15 @@
     "season": "all",
     "knot": "windsor"
   },
-  "featured": 2,
+  "featured": null,
   "addedOn": "2026-12-15",
   "tags": [],
   "palette": {
     "base": "#383c41",
     "accent": "#4b5154"
   },
-  "images": [
-    "/ties/T2603-1.webp",
-    "/ties/T2603-2.webp"
-  ],
-  "thumb": "/ties/T2603-small.webp",
+  "images": [],
+  "thumb": null,
   "sourcePhotos": [
     "ربطة عنق كحلية بنقوش فضية-2.png",
     "BELLMONT_40.jpg"

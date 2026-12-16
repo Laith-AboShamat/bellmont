@@ -1,7 +1,7 @@
 {
   "id": "T5202",
   "slug": "t5202-crimson-pulse",
-  "active": true,
+  "active": false,
   "name": "Crimson Pulse",
   "name_ar": "نبض قرمزي",
   "description": "Bright crimson bands and white pinlines on dark plum. Full of energy.",
@@ -47,12 +47,8 @@
     "base": "#6c2d44",
     "accent": "#b80f3c"
   },
-  "images": [
-    "/ties/T5202-1.webp",
-    "/ties/T5202-3.webp",
-    "/ties/T5202-2.webp"
-  ],
-  "thumb": "/ties/T5202-small.webp",
+  "images": [],
+  "thumb": null,
   "sourcePhotos": [
     "ربطة عنق فاخرة ملفوفة-1.png",
     "صورة ChatGPT 14 ديسمبر 2026، 10_50_16 م-1.png",

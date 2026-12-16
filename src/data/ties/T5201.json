@@ -1,7 +1,7 @@
 {
   "id": "T5201",
   "slug": "t5201-club-stripe",
-  "active": true,
+  "active": false,
   "name": "Club Stripe",
   "name_ar": "خطوط النادي",
   "description": "Black bars and twin white lines on wine red. A true classic.",
@@ -40,18 +40,15 @@
     "season": "all",
     "knot": "half-windsor"
   },
-  "featured": 5,
+  "featured": null,
   "addedOn": "2026-12-15",
   "tags": [],
   "palette": {
     "base": "#46252e",
     "accent": "#151515"
   },
-  "images": [
-    "/ties/T5201-1.webp",
-    "/ties/T5201-2.webp"
-  ],
-  "thumb": "/ties/T5201-small.webp",
+  "images": [],
+  "thumb": null,
   "sourcePhotos": [
     "ربطة عنق خمريّة بخطوط مائلة-3.png",
     "BELLMONT_41.jpg"

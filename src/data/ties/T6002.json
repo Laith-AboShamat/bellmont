@@ -1,7 +1,7 @@
 {
   "id": "T6002",
   "slug": "t6002-ruby-twill",
-  "active": true,
+  "active": false,
   "name": "Ruby Twill",
   "name_ar": "تويل ياقوتي",
   "description": "Deep ruby with a fine diagonal texture. A power tie with polish.",
@@ -43,11 +43,8 @@
     "base": "#8b1536",
     "accent": "#8b1536"
   },
-  "images": [
-    "/ties/T6002-1.webp",
-    "/ties/T6002-2.webp"
-  ],
-  "thumb": "/ties/T6002-small.webp",
+  "images": [],
+  "thumb": null,
   "sourcePhotos": [
     "ربطة عنق فاخرة ملفوفة على خلفية بيضاء-5.png",
     "BELLMONT_51.jpg"

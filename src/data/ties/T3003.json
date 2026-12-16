@@ -1,0 +1,55 @@
+{
+  "id": "T3003",
+  "slug": "t3003-cornflower-twill",
+  "active": true,
+  "name": "Cornflower Twill",
+  "name_ar": "تويل أزرق فاتح",
+  "description": "Cornflower blue with a clear diagonal rib. Made for daytime weddings.",
+  "description_ar": "أزرق فاتح صافٍ بتضليع قطري واضح. مثالي لأعراس النهار.",
+  "collection": "signature",
+  "color": "blue",
+  "accentColors": [],
+  "pattern": "solid",
+  "price": 50,
+  "compareAt": null,
+  "material": null,
+  "material_ar": null,
+  "width": null,
+  "width_ar": null,
+  "length": null,
+  "length_ar": null,
+  "style": {
+    "occasions": [
+      "wedding",
+      "casual",
+      "work"
+    ],
+    "suits": [
+      "navy",
+      "grey",
+      "beige"
+    ],
+    "shirts": [
+      "white",
+      "light-blue"
+    ],
+    "season": "warm",
+    "knot": "half-windsor"
+  },
+  "featured": null,
+  "addedOn": "2026-12-17",
+  "tags": [],
+  "palette": {
+    "base": "#6e90cc",
+    "accent": "#6f95d8"
+  },
+  "images": [
+    "/ties/T3003-1.webp",
+    "/ties/T3003-2.webp"
+  ],
+  "thumb": "/ties/T3003-small.webp",
+  "sourcePhotos": [
+    "T3003-1.png",
+    "T3003-2.png"
+  ]
+}

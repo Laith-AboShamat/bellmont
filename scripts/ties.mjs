@@ -96,7 +96,7 @@ export function check() {
     }
     if (!ids(catalog.seasons).includes(s.season)) bad(`unknown style.season "${s.season}"`)
     for (const c of tie.accentColors ?? []) if (!byId(catalog.colors, c)) bad(`unknown accent color "${c}"`)
-    if (!tie.images?.length) bad('no photo')
+    if (tie.active !== false && !tie.images?.length) bad('no photo')
     for (const p of [...(tie.images ?? []), tie.thumb].filter(Boolean)) if (!fs.existsSync(path.join(ROOT, 'public', p))) bad(`photo not found: public${p}`)
   }
   return { count: all.length, errors }
@@ -126,7 +126,7 @@ export function writeIndex() {
     '',
     '| Code | Photo | Name | الاسم | Colour | Pattern |',
     '|---|---|---|---|---|---|',
-    ...readTies().map(({ tie: t }) => `| **${t.id}** | <img src="public${t.thumb ?? t.images[0]}" width="70"> | ${t.name}${t.active === false ? ' (hidden)' : ''} | ${t.name_ar} | ${byId(catalog.colors, t.color).name} | ${byId(catalog.patterns, t.pattern).name} |`),
+    ...readTies().map(({ tie: t }) => `| **${t.id}** | ${t.images.length ? `<img src="public${t.thumb ?? t.images[0]}" width="70">` : '—'} | ${t.name}${t.active === false ? ' (hidden)' : ''} | ${t.name_ar} | ${byId(catalog.colors, t.color).name} | ${byId(catalog.patterns, t.pattern).name} |`),
     '',
   ]
   fs.writeFileSync(path.join(ROOT, 'TIE-CODES.md'), lines.join('\n'))

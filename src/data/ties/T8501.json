@@ -1,0 +1,58 @@
+{
+  "id": "T8501",
+  "slug": "t8501-ivory-chocolate",
+  "active": true,
+  "name": "Ivory Chocolate",
+  "name_ar": "شوكولاتة عاجية",
+  "description": "Ivory diamonds and golden pin squares on chocolate brown.",
+  "description_ar": "ماسات عاجية ومربعات ذهبية دقيقة على بني الشوكولاتة.",
+  "collection": "atelier",
+  "color": "brown",
+  "accentColors": [
+    "beige"
+  ],
+  "pattern": "geometric",
+  "price": 50,
+  "compareAt": null,
+  "material": null,
+  "material_ar": null,
+  "width": null,
+  "width_ar": null,
+  "length": null,
+  "length_ar": null,
+  "style": {
+    "occasions": [
+      "work",
+      "wedding",
+      "ceremony"
+    ],
+    "suits": [
+      "navy",
+      "brown",
+      "beige"
+    ],
+    "shirts": [
+      "white",
+      "cream",
+      "light-blue"
+    ],
+    "season": "all",
+    "knot": "half-windsor"
+  },
+  "featured": null,
+  "addedOn": "2026-12-17",
+  "tags": [],
+  "palette": {
+    "base": "#56352f",
+    "accent": "#e3c7a0"
+  },
+  "images": [
+    "/ties/T8501-1.webp",
+    "/ties/T8501-2.webp"
+  ],
+  "thumb": "/ties/T8501-small.webp",
+  "sourcePhotos": [
+    "T8501-1.png",
+    "T8501-2.png"
+  ]
+}

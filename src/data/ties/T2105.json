@@ -1,7 +1,7 @@
 {
   "id": "T2105",
   "slug": "t2105-pebbled-navy",
-  "active": true,
+  "active": false,
   "name": "Pebbled Navy",
   "name_ar": "كحلي مرصوف",
   "description": "A raised, pebble-like weave in rich navy.",
@@ -44,11 +44,8 @@
     "base": "#1d232f",
     "accent": "#1d232f"
   },
-  "images": [
-    "/ties/T2105-1.webp",
-    "/ties/T2105-2.webp"
-  ],
-  "thumb": "/ties/T2105-small.webp",
+  "images": [],
+  "thumb": null,
   "sourcePhotos": [
     "صورة ChatGPT 14 ديسمبر 2026، 10_50_19 م-5.png",
     "BELLMONT_65.jpg"

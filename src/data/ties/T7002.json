@@ -1,0 +1,56 @@
+{
+  "id": "T7002",
+  "slug": "t7002-midnight-plum-twill",
+  "active": true,
+  "name": "Midnight Plum Twill",
+  "name_ar": "تويل برقوقي ليلي",
+  "description": "Very dark plum in a fine twill. As easy to wear as navy, but richer.",
+  "description_ar": "برقوقي داكن جداً بتويل ناعم. سهل كالكحلي لكنه أغنى.",
+  "collection": "signature",
+  "color": "purple",
+  "accentColors": [],
+  "pattern": "solid",
+  "price": 50,
+  "compareAt": null,
+  "material": null,
+  "material_ar": null,
+  "width": null,
+  "width_ar": null,
+  "length": null,
+  "length_ar": null,
+  "style": {
+    "occasions": [
+      "work",
+      "evening",
+      "ceremony"
+    ],
+    "suits": [
+      "charcoal",
+      "navy",
+      "grey"
+    ],
+    "shirts": [
+      "white",
+      "pink",
+      "light-grey"
+    ],
+    "season": "all",
+    "knot": "half-windsor"
+  },
+  "featured": null,
+  "addedOn": "2026-12-17",
+  "tags": [],
+  "palette": {
+    "base": "#261730",
+    "accent": "#3a2358"
+  },
+  "images": [
+    "/ties/T7002-1.webp",
+    "/ties/T7002-2.webp"
+  ],
+  "thumb": "/ties/T7002-small.webp",
+  "sourcePhotos": [
+    "T7002-1.png",
+    "T7002-2.png"
+  ]
+}

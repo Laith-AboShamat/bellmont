@@ -1,7 +1,7 @@
 {
   "id": "T0701",
   "slug": "t0701-copper-blossom",
-  "active": true,
+  "active": false,
   "name": "Copper Blossom",
   "name_ar": "زهور نحاسية",
   "description": "Rows of copper blossoms over a dark, patterned ground.",
@@ -45,11 +45,8 @@
     "base": "#413533",
     "accent": "#4b3026"
   },
-  "images": [
-    "/ties/T0701-1.webp",
-    "/ties/T0701-2.webp"
-  ],
-  "thumb": "/ties/T0701-small.webp",
+  "images": [],
+  "thumb": null,
   "sourcePhotos": [
     "ربطة عنق فاخرة ملتفة-3.png",
     "BELLMONT_57.jpg"

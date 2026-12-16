@@ -1,0 +1,58 @@
+{
+  "id": "T4704",
+  "slug": "t4704-coral-sprig",
+  "active": true,
+  "name": "Coral Sprig",
+  "name_ar": "زهور بقلب مرجاني",
+  "description": "Small green flowers with coral hearts on a green herringbone.",
+  "description_ar": "زهور خضراء صغيرة بقلوب مرجانية على نقشة عظم السمكة الخضراء.",
+  "collection": "garden",
+  "color": "green",
+  "accentColors": [
+    "red"
+  ],
+  "pattern": "floral",
+  "price": 50,
+  "compareAt": null,
+  "material": null,
+  "material_ar": null,
+  "width": null,
+  "width_ar": null,
+  "length": null,
+  "length_ar": null,
+  "style": {
+    "occasions": [
+      "work",
+      "wedding",
+      "casual"
+    ],
+    "suits": [
+      "navy",
+      "brown",
+      "grey"
+    ],
+    "shirts": [
+      "white",
+      "cream",
+      "light-blue"
+    ],
+    "season": "all",
+    "knot": "half-windsor"
+  },
+  "featured": null,
+  "addedOn": "2026-12-17",
+  "tags": [],
+  "palette": {
+    "base": "#1a3e3c",
+    "accent": "#d06a45"
+  },
+  "images": [
+    "/ties/T4704-1.webp",
+    "/ties/T4704-2.webp"
+  ],
+  "thumb": "/ties/T4704-small.webp",
+  "sourcePhotos": [
+    "T4704-1.png",
+    "T4704-2.png"
+  ]
+}

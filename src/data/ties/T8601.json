@@ -1,0 +1,59 @@
+{
+  "id": "T8601",
+  "slug": "t8601-rosewood-mosaic",
+  "active": true,
+  "name": "Rosewood Mosaic",
+  "name_ar": "فسيفساء خشب الورد",
+  "description": "A fine rosewood mosaic with small red centres on a dark navy ground.",
+  "description_ar": "فسيفساء دقيقة بلون خشب الورد وقلوب حمراء صغيرة على أرضية كحلية داكنة.",
+  "collection": "atelier",
+  "color": "brown",
+  "accentColors": [
+    "navy",
+    "burgundy"
+  ],
+  "pattern": "medallion",
+  "price": 50,
+  "compareAt": null,
+  "material": null,
+  "material_ar": null,
+  "width": null,
+  "width_ar": null,
+  "length": null,
+  "length_ar": null,
+  "style": {
+    "occasions": [
+      "work",
+      "evening",
+      "casual"
+    ],
+    "suits": [
+      "navy",
+      "brown",
+      "beige"
+    ],
+    "shirts": [
+      "white",
+      "cream",
+      "light-blue"
+    ],
+    "season": "cool",
+    "knot": "half-windsor"
+  },
+  "featured": null,
+  "addedOn": "2026-12-17",
+  "tags": [],
+  "palette": {
+    "base": "#4e4144",
+    "accent": "#8b6a62"
+  },
+  "images": [
+    "/ties/T8601-1.webp",
+    "/ties/T8601-2.webp"
+  ],
+  "thumb": "/ties/T8601-small.webp",
+  "sourcePhotos": [
+    "T8601-1.png",
+    "T8601-2.png"
+  ]
+}

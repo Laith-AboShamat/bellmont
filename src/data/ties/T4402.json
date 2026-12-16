@@ -1,0 +1,57 @@
+{
+  "id": "T4402",
+  "slug": "t4402-teal-check",
+  "active": true,
+  "name": "Teal Check",
+  "name_ar": "مربعات خضراء مزرقّة",
+  "description": "Pale sage squares woven into deep teal green.",
+  "description_ar": "مربعات فاتحة بلون المريمية منسوجة في أخضر مزرقّ عميق.",
+  "collection": "atelier",
+  "color": "green",
+  "accentColors": [
+    "beige"
+  ],
+  "pattern": "check",
+  "price": 50,
+  "compareAt": null,
+  "material": null,
+  "material_ar": null,
+  "width": null,
+  "width_ar": null,
+  "length": null,
+  "length_ar": null,
+  "style": {
+    "occasions": [
+      "work",
+      "casual"
+    ],
+    "suits": [
+      "navy",
+      "brown",
+      "grey"
+    ],
+    "shirts": [
+      "white",
+      "cream",
+      "light-blue"
+    ],
+    "season": "all",
+    "knot": "half-windsor"
+  },
+  "featured": null,
+  "addedOn": "2026-12-17",
+  "tags": [],
+  "palette": {
+    "base": "#27453f",
+    "accent": "#8fa77a"
+  },
+  "images": [
+    "/ties/T4402-1.webp",
+    "/ties/T4402-2.webp"
+  ],
+  "thumb": "/ties/T4402-small.webp",
+  "sourcePhotos": [
+    "T4402-1.png",
+    "T4402-2.png"
+  ]
+}

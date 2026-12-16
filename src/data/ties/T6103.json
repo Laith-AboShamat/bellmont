@@ -1,0 +1,55 @@
+{
+  "id": "T6103",
+  "slug": "t6103-scarlet-basketweave",
+  "active": true,
+  "name": "Scarlet Basketweave",
+  "name_ar": "نسيج سلة أحمر",
+  "description": "Bright scarlet in a close basketweave with a matte finish.",
+  "description_ar": "أحمر قانٍ بنسيج سلة متقارب ولمسة مطفية.",
+  "collection": "signature",
+  "color": "red",
+  "accentColors": [],
+  "pattern": "weave",
+  "price": 50,
+  "compareAt": null,
+  "material": null,
+  "material_ar": null,
+  "width": null,
+  "width_ar": null,
+  "length": null,
+  "length_ar": null,
+  "style": {
+    "occasions": [
+      "work",
+      "wedding",
+      "casual"
+    ],
+    "suits": [
+      "navy",
+      "charcoal",
+      "black"
+    ],
+    "shirts": [
+      "white",
+      "light-blue"
+    ],
+    "season": "all",
+    "knot": "half-windsor"
+  },
+  "featured": null,
+  "addedOn": "2026-12-17",
+  "tags": [],
+  "palette": {
+    "base": "#b51825",
+    "accent": "#d8202a"
+  },
+  "images": [
+    "/ties/T6103-1.webp",
+    "/ties/T6103-2.webp"
+  ],
+  "thumb": "/ties/T6103-small.webp",
+  "sourcePhotos": [
+    "T6103-1.png",
+    "T6103-2.png"
+  ]
+}

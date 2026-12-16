@@ -1,0 +1,59 @@
+{
+  "id": "T4206",
+  "slug": "t4206-sage-bar-stripe",
+  "active": true,
+  "name": "Sage Bar Stripe",
+  "name_ar": "خطوط المريمية العريضة",
+  "description": "Wide bars of sage and grey-green, edged in teal and gold.",
+  "description_ar": "أشرطة عريضة بلون المريمية والأخضر الرمادي، بحواف زرقاء مخضرة وذهبية.",
+  "collection": "heritage",
+  "color": "green",
+  "accentColors": [
+    "grey",
+    "beige"
+  ],
+  "pattern": "stripe",
+  "price": 50,
+  "compareAt": null,
+  "material": null,
+  "material_ar": null,
+  "width": null,
+  "width_ar": null,
+  "length": null,
+  "length_ar": null,
+  "style": {
+    "occasions": [
+      "work",
+      "casual",
+      "wedding"
+    ],
+    "suits": [
+      "navy",
+      "brown",
+      "grey"
+    ],
+    "shirts": [
+      "white",
+      "cream",
+      "light-blue"
+    ],
+    "season": "all",
+    "knot": "half-windsor"
+  },
+  "featured": null,
+  "addedOn": "2026-12-17",
+  "tags": [],
+  "palette": {
+    "base": "#506057",
+    "accent": "#b9a56f"
+  },
+  "images": [
+    "/ties/T4206-1.webp",
+    "/ties/T4206-2.webp"
+  ],
+  "thumb": "/ties/T4206-small.webp",
+  "sourcePhotos": [
+    "T4206-1.png",
+    "T4206-2.png"
+  ]
+}

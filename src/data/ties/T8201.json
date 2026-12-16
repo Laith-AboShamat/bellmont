@@ -1,7 +1,7 @@
 {
   "id": "T8201",
   "slug": "t8201-walnut-stripe",
-  "active": true,
+  "active": false,
   "name": "Walnut Stripe",
   "name_ar": "خطوط الجوز",
   "description": "Sand-coloured stripes edged in black on soft walnut brown.",
@@ -46,11 +46,8 @@
     "base": "#5e4f46",
     "accent": "#b99468"
   },
-  "images": [
-    "/ties/T8201-1.webp",
-    "/ties/T8201-2.webp"
-  ],
-  "thumb": "/ties/T8201-small.webp",
+  "images": [],
+  "thumb": null,
   "sourcePhotos": [
     "ربطة عنق بنية بخطوط قطرية-3.png",
     "BELLMONT_03.jpg"

@@ -1,0 +1,58 @@
+{
+  "id": "T5703",
+  "slug": "t5703-autumn-branches",
+  "active": true,
+  "name": "Autumn Branches",
+  "name_ar": "أغصان الخريف",
+  "description": "Burgundy branches in flower over a ribbed, rose-beige ground.",
+  "description_ar": "أغصان عنابية مزهرة على أرضية مضلعة بلون البيج الوردي.",
+  "collection": "garden",
+  "color": "burgundy",
+  "accentColors": [
+    "beige"
+  ],
+  "pattern": "floral",
+  "price": 50,
+  "compareAt": null,
+  "material": null,
+  "material_ar": null,
+  "width": null,
+  "width_ar": null,
+  "length": null,
+  "length_ar": null,
+  "style": {
+    "occasions": [
+      "wedding",
+      "evening",
+      "ceremony"
+    ],
+    "suits": [
+      "navy",
+      "charcoal",
+      "grey"
+    ],
+    "shirts": [
+      "white",
+      "light-blue",
+      "pink"
+    ],
+    "season": "all",
+    "knot": "windsor"
+  },
+  "featured": null,
+  "addedOn": "2026-12-17",
+  "tags": [],
+  "palette": {
+    "base": "#764643",
+    "accent": "#b98a6c"
+  },
+  "images": [
+    "/ties/T5703-1.webp",
+    "/ties/T5703-2.webp"
+  ],
+  "thumb": "/ties/T5703-small.webp",
+  "sourcePhotos": [
+    "T5703-1.png",
+    "T5703-2.png"
+  ]
+}

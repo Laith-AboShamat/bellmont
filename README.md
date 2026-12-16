@@ -59,7 +59,7 @@ The search understands English and Arabic. A colour word finds ties by their mai
 |---|---|
 | `id` | the code, shown to customers and in order messages |
 | `slug` | URL of the product page: `/tie/<slug>` (don't change it after sharing links) |
-| `active` | `false` hides the tie from the shop. Prefer this to deleting the file: the code is never reused and old order links still work |
+| `active` | `false` hides the tie from the shop. Prefer this to deleting the file: the code is never reused and old order links still work. A hidden tie may have no photos (`images: []`, `thumb: null`) |
 | `name`, `description` + `_ar` | English and Arabic text |
 | `collection`, `color`, `pattern`, `accentColors` | ids from `src/data/catalog.json` |
 | `price`, `compareAt` | price; `compareAt` shows a crossed-out old price (or `null`) |
@@ -72,7 +72,7 @@ The search understands English and Arabic. A colour word finds ties by their mai
 | `palette` | colours for the illustrated tie, used only if there is no photo |
 | `sourcePhotos` | original file names of the full-size photos |
 
-The full-size originals are not part of this project; the site only uses the web copies in `public/ties/`.
+The full-size originals are in `tie-originals/`, named by code. That folder is not uploaded to GitHub, so keep a backup; the site only uses the web copies in `public/ties/`.
 
 There is no stock / sold-out system on purpose: customers can order any tie, and if one isn't available you suggest an alternative in the chat.
 

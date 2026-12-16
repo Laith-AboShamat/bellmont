@@ -1,7 +1,7 @@
 {
   "id": "T4701",
   "slug": "t4701-berry-sprig",
-  "active": true,
+  "active": false,
   "name": "Berry Sprig",
   "name_ar": "زهور التوت",
   "description": "Tiny berry-coloured flowers on a green herringbone.",
@@ -46,11 +46,8 @@
     "base": "#16352e",
     "accent": "#6b1424"
   },
-  "images": [
-    "/ties/T4701-1.webp",
-    "/ties/T4701-2.webp"
-  ],
-  "thumb": "/ties/T4701-small.webp",
+  "images": [],
+  "thumb": null,
   "sourcePhotos": [
     "ربطة عنق زمردية بنقوش خمريّة-5.png",
     "BELLMONT_12.jpg"

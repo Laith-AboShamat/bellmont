@@ -3,3 +3,6 @@ dist
 .claude
 *.log
 .DS_Store
+
+# full-size tie photos (the site uses the web copies in public/ties)
+tie-originals

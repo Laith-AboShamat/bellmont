@@ -1,0 +1,59 @@
+{
+  "id": "T8207",
+  "slug": "t8207-copper-club-stripe",
+  "active": true,
+  "name": "Copper Club Stripe",
+  "name_ar": "خطوط النادي النحاسية",
+  "description": "Copper bands and black lines edged in white on dark brown.",
+  "description_ar": "أشرطة نحاسية وخطوط سوداء بحواف بيضاء على بني داكن.",
+  "collection": "heritage",
+  "color": "brown",
+  "accentColors": [
+    "black",
+    "grey"
+  ],
+  "pattern": "stripe",
+  "price": 50,
+  "compareAt": null,
+  "material": null,
+  "material_ar": null,
+  "width": null,
+  "width_ar": null,
+  "length": null,
+  "length_ar": null,
+  "style": {
+    "occasions": [
+      "work",
+      "casual",
+      "wedding"
+    ],
+    "suits": [
+      "navy",
+      "brown",
+      "beige"
+    ],
+    "shirts": [
+      "white",
+      "cream",
+      "light-blue"
+    ],
+    "season": "cool",
+    "knot": "half-windsor"
+  },
+  "featured": null,
+  "addedOn": "2026-12-17",
+  "tags": [],
+  "palette": {
+    "base": "#5f443d",
+    "accent": "#b27858"
+  },
+  "images": [
+    "/ties/T8207-1.webp",
+    "/ties/T8207-2.webp"
+  ],
+  "thumb": "/ties/T8207-small.webp",
+  "sourcePhotos": [
+    "T8207-1.png",
+    "T8207-2.png"
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "id": "T4201",
   "slug": "t4201-gilded-emerald",
-  "active": true,
+  "active": false,
   "name": "Gilded Emerald",
   "name_ar": "زمرد مذهّب",
   "description": "Emerald crossed by golden bands and a fine chain of flowers.",
@@ -46,11 +46,8 @@
     "base": "#2b5537",
     "accent": "#b99468"
   },
-  "images": [
-    "/ties/T4201-1.webp",
-    "/ties/T4201-2.webp"
-  ],
-  "thumb": "/ties/T4201-small.webp",
+  "images": [],
+  "thumb": null,
   "sourcePhotos": [
     "ربطة عنق حريرية خضراء بخطوط ذهبية-1.png",
     "BELLMONT_28.jpg"

@@ -1,0 +1,59 @@
+{
+  "id": "T8208",
+  "slug": "t8208-navy-camel-stripe",
+  "active": true,
+  "name": "Navy Camel Stripe",
+  "name_ar": "خطوط كحلية وجملية",
+  "description": "Navy and camel stripes across a houndstooth brown weave.",
+  "description_ar": "خطوط كحلية وجملية على نسيج بني بنقشة سن الكلب.",
+  "collection": "heritage",
+  "color": "brown",
+  "accentColors": [
+    "navy",
+    "beige"
+  ],
+  "pattern": "stripe",
+  "price": 50,
+  "compareAt": null,
+  "material": null,
+  "material_ar": null,
+  "width": null,
+  "width_ar": null,
+  "length": null,
+  "length_ar": null,
+  "style": {
+    "occasions": [
+      "work",
+      "casual",
+      "evening"
+    ],
+    "suits": [
+      "navy",
+      "brown",
+      "beige"
+    ],
+    "shirts": [
+      "white",
+      "cream",
+      "light-blue"
+    ],
+    "season": "cool",
+    "knot": "four-in-hand"
+  },
+  "featured": null,
+  "addedOn": "2026-12-17",
+  "tags": [],
+  "palette": {
+    "base": "#4b3938",
+    "accent": "#141f3d"
+  },
+  "images": [
+    "/ties/T8208-1.webp",
+    "/ties/T8208-2.webp"
+  ],
+  "thumb": "/ties/T8208-small.webp",
+  "sourcePhotos": [
+    "T8208-1.png",
+    "T8208-2.png"
+  ]
+}

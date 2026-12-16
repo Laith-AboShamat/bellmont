@@ -1,0 +1,57 @@
+{
+  "id": "T2108",
+  "slug": "t2108-starlit-basketweave",
+  "active": true,
+  "name": "Starlit Basketweave",
+  "name_ar": "نسيج سلة مرصّع",
+  "description": "A bright navy basketweave dotted with pale pin points.",
+  "description_ar": "نسيج سلة كحلي زاهٍ تتخلله نقاط فاتحة دقيقة.",
+  "collection": "signature",
+  "color": "navy",
+  "accentColors": [
+    "blue"
+  ],
+  "pattern": "weave",
+  "price": 50,
+  "compareAt": null,
+  "material": null,
+  "material_ar": null,
+  "width": null,
+  "width_ar": null,
+  "length": null,
+  "length_ar": null,
+  "style": {
+    "occasions": [
+      "work",
+      "wedding"
+    ],
+    "suits": [
+      "navy",
+      "grey",
+      "charcoal"
+    ],
+    "shirts": [
+      "white",
+      "light-blue",
+      "pink"
+    ],
+    "season": "all",
+    "knot": "half-windsor"
+  },
+  "featured": null,
+  "addedOn": "2026-12-17",
+  "tags": [],
+  "palette": {
+    "base": "#242b4b",
+    "accent": "#8fa0cf"
+  },
+  "images": [
+    "/ties/T2108-1.webp",
+    "/ties/T2108-2.webp"
+  ],
+  "thumb": "/ties/T2108-small.webp",
+  "sourcePhotos": [
+    "T2108-1.png",
+    "T2108-2.png"
+  ]
+}

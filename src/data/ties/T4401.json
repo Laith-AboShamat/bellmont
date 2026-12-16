@@ -1,7 +1,7 @@
 {
   "id": "T4401",
   "slug": "t4401-pine-check",
-  "active": true,
+  "active": false,
   "name": "Pine Check",
   "name_ar": "مربعات الصنوبر",
   "description": "Soft tonal squares and pin dots on pine green.",
@@ -44,11 +44,8 @@
     "base": "#1b352c",
     "accent": "#1b352c"
   },
-  "images": [
-    "/ties/T4401-1.webp",
-    "/ties/T4401-2.webp"
-  ],
-  "thumb": "/ties/T4401-small.webp",
+  "images": [],
+  "thumb": null,
   "sourcePhotos": [
     "ربطة عنق خضراء بنسيج سلة دقيق-5.png",
     "BELLMONT_19.jpg"

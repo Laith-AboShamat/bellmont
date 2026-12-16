@@ -1,7 +1,7 @@
 {
   "id": "T6101",
   "slug": "t6101-crimson-basketweave",
-  "active": true,
+  "active": false,
   "name": "Crimson Basketweave",
   "name_ar": "نسيج سلة قرمزي",
   "description": "Vivid crimson in a close basketweave with a matte finish.",
@@ -43,11 +43,8 @@
     "base": "#ae1041",
     "accent": "#ae1041"
   },
-  "images": [
-    "/ties/T6101-1.webp",
-    "/ties/T6101-2.webp"
-  ],
-  "thumb": "/ties/T6101-small.webp",
+  "images": [],
+  "thumb": null,
   "sourcePhotos": [
     "ربطة عنق قرمزية بنسيج سلة دقيق-1.png",
     "BELLMONT_32.jpg"

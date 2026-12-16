@@ -1,0 +1,58 @@
+{
+  "id": "T8402",
+  "slug": "t8402-amber-check",
+  "active": true,
+  "name": "Amber Check",
+  "name_ar": "مربعات كهرمانية",
+  "description": "Amber and black checks that fade into violet along one side.",
+  "description_ar": "مربعات كهرمانية وسوداء تتدرج إلى البنفسجي على أحد الجانبين.",
+  "collection": "atelier",
+  "color": "brown",
+  "accentColors": [
+    "purple",
+    "black"
+  ],
+  "pattern": "check",
+  "price": 50,
+  "compareAt": null,
+  "material": null,
+  "material_ar": null,
+  "width": null,
+  "width_ar": null,
+  "length": null,
+  "length_ar": null,
+  "style": {
+    "occasions": [
+      "casual",
+      "evening"
+    ],
+    "suits": [
+      "navy",
+      "brown",
+      "beige"
+    ],
+    "shirts": [
+      "white",
+      "cream",
+      "light-blue"
+    ],
+    "season": "cool",
+    "knot": "half-windsor"
+  },
+  "featured": null,
+  "addedOn": "2026-12-17",
+  "tags": [],
+  "palette": {
+    "base": "#71513d",
+    "accent": "#c07a35"
+  },
+  "images": [
+    "/ties/T8402-1.webp",
+    "/ties/T8402-2.webp"
+  ],
+  "thumb": "/ties/T8402-small.webp",
+  "sourcePhotos": [
+    "T8402-1.png",
+    "T8402-2.png"
+  ]
+}

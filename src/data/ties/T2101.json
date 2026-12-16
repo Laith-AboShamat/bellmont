@@ -1,7 +1,7 @@
 {
   "id": "T2101",
   "slug": "t2101-midnight-lace",
-  "active": true,
+  "active": false,
   "name": "Midnight Lace",
   "name_ar": "دانتيل منتصف الليل",
   "description": "Looks plain from a distance. Up close, a delicate tonal pattern covers the midnight ground.",
@@ -44,11 +44,8 @@
     "base": "#1f2429",
     "accent": "#1f2429"
   },
-  "images": [
-    "/ties/T2101-1.webp",
-    "/ties/T2101-2.webp"
-  ],
-  "thumb": "/ties/T2101-small.webp",
+  "images": [],
+  "thumb": null,
   "sourcePhotos": [
     "ربطة عنق جاكار فحمي أنيقة-1.png",
     "BELLMONT_15.jpg"

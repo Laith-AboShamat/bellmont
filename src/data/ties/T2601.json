@@ -1,7 +1,7 @@
 {
   "id": "T2601",
   "slug": "t2601-tonal-rosette",
-  "active": true,
+  "active": false,
   "name": "Tonal Rosette",
   "name_ar": "وردة كحلية",
   "description": "Rounded rosettes drawn in lighter blue on navy.",
@@ -46,11 +46,8 @@
     "base": "#1d2737",
     "accent": "#2f6ea3"
   },
-  "images": [
-    "/ties/T2601-1.webp",
-    "/ties/T2601-2.webp"
-  ],
-  "thumb": "/ties/T2601-small.webp",
+  "images": [],
+  "thumb": null,
   "sourcePhotos": [
     "ربطة عنق جاكار كحلية بنقوش دائرية-4.png",
     "BELLMONT_39.jpg"

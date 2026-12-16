@@ -1,0 +1,59 @@
+{
+  "id": "T5203",
+  "slug": "t5203-varsity-stripe",
+  "active": true,
+  "name": "Varsity Stripe",
+  "name_ar": "خطوط الجامعة",
+  "description": "Black bars and white-edged lines on textured burgundy.",
+  "description_ar": "أشرطة سوداء وخطوط بحواف بيضاء على عنابي بارز النسيج.",
+  "collection": "heritage",
+  "color": "burgundy",
+  "accentColors": [
+    "black",
+    "grey"
+  ],
+  "pattern": "stripe",
+  "price": 50,
+  "compareAt": null,
+  "material": null,
+  "material_ar": null,
+  "width": null,
+  "width_ar": null,
+  "length": null,
+  "length_ar": null,
+  "style": {
+    "occasions": [
+      "work",
+      "ceremony",
+      "wedding"
+    ],
+    "suits": [
+      "navy",
+      "charcoal",
+      "grey"
+    ],
+    "shirts": [
+      "white",
+      "light-blue",
+      "pink"
+    ],
+    "season": "all",
+    "knot": "half-windsor"
+  },
+  "featured": 5,
+  "addedOn": "2026-12-17",
+  "tags": [],
+  "palette": {
+    "base": "#55383d",
+    "accent": "#15171c"
+  },
+  "images": [
+    "/ties/T5203-1.webp",
+    "/ties/T5203-2.webp"
+  ],
+  "thumb": "/ties/T5203-small.webp",
+  "sourcePhotos": [
+    "T5203-1.png",
+    "T5203-2.png"
+  ]
+}

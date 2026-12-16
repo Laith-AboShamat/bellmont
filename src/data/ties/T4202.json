@@ -1,7 +1,7 @@
 {
   "id": "T4202",
   "slug": "t4202-highland-stripe",
-  "active": true,
+  "active": false,
   "name": "Highland Stripe",
   "name_ar": "خطوط المرتفعات",
   "description": "Slim moss and teal stripes over textured forest green.",
@@ -46,11 +46,8 @@
     "base": "#1c3128",
     "accent": "#b99468"
   },
-  "images": [
-    "/ties/T4202-1.webp",
-    "/ties/T4202-2.webp"
-  ],
-  "thumb": "/ties/T4202-small.webp",
+  "images": [],
+  "thumb": null,
   "sourcePhotos": [
     "ربطة عنق خضراء بنقوش مائلة-3.png",
     "BELLMONT_20.jpg"

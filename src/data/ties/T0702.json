@@ -1,7 +1,7 @@
 {
   "id": "T0702",
   "slug": "t0702-scattered-bloom",
-  "active": true,
+  "active": false,
   "name": "Scattered Bloom",
   "name_ar": "زهور متناثرة",
   "description": "Small outlined flowers with burgundy hearts, scattered lightly on black.",
@@ -46,11 +46,8 @@
     "base": "#1e1e1e",
     "accent": "#6b1424"
   },
-  "images": [
-    "/ties/T0702-1.webp",
-    "/ties/T0702-2.webp"
-  ],
-  "thumb": "/ties/T0702-small.webp",
+  "images": [],
+  "thumb": null,
   "sourcePhotos": [
     "ربطة عنق فحمية بزخارف زهرية-3.png",
     "BELLMONT_14.jpg"

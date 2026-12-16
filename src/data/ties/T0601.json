@@ -1,7 +1,7 @@
 {
   "id": "T0601",
   "slug": "t0601-noir-ornament",
-  "active": true,
+  "active": false,
   "name": "Noir Ornament",
   "name_ar": "زخرفة سوداء",
   "description": "Ornamental diamonds and rosettes in smoky grey on black.",
@@ -45,11 +45,8 @@
     "base": "#212120",
     "accent": "#4b5154"
   },
-  "images": [
-    "/ties/T0601-1.webp",
-    "/ties/T0601-2.webp"
-  ],
-  "thumb": "/ties/T0601-small.webp",
+  "images": [],
+  "thumb": null,
   "sourcePhotos": [
     "ربطة عنق سوداء بزخارف نباتية هندسية-4.png",
     "BELLMONT_43.jpg"

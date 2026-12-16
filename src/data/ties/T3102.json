@@ -1,0 +1,56 @@
+{
+  "id": "T3102",
+  "slug": "t3102-denim-weave",
+  "active": true,
+  "name": "Denim Weave",
+  "name_ar": "نسيج الدنيم",
+  "description": "Slate blue with a lively, raised weave.",
+  "description_ar": "أزرق رمادي بنسيج بارز حيوي.",
+  "collection": "signature",
+  "color": "blue",
+  "accentColors": [
+    "grey"
+  ],
+  "pattern": "weave",
+  "price": 50,
+  "compareAt": null,
+  "material": null,
+  "material_ar": null,
+  "width": null,
+  "width_ar": null,
+  "length": null,
+  "length_ar": null,
+  "style": {
+    "occasions": [
+      "work",
+      "casual"
+    ],
+    "suits": [
+      "navy",
+      "grey",
+      "beige"
+    ],
+    "shirts": [
+      "white",
+      "light-blue"
+    ],
+    "season": "all",
+    "knot": "four-in-hand"
+  },
+  "featured": null,
+  "addedOn": "2026-12-17",
+  "tags": [],
+  "palette": {
+    "base": "#4f566e",
+    "accent": "#8595b5"
+  },
+  "images": [
+    "/ties/T3102-1.webp",
+    "/ties/T3102-2.webp"
+  ],
+  "thumb": "/ties/T3102-small.webp",
+  "sourcePhotos": [
+    "T3102-1.png",
+    "T3102-2.png"
+  ]
+}

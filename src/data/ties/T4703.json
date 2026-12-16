@@ -1,0 +1,59 @@
+{
+  "id": "T4703",
+  "slug": "t4703-amber-daisy",
+  "active": true,
+  "name": "Amber Daisy",
+  "name_ar": "أقحوان كهرماني",
+  "description": "Small amber daisies with blue hearts on heathered green.",
+  "description_ar": "زهور أقحوان كهرمانية صغيرة بقلوب زرقاء على أخضر منسوج.",
+  "collection": "garden",
+  "color": "green",
+  "accentColors": [
+    "brown",
+    "navy"
+  ],
+  "pattern": "floral",
+  "price": 50,
+  "compareAt": null,
+  "material": null,
+  "material_ar": null,
+  "width": null,
+  "width_ar": null,
+  "length": null,
+  "length_ar": null,
+  "style": {
+    "occasions": [
+      "work",
+      "wedding",
+      "casual"
+    ],
+    "suits": [
+      "navy",
+      "brown",
+      "grey"
+    ],
+    "shirts": [
+      "white",
+      "cream",
+      "light-blue"
+    ],
+    "season": "cool",
+    "knot": "four-in-hand"
+  },
+  "featured": null,
+  "addedOn": "2026-12-17",
+  "tags": [],
+  "palette": {
+    "base": "#1f4436",
+    "accent": "#c08a52"
+  },
+  "images": [
+    "/ties/T4703-1.webp",
+    "/ties/T4703-2.webp"
+  ],
+  "thumb": "/ties/T4703-small.webp",
+  "sourcePhotos": [
+    "T4703-1.png",
+    "T4703-2.png"
+  ]
+}

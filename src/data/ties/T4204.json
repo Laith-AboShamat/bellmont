@@ -1,0 +1,59 @@
+{
+  "id": "T4204",
+  "slug": "t4204-emerald-chain",
+  "active": true,
+  "name": "Emerald Chain",
+  "name_ar": "سلسلة زمردية",
+  "description": "Emerald crossed by chains of cream diamonds and dotted bands.",
+  "description_ar": "زمردي تعبره سلاسل من الماسات الكريمية وأشرطة منقطة.",
+  "collection": "heritage",
+  "color": "green",
+  "accentColors": [
+    "beige",
+    "burgundy"
+  ],
+  "pattern": "stripe",
+  "price": 50,
+  "compareAt": null,
+  "material": null,
+  "material_ar": null,
+  "width": null,
+  "width_ar": null,
+  "length": null,
+  "length_ar": null,
+  "style": {
+    "occasions": [
+      "wedding",
+      "evening",
+      "ceremony"
+    ],
+    "suits": [
+      "navy",
+      "brown",
+      "grey"
+    ],
+    "shirts": [
+      "white",
+      "cream",
+      "light-blue"
+    ],
+    "season": "all",
+    "knot": "windsor"
+  },
+  "featured": null,
+  "addedOn": "2026-12-17",
+  "tags": [],
+  "palette": {
+    "base": "#1e584a",
+    "accent": "#e6dcc0"
+  },
+  "images": [
+    "/ties/T4204-1.webp",
+    "/ties/T4204-2.webp"
+  ],
+  "thumb": "/ties/T4204-small.webp",
+  "sourcePhotos": [
+    "T4204-1.png",
+    "T4204-2.png"
+  ]
+}

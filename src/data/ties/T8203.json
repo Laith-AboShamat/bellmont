@@ -1,7 +1,7 @@
 {
   "id": "T8203",
   "slug": "t8203-paisley-stripe",
-  "active": true,
+  "active": false,
   "name": "Paisley Stripe",
   "name_ar": "خطوط البيزلي",
   "description": "Hidden navy paisley runs between ivory lines on blackened brown.",
@@ -47,11 +47,8 @@
     "base": "#2f292d",
     "accent": "#1c2a44"
   },
-  "images": [
-    "/ties/T8203-1.webp",
-    "/ties/T8203-2.webp"
-  ],
-  "thumb": "/ties/T8203-small.webp",
+  "images": [],
+  "thumb": null,
   "sourcePhotos": [
     "ربطة عنق بيزلي داكنة-2.png",
     "BELLMONT_33.jpg"

@@ -1,7 +1,7 @@
 {
   "id": "T4102",
   "slug": "t4102-golden-fleck",
-  "active": true,
+  "active": false,
   "name": "Golden Fleck",
   "name_ar": "ومضة ذهبية",
   "description": "Dark forest weave sprinkled with tiny golden flecks.",
@@ -46,11 +46,8 @@
     "base": "#1f3131",
     "accent": "#b99468"
   },
-  "images": [
-    "/ties/T4102-1.webp",
-    "/ties/T4102-2.webp"
-  ],
-  "thumb": "/ties/T4102-small.webp",
+  "images": [],
+  "thumb": null,
   "sourcePhotos": [
     "ربطة عنق خضراء بنقشة ماسية دقيقة-4.png",
     "BELLMONT_13.jpg"

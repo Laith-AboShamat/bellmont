@@ -1,7 +1,7 @@
 {
   "id": "T0602",
   "slug": "t0602-ember-medallion",
-  "active": true,
+  "active": false,
   "name": "Ember Medallion",
   "name_ar": "ميدالية الجمر",
   "description": "Shadowy medallions lit by small points of red.",
@@ -46,11 +46,8 @@
     "base": "#1f1e1d",
     "accent": "#4b5154"
   },
-  "images": [
-    "/ties/T0602-1.webp",
-    "/ties/T0602-2.webp"
-  ],
-  "thumb": "/ties/T0602-small.webp",
+  "images": [],
+  "thumb": null,
   "sourcePhotos": [
     "ربطة عنق سوداء بنقوش هندسية دقيقة-1.png",
     "BELLMONT_10.jpg"

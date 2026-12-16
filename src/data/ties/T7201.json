@@ -1,7 +1,7 @@
 {
   "id": "T7201",
   "slug": "t7201-plum-stripe",
-  "active": true,
+  "active": false,
   "name": "Plum Stripe",
   "name_ar": "خطوط البرقوق",
   "description": "Fine berry and violet stripes on textured plum.",
@@ -47,11 +47,8 @@
     "base": "#3b2636",
     "accent": "#6b1424"
   },
-  "images": [
-    "/ties/T7201-1.webp",
-    "/ties/T7201-2.webp"
-  ],
-  "thumb": "/ties/T7201-small.webp",
+  "images": [],
+  "thumb": null,
   "sourcePhotos": [
     "ربطة عنق جاكار أرجوانية مخططة-1.png",
     "BELLMONT_42.jpg"

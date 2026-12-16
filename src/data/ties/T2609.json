@@ -1,0 +1,59 @@
+{
+  "id": "T2609",
+  "slug": "t2609-copper-filigree",
+  "active": true,
+  "name": "Copper Filigree",
+  "name_ar": "تخريم نحاسي",
+  "description": "Ornate copper squares and small leaves on rich violet-navy.",
+  "description_ar": "مربعات نحاسية مزخرفة وأوراق صغيرة على كحلي مائل للبنفسجي.",
+  "collection": "atelier",
+  "color": "navy",
+  "accentColors": [
+    "brown",
+    "purple"
+  ],
+  "pattern": "medallion",
+  "price": 50,
+  "compareAt": null,
+  "material": null,
+  "material_ar": null,
+  "width": null,
+  "width_ar": null,
+  "length": null,
+  "length_ar": null,
+  "style": {
+    "occasions": [
+      "evening",
+      "wedding",
+      "casual"
+    ],
+    "suits": [
+      "navy",
+      "grey",
+      "charcoal"
+    ],
+    "shirts": [
+      "white",
+      "light-blue",
+      "pink"
+    ],
+    "season": "cool",
+    "knot": "half-windsor"
+  },
+  "featured": null,
+  "addedOn": "2026-12-17",
+  "tags": [],
+  "palette": {
+    "base": "#3d374f",
+    "accent": "#b0744f"
+  },
+  "images": [
+    "/ties/T2609-1.webp",
+    "/ties/T2609-2.webp"
+  ],
+  "thumb": "/ties/T2609-small.webp",
+  "sourcePhotos": [
+    "T2609-1.png",
+    "T2609-2.png"
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "T8302",
+  "slug": "t8302-mocha-sparkle",
+  "active": true,
+  "name": "Mocha Sparkle",
+  "name_ar": "بريق الموكا",
+  "description": "Close rows of white and rose dots on near-black mocha.",
+  "description_ar": "صفوف متقاربة من النقاط البيضاء والوردية على موكا قريب من الأسود.",
+  "collection": "atelier",
+  "color": "brown",
+  "accentColors": [
+    "black",
+    "beige"
+  ],
+  "pattern": "dots",
+  "price": 50,
+  "compareAt": null,
+  "material": null,
+  "material_ar": null,
+  "width": null,
+  "width_ar": null,
+  "length": null,
+  "length_ar": null,
+  "style": {
+    "occasions": [
+      "work",
+      "evening",
+      "casual"
+    ],
+    "suits": [
+      "navy",
+      "brown",
+      "beige"
+    ],
+    "shirts": [
+      "white",
+      "cream",
+      "light-blue"
+    ],
+    "season": "cool",
+    "knot": "half-windsor"
+  },
+  "featured": null,
+  "addedOn": "2026-12-17",
+  "tags": [],
+  "palette": {
+    "base": "#362c29",
+    "accent": "#d8c3b8"
+  },
+  "images": [
+    "/ties/T8302-1.webp",
+    "/ties/T8302-2.webp"
+  ],
+  "thumb": "/ties/T8302-small.webp",
+  "sourcePhotos": [
+    "T8302-1.png",
+    "T8302-2.png"
+  ]
+}

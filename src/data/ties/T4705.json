@@ -1,0 +1,58 @@
+{
+  "id": "T4705",
+  "slug": "t4705-olive-bloom",
+  "active": true,
+  "name": "Olive Bloom",
+  "name_ar": "زهور الزيتون",
+  "description": "Cream and coral four-petal flowers with small white blooms on olive green.",
+  "description_ar": "زهور كريمية ومرجانية رباعية البتلات مع زهور بيضاء صغيرة على أخضر زيتوني.",
+  "collection": "garden",
+  "color": "green",
+  "accentColors": [
+    "red",
+    "beige"
+  ],
+  "pattern": "floral",
+  "price": 50,
+  "compareAt": null,
+  "material": null,
+  "material_ar": null,
+  "width": null,
+  "width_ar": null,
+  "length": null,
+  "length_ar": null,
+  "style": {
+    "occasions": [
+      "casual",
+      "wedding"
+    ],
+    "suits": [
+      "navy",
+      "brown",
+      "grey"
+    ],
+    "shirts": [
+      "white",
+      "cream",
+      "light-blue"
+    ],
+    "season": "all",
+    "knot": "four-in-hand"
+  },
+  "featured": 8,
+  "addedOn": "2026-12-17",
+  "tags": [],
+  "palette": {
+    "base": "#6c6c42",
+    "accent": "#f0d27a"
+  },
+  "images": [
+    "/ties/T4705-1.webp",
+    "/ties/T4705-2.webp"
+  ],
+  "thumb": "/ties/T4705-small.webp",
+  "sourcePhotos": [
+    "T4705-1.png",
+    "T4705-2.webp"
+  ]
+}

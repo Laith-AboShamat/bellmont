@@ -1,0 +1,58 @@
+{
+  "id": "T2608",
+  "slug": "t2608-golden-majolica",
+  "active": true,
+  "name": "Golden Majolica",
+  "name_ar": "خزف ذهبي",
+  "description": "Golden diamonds and octagons on navy. A pattern that leads the outfit.",
+  "description_ar": "ماسات ومثمّنات ذهبية على الكحلي. نقشة تقود الإطلالة.",
+  "collection": "atelier",
+  "color": "navy",
+  "accentColors": [
+    "beige"
+  ],
+  "pattern": "medallion",
+  "price": 50,
+  "compareAt": null,
+  "material": null,
+  "material_ar": null,
+  "width": null,
+  "width_ar": null,
+  "length": null,
+  "length_ar": null,
+  "style": {
+    "occasions": [
+      "wedding",
+      "ceremony",
+      "evening"
+    ],
+    "suits": [
+      "navy",
+      "grey",
+      "charcoal"
+    ],
+    "shirts": [
+      "white",
+      "light-blue",
+      "pink"
+    ],
+    "season": "all",
+    "knot": "windsor"
+  },
+  "featured": 2,
+  "addedOn": "2026-12-17",
+  "tags": [],
+  "palette": {
+    "base": "#484344",
+    "accent": "#cdb36c"
+  },
+  "images": [
+    "/ties/T2608-1.webp",
+    "/ties/T2608-2.webp"
+  ],
+  "thumb": "/ties/T2608-small.webp",
+  "sourcePhotos": [
+    "T2608-1.png",
+    "T2608-2.png"
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "id": "T5701",
   "slug": "t5701-burgundy-bloom",
-  "active": true,
+  "active": false,
   "name": "Burgundy Bloom",
   "name_ar": "زهور عنابية",
   "description": "Dark burgundy branches in flower over a rose-tinted twill.",
@@ -44,11 +44,8 @@
     "base": "#582f35",
     "accent": "#582f35"
   },
-  "images": [
-    "/ties/T5701-1.webp",
-    "/ties/T5701-2.webp"
-  ],
-  "thumb": "/ties/T5701-small.webp",
+  "images": [],
+  "thumb": null,
   "sourcePhotos": [
     "ربطة عنق بورغندية بنقوش داماسك زهرية-1.png",
     "BELLMONT_37.jpg"

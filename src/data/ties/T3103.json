@@ -1,0 +1,57 @@
+{
+  "id": "T3103",
+  "slug": "t3103-copper-lattice",
+  "active": true,
+  "name": "Copper Lattice",
+  "name_ar": "شبكة نحاسية",
+  "description": "Copper threads woven around bright blue points. The tone shifts as the light moves.",
+  "description_ar": "خيوط نحاسية منسوجة حول نقاط زرقاء زاهية، يتبدّل لونها مع حركة الضوء.",
+  "collection": "signature",
+  "color": "blue",
+  "accentColors": [
+    "brown"
+  ],
+  "pattern": "weave",
+  "price": 50,
+  "compareAt": null,
+  "material": null,
+  "material_ar": null,
+  "width": null,
+  "width_ar": null,
+  "length": null,
+  "length_ar": null,
+  "style": {
+    "occasions": [
+      "work",
+      "evening",
+      "casual"
+    ],
+    "suits": [
+      "navy",
+      "grey",
+      "beige"
+    ],
+    "shirts": [
+      "white",
+      "light-blue"
+    ],
+    "season": "cool",
+    "knot": "half-windsor"
+  },
+  "featured": 4,
+  "addedOn": "2026-12-17",
+  "tags": [],
+  "palette": {
+    "base": "#4c4460",
+    "accent": "#a5745a"
+  },
+  "images": [
+    "/ties/T3103-1.webp",
+    "/ties/T3103-2.webp"
+  ],
+  "thumb": "/ties/T3103-small.webp",
+  "sourcePhotos": [
+    "T3103-1.png",
+    "T3103-2.png"
+  ]
+}

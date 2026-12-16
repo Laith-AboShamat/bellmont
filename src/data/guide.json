@@ -12,7 +12,7 @@
       "collar": "Narrow, button-down and point collars",
       "collar_ar": "الياقات الضيقة وذات الأزرار والمدببة",
       "description": "The classic. Slim, slightly asymmetric and effortless — the knot every man should know first.",
-      "description_ar": "العقدة الكلاسيكية. نحيفة وغير متماثلة قليلاً وسهلة — أول عقدة يجب أن يتعلمها كل رجل.",
+      "description_ar": "عقدة كلاسيكية ورفيعة، سهلة وبتناسب الدوام والإطلالات اليومية. إذا هاي أول مرة بتربط فيها ربطة عنق، جرّب تبدأ فيها.",
       "video": "https://www.youtube.com/watch?v=-of_bYwrHGk"
     },
     {
@@ -27,7 +27,7 @@
       "collar": "Standard and medium-spread collars",
       "collar_ar": "الياقات العادية ومتوسطة الانفراج",
       "description": "Neat, triangular and medium in size. The most versatile knot for a suit.",
-      "description_ar": "مرتبة ومثلثة الشكل ومتوسطة الحجم. أكثر عقدة متعددة الاستخدامات مع البدلة.",
+      "description_ar": "مرتبة وشكلها مثلث وحجمها وسط. أكثر عقدة عملية مع البدلة.",
       "video": "https://www.youtube.com/watch?v=bNRQERW3jlg"
     },
     {
@@ -42,14 +42,14 @@
       "collar": "Wide-spread and cutaway collars",
       "collar_ar": "الياقات واسعة الانفراج",
       "description": "Wide, symmetrical and commanding — the knot for the moments that matter.",
-      "description_ar": "عريضة ومتماثلة وفخمة — عقدة اللحظات المهمة.",
+      "description_ar": "عريضة ومتماثلة وفخمة، للمناسبات اللي بتهمّك.",
       "video": "https://www.youtube.com/watch?v=w5d6PIFV1Vs"
     }
   ],
   "rules": [
-    { "title": "The right length", "title_ar": "الطول المناسب", "text": "The tip should just touch the top of your belt buckle.", "text_ar": "يجب أن يلامس طرف الربطة أعلى إبزيم الحزام." },
-    { "title": "The dimple", "title_ar": "الغمازة", "text": "Pinch a small fold under the knot as you tighten it — the mark of a well-tied tie.", "text_ar": "اصنع ثنية صغيرة تحت العقدة أثناء شدّها — علامة الربطة المعقودة بإتقان." },
-    { "title": "Knot to collar", "title_ar": "العقدة والياقة", "text": "Wider collar, wider knot. Narrow collars love a Four-in-Hand.", "text_ar": "كلما اتسعت الياقة كبرت العقدة. الياقات الضيقة تناسبها الفور إن هاند." },
-    { "title": "Let it rest", "title_ar": "دعها ترتاح", "text": "Untie it in reverse after wearing and hang or roll it — silk recovers overnight.", "text_ar": "فكّ العقدة بعكس خطواتها بعد الاستخدام وعلّقها أو لفّها — الحرير يستعيد شكله خلال الليل." }
+    { "title": "The right length", "title_ar": "الطول المناسب", "text": "The tip should just touch the top of your belt buckle.", "text_ar": "خلّي طرف الربطة يلامس الحافة العلوية لمشبك الحزام." },
+    { "title": "The dimple", "title_ar": "الغمازة", "text": "Pinch a small fold under the knot as you tighten it — the mark of a well-tied tie.", "text_ar": "اعمل ثنية صغيرة تحت العقدة وإنت بتشدّها." },
+    { "title": "Knot to collar", "title_ar": "العقدة والياقة", "text": "Wider collar, wider knot. Narrow collars love a Four-in-Hand.", "text_ar": "للياقة الواسعة اختار عقدة أكبر، وللياقة الضيّقة جرّب فور إن هاند." },
+    { "title": "Let it rest", "title_ar": "دعها ترتاح", "text": "Untie it in reverse after wearing and hang or roll it — silk recovers overnight.", "text_ar": "فكّ العقدة بهدوء وعلّق الربطة أو لفّها عشان ترجع لشكلها الطبيعي." }
   ]
 }

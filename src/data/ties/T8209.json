@@ -1,0 +1,59 @@
+{
+  "id": "T8209",
+  "slug": "t8209-medallion-stripe",
+  "active": true,
+  "name": "Medallion Stripe",
+  "name_ar": "خطوط الميداليات",
+  "description": "Navy bands of copper medallions between white lines on plum brown.",
+  "description_ar": "أشرطة كحلية بميداليات نحاسية بين خطوط بيضاء على بني برقوقي.",
+  "collection": "heritage",
+  "color": "brown",
+  "accentColors": [
+    "navy",
+    "burgundy"
+  ],
+  "pattern": "stripe",
+  "price": 50,
+  "compareAt": null,
+  "material": null,
+  "material_ar": null,
+  "width": null,
+  "width_ar": null,
+  "length": null,
+  "length_ar": null,
+  "style": {
+    "occasions": [
+      "evening",
+      "wedding",
+      "work"
+    ],
+    "suits": [
+      "navy",
+      "brown",
+      "beige"
+    ],
+    "shirts": [
+      "white",
+      "cream",
+      "light-blue"
+    ],
+    "season": "cool",
+    "knot": "half-windsor"
+  },
+  "featured": null,
+  "addedOn": "2026-12-17",
+  "tags": [],
+  "palette": {
+    "base": "#513d41",
+    "accent": "#1c2350"
+  },
+  "images": [
+    "/ties/T8209-1.webp",
+    "/ties/T8209-2.webp"
+  ],
+  "thumb": "/ties/T8209-small.webp",
+  "sourcePhotos": [
+    "T8209-1.png",
+    "T8209-2.png"
+  ]
+}

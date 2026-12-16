@@ -1,7 +1,7 @@
 {
   "id": "T2103",
   "slug": "t2103-midnight-basketweave",
-  "active": true,
+  "active": false,
   "name": "Midnight Basketweave",
   "name_ar": "نسيج سلة ليلي",
   "description": "A dark basketweave flecked with pale blue pin points.",
@@ -45,11 +45,8 @@
     "base": "#1f2228",
     "accent": "#2f6ea3"
   },
-  "images": [
-    "/ties/T2103-1.webp",
-    "/ties/T2103-2.webp"
-  ],
-  "thumb": "/ties/T2103-small.webp",
+  "images": [],
+  "thumb": null,
   "sourcePhotos": [
     "ربطة عنق كحلية بنسيج سلة دقيق-1.png",
     "BELLMONT_21.jpg"

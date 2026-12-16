@@ -1,0 +1,58 @@
+{
+  "id": "T4205",
+  "slug": "t4205-highland-tweed",
+  "active": true,
+  "name": "Highland Tweed",
+  "name_ar": "تويد المرتفعات",
+  "description": "Moss and teal stripes over a tweed-like green weave.",
+  "description_ar": "خطوط بلون الطحلب والأزرق المخضر على نسيج أخضر يشبه التويد.",
+  "collection": "heritage",
+  "color": "green",
+  "accentColors": [
+    "beige",
+    "blue"
+  ],
+  "pattern": "stripe",
+  "price": 50,
+  "compareAt": null,
+  "material": null,
+  "material_ar": null,
+  "width": null,
+  "width_ar": null,
+  "length": null,
+  "length_ar": null,
+  "style": {
+    "occasions": [
+      "work",
+      "casual"
+    ],
+    "suits": [
+      "navy",
+      "brown",
+      "grey"
+    ],
+    "shirts": [
+      "white",
+      "cream",
+      "light-blue"
+    ],
+    "season": "cool",
+    "knot": "half-windsor"
+  },
+  "featured": null,
+  "addedOn": "2026-12-17",
+  "tags": [],
+  "palette": {
+    "base": "#375450",
+    "accent": "#8f9657"
+  },
+  "images": [
+    "/ties/T4205-1.webp",
+    "/ties/T4205-2.webp"
+  ],
+  "thumb": "/ties/T4205-small.webp",
+  "sourcePhotos": [
+    "T4205-1.png",
+    "T4205-2.png"
+  ]
+}

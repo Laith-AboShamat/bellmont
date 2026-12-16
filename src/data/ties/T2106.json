@@ -1,7 +1,7 @@
 {
   "id": "T2106",
   "slug": "t2106-copper-dusk",
-  "active": true,
+  "active": false,
   "name": "Copper Dusk",
   "name_ar": "غسق نحاسي",
   "description": "Navy and copper threads woven together, shifting tone as the light moves.",
@@ -39,19 +39,15 @@
     "season": "cool",
     "knot": "half-windsor"
   },
-  "featured": 4,
+  "featured": null,
   "addedOn": "2026-12-15",
   "tags": [],
   "palette": {
     "base": "#373641",
     "accent": "#4b3026"
   },
-  "images": [
-    "/ties/T2106-1.webp",
-    "/ties/T2106-3.webp",
-    "/ties/T2106-2.webp"
-  ],
-  "thumb": "/ties/T2106-small.webp",
+  "images": [],
+  "thumb": null,
   "sourcePhotos": [
     "ربطة عنق فاخرة ملفوفة-3.png",
     "صورة ChatGPT 14 ديسمبر 2026، 10_50_18 م-3.png",

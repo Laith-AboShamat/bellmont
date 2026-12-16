@@ -1,7 +1,7 @@
 {
   "id": "T0003",
   "slug": "t0003-matte-black",
-  "active": true,
+  "active": false,
   "name": "Matte Black",
   "name_ar": "أسود مطفي",
   "description": "Deep black in a fine, matte grain. Quiet, exact and always right.",
@@ -43,11 +43,8 @@
     "base": "#151615",
     "accent": "#151615"
   },
-  "images": [
-    "/ties/T0003-1.webp",
-    "/ties/T0003-2.webp"
-  ],
-  "thumb": "/ties/T0003-small.webp",
+  "images": [],
+  "thumb": null,
   "sourcePhotos": [
     "ربطة عنق سوداء ملفوفة بانسياب قطري-4.png",
     "BELLMONT_02.jpg"

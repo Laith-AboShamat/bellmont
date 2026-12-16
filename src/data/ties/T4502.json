@@ -1,0 +1,59 @@
+{
+  "id": "T4502",
+  "slug": "t4502-ruby-keystone",
+  "active": true,
+  "name": "Ruby Keystone",
+  "name_ar": "مربعات ياقوتية",
+  "description": "Nested squares with ruby centres on deep green.",
+  "description_ar": "مربعات متداخلة بقلوب ياقوتية على أخضر عميق.",
+  "collection": "atelier",
+  "color": "green",
+  "accentColors": [
+    "red",
+    "navy"
+  ],
+  "pattern": "geometric",
+  "price": 50,
+  "compareAt": null,
+  "material": null,
+  "material_ar": null,
+  "width": null,
+  "width_ar": null,
+  "length": null,
+  "length_ar": null,
+  "style": {
+    "occasions": [
+      "work",
+      "wedding",
+      "casual"
+    ],
+    "suits": [
+      "navy",
+      "brown",
+      "grey"
+    ],
+    "shirts": [
+      "white",
+      "cream",
+      "light-blue"
+    ],
+    "season": "cool",
+    "knot": "half-windsor"
+  },
+  "featured": null,
+  "addedOn": "2026-12-17",
+  "tags": [],
+  "palette": {
+    "base": "#36403e",
+    "accent": "#c03a3f"
+  },
+  "images": [
+    "/ties/T4502-1.webp",
+    "/ties/T4502-2.webp"
+  ],
+  "thumb": "/ties/T4502-small.webp",
+  "sourcePhotos": [
+    "T4502-1.png",
+    "T4502-2.png"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "T7101",
+  "slug": "t7101-violet-maze",
+  "active": true,
+  "name": "Violet Maze",
+  "name_ar": "متاهة بنفسجية",
+  "description": "A stepped, maze-like weave in deep violet with pale points.",
+  "description_ar": "نسيج متدرج يشبه المتاهة بلون بنفسجي عميق ونقاط فاتحة.",
+  "collection": "signature",
+  "color": "purple",
+  "accentColors": [],
+  "pattern": "weave",
+  "price": 50,
+  "compareAt": null,
+  "material": null,
+  "material_ar": null,
+  "width": null,
+  "width_ar": null,
+  "length": null,
+  "length_ar": null,
+  "style": {
+    "occasions": [
+      "evening",
+      "work",
+      "wedding"
+    ],
+    "suits": [
+      "charcoal",
+      "navy",
+      "grey"
+    ],
+    "shirts": [
+      "white",
+      "pink",
+      "light-grey"
+    ],
+    "season": "all",
+    "knot": "half-windsor"
+  },
+  "featured": null,
+  "addedOn": "2026-12-17",
+  "tags": [],
+  "palette": {
+    "base": "#38304f",
+    "accent": "#8f7fa8"
+  },
+  "images": [
+    "/ties/T7101-1.webp",
+    "/ties/T7101-2.webp"
+  ],
+  "thumb": "/ties/T7101-small.webp",
+  "sourcePhotos": [
+    "T7101-1.png",
+    "T7101-2.png"
+  ]
+}

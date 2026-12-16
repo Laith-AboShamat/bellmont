@@ -1,7 +1,7 @@
 {
   "id": "T0401",
   "slug": "t0401-chainlink-check",
-  "active": true,
+  "active": false,
   "name": "Chainlink Check",
   "name_ar": "مربعات السلسلة",
   "description": "Black squares alternate with fine silver ringwork in a crisp miniature check.",
@@ -44,11 +44,8 @@
     "base": "#36383a",
     "accent": "#4b5154"
   },
-  "images": [
-    "/ties/T0401-1.webp",
-    "/ties/T0401-2.webp"
-  ],
-  "thumb": "/ties/T0401-small.webp",
+  "images": [],
+  "thumb": null,
   "sourcePhotos": [
     "ربطة عنق فاخرة مطوية على خلفية بيضاء-5.png",
     "BELLMONT_59.jpg"

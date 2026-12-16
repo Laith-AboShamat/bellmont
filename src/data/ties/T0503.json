@@ -1,0 +1,57 @@
+{
+  "id": "T0503",
+  "slug": "t0503-silver-lattice",
+  "active": true,
+  "name": "Silver Lattice",
+  "name_ar": "شبكة فضية",
+  "description": "Bright silver diamonds on a woven black lattice.",
+  "description_ar": "ماسات فضية لامعة على شبكة سوداء منسوجة.",
+  "collection": "evening",
+  "color": "black",
+  "accentColors": [
+    "grey"
+  ],
+  "pattern": "geometric",
+  "price": 50,
+  "compareAt": null,
+  "material": null,
+  "material_ar": null,
+  "width": null,
+  "width_ar": null,
+  "length": null,
+  "length_ar": null,
+  "style": {
+    "occasions": [
+      "evening",
+      "wedding",
+      "work"
+    ],
+    "suits": [
+      "black",
+      "charcoal",
+      "grey"
+    ],
+    "shirts": [
+      "white",
+      "light-grey"
+    ],
+    "season": "all",
+    "knot": "windsor"
+  },
+  "featured": 6,
+  "addedOn": "2026-12-17",
+  "tags": [],
+  "palette": {
+    "base": "#37383b",
+    "accent": "#b9bcc2"
+  },
+  "images": [
+    "/ties/T0503-1.webp",
+    "/ties/T0503-2.webp"
+  ],
+  "thumb": "/ties/T0503-small.webp",
+  "sourcePhotos": [
+    "T0503-1.png",
+    "T0503-2.png"
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "id": "T5602",
   "slug": "t5602-antique-medallion",
-  "active": true,
+  "active": false,
   "name": "Antique Medallion",
   "name_ar": "ميدالية عتيقة",
   "description": "Shaded stars and flowers around tiny mint centres on wine red.",
@@ -46,11 +46,8 @@
     "base": "#55262e",
     "accent": "#1a5236"
   },
-  "images": [
-    "/ties/T5602-1.webp",
-    "/ties/T5602-2.webp"
-  ],
-  "thumb": "/ties/T5602-small.webp",
+  "images": [],
+  "thumb": null,
   "sourcePhotos": [
     "ربطة عنق نبيذية بنقوش جاكار فاخرة-4.png",
     "BELLMONT_49.jpg"

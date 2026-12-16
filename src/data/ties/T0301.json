@@ -1,7 +1,7 @@
 {
   "id": "T0301",
   "slug": "t0301-silver-ringlets",
-  "active": true,
+  "active": false,
   "name": "Silver Ringlets",
   "name_ar": "حلقات فضية",
   "description": "Tiny silver rings set in tidy rows on black.",
@@ -45,11 +45,8 @@
     "base": "#232325",
     "accent": "#4b5154"
   },
-  "images": [
-    "/ties/T0301-1.webp",
-    "/ties/T0301-2.webp"
-  ],
-  "thumb": "/ties/T0301-small.webp",
+  "images": [],
+  "thumb": null,
   "sourcePhotos": [
     "ربطة عنق سوداء بنقوش هندسية فضية-1.png",
     "BELLMONT_17.jpg"
