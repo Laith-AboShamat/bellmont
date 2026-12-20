@@ -47,6 +47,8 @@ export default function BagDrawer() {
     [orderId, orderDate, lang, items, customer],
   )
   const message = useMemo(() => (link ? orderMessage({ orderId, items, total, customer, link, t, L }) : ''), [link, orderId, items, total, customer, t, L])
+  // WhatsApp shows *text* in bold; Instagram would show the stars, so it gets the plain message
+  const waMessage = useMemo(() => (link ? orderMessage({ orderId, items, total, customer, link, t, L, bold: true }) : ''), [link, orderId, items, total, customer, t, L])
   const save = (channel) => saveOrderToSheet({ orderId, date: orderDate, lang, items, total, customer, link, channel })
 
   const flash = (text) => {
@@ -282,7 +284,7 @@ export default function BagDrawer() {
                   <p className="-mt-1 text-[0.8rem] text-muted">{t('sendDirect')}</p>
                   <a
                     className={cx(btn.wa, 'w-full', !ready && 'pointer-events-none opacity-45')}
-                    href={whatsappLink(message)}
+                    href={whatsappLink(waMessage)}
                     target="_blank"
                     rel="noreferrer"
                     onClick={sendWa}

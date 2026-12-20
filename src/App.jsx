@@ -61,6 +61,7 @@ export default function App() {
         <Route path="/tie/:slug" element={<ProductPage />} />
         <Route path="/wishlist" element={<WishlistPage />} />
         <Route path="/order" element={<Suspense fallback={<main className="min-h-screen" />}><OrderPage /></Suspense>} />
+        <Route path="/o" element={<Suspense fallback={<main className="min-h-screen" />}><OrderPage /></Suspense>} />
         <Route path="*" element={<Home ready={ready} />} />
       </Routes>
       <Footer />

@@ -13,7 +13,7 @@ export const colors = catalog.colors
 export const patterns = catalog.patterns
 export const occasions = catalog.occasions
 
-export const findTie = (slug) => allTies.find((t) => t.slug === slug)
+export const findTie = (key) => allTies.find((t) => t.slug === key || t.id === key)
 export const findCollection = (id) => collections.find((c) => c.id === id)
 export const findColor = (id) => colors.find((c) => c.id === id)
 export const findPattern = (id) => patterns.find((p) => p.id === id)

@@ -16,14 +16,15 @@ export function formatDate(date, lang) {
 }
 
 /** Full order as text — the message that lands in the Bellmont chat. */
-export function orderMessage({ orderId, items, total, customer, link, t, L }) {
+export function orderMessage({ orderId, items, total, customer, link, t, L, bold = false }) {
+  const b = (x) => (bold ? `*${x}*` : x)
   const lines = [
     t('orderIntro'),
-    `${t('orderNo')}: ${orderId}`,
+    b(`${t('orderNo')}: ${orderId}`),
     '',
     ...items.map(({ tie, qty }) => `• ${L(tie, 'name')} (${tie.id}) × ${qty} — ${formatPrice(tie.price * qty)}`),
     '',
-    `${t('total')}: ${formatPrice(total)}`,
+    b(`${t('total')}: ${formatPrice(total)}`),
     '',
     `${t('name')}: ${customer.name}`,
     `${t('phone')}: ${customer.phone}`,
@@ -53,24 +54,52 @@ const fromB64Url = (b64) => {
   return new TextDecoder().decode(Uint8Array.from(bin, (c) => c.charCodeAt(0)))
 }
 
-export function encodeOrder({ orderId, date, lang, items, customer: c }) {
-  return toB64Url(
-    JSON.stringify({
-      v: 1,
-      i: orderId,
-      d: date.getTime(),
-      l: lang,
-      t: items.map(({ tie, qty }) => [tie.slug, qty]),
-      c: [c.name, c.phone, c.city, c.address, c.notes].map((x) => (x || '').trim()),
-    }),
-  )
+/*
+ * Version 2 keeps the link short: plain fields joined by an invisible
+ * separator, tie codes instead of page names, and the date read from the
+ * order number. Old version 1 links (JSON) still open.
+ *   2 · 2612201927 · a · T0608,T0607*2 · name · phone · city · address · notes
+ */
+const SEP = '\u001f'
+
+export function encodeOrder({ orderId, lang, items, customer: c }) {
+  const fields = [
+    '2',
+    orderId.replace(/^BM-/, '').replace('-', ''),
+    lang === 'ar' ? 'a' : 'e',
+    items.map(({ tie, qty }) => (qty > 1 ? `${tie.id}*${qty}` : tie.id)).join(','),
+    ...[c.name, c.phone, c.city, c.address, c.notes].map((x) => (x || '').replace(/[\u001f\r]/g, '').trim()),
+  ]
+  while (fields.length > 4 && !fields[fields.length - 1]) fields.pop()
+  return toB64Url(fields.join(SEP))
 }
+
+/** yymmdd from a BM order number → Date (noon, so time zones can't shift the day). */
+const dateFromId = (id) => {
+  const m = /^BM-(\d{2})(\d{2})(\d{2})-/.exec(id)
+  return m ? new Date(2000 + +m[1], +m[2] - 1, +m[3], 12) : new Date()
+}
+
+function readV2(text) {
+  const [v, id, l, list, ...c] = text.split(SEP)
+  if (v !== '2' || !/^\d{10}$/.test(id || '')) return null
+  const orderId = `BM-${id.slice(0, 6)}-${id.slice(6)}`
+  return {
+    i: orderId,
+    d: dateFromId(orderId).getTime(),
+    l: l === 'a' ? 'ar' : 'en',
+    t: (list || '').split(',').filter(Boolean).map((x) => x.split('*')),
+    c,
+  }
+}
+
 
 /** Reads an order link hash → { orderId, date, lang, items, missing, total, customer } or null. */
 export function decodeOrder(hash) {
   try {
-    const o = JSON.parse(fromB64Url(hash.replace(/^#/, '')))
-    if (o.v !== 1 || !o.i || !Array.isArray(o.t)) return null
+    const text = fromB64Url(hash.replace(/^#/, ''))
+    const o = text.startsWith('{') ? JSON.parse(text) : readV2(text)
+    if (!o || (o.v !== undefined && o.v !== 1) || !o.i || !Array.isArray(o.t)) return null
     const all = o.t.map(([slug, qty]) => ({ slug, tie: findTie(slug), qty: Math.max(1, parseInt(qty, 10) || 1) }))
     const items = all.filter((x) => x.tie)
     const [name = '', phone = '', city = '', address = '', notes = ''] = o.c || []
@@ -88,7 +117,7 @@ export function decodeOrder(hash) {
   }
 }
 
-export const orderLink = (data) => `${window.location.origin}/order#${encodeOrder(data)}`
+export const orderLink = (data) => `${window.location.origin}/o#${encodeOrder(data)}`
 
 /* ------------------------------------------------------------------ */
 /* Download helper                                                      */
