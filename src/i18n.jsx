@@ -18,7 +18,7 @@ const dict = {
     // hero
     heroTitle1: 'The finishing touch.',
     heroTitle2: 'For a greater you.',
-    heroLead: 'Fine silk neckwear, cut and finished by hand — delivered in our signature burgundy box.',
+    heroLead: 'Fine microfiber neckwear, cut and finished by hand — delivered in our signature burgundy box.',
     heroCta: 'Explore the Collection',
     heroFollow: 'Follow us',
     heroBadge: 'Style · Character · Confidence · ',
@@ -81,7 +81,7 @@ const dict = {
     boxText:
       'Every tie arrives folded in monogrammed tissue, banded by hand and laid in our signature burgundy box — finished with a sealed card and a rope-handled carrier. Ready to wear, or ready to give.',
     features: [
-      ['Pure silk', 'Fine silk, hand-finished edges'],
+      ['Fine microfiber', 'Soft microfiber, hand-finished edges'],
       ['Gift ready', 'Signature box in every order'],
       ['Fast delivery', 'Delivered to your door'],
     ],
@@ -196,7 +196,7 @@ const dict = {
     openBag: 'فتح السلة',
     heroTitle1: 'اللمسة اللي',
     heroTitle2: 'بتكمّل أناقتك.',
-    heroLead: 'ربطات عنق من الحرير الفاخر بلمسات يدوية دقيقة — بتوصلك بعلبة بيلمونت العنابية المميّزة.',
+    heroLead: 'ربطات عنق من المايكروفايبر الفاخر بلمسات يدوية دقيقة — بتوصلك بعلبة بيلمونت العنابية المميّزة.',
     heroCta: 'اكتشف التشكيلة',
     heroFollow: 'تابعنا',
     heroBadge: 'أناقة · شخصية · ثقة · ',
@@ -247,14 +247,14 @@ const dict = {
     notFound: 'ما لقينا هالربطة',
     orderWhatsapp: 'اطلب على واتساب',
     askInstagram: 'اسألنا على إنستغرام',
-    perks: ['بتوصلك بعلبة بيلمونت المميّزة', 'حرير فاخر بلمسات يدوية دقيقة', 'بنساعدك شخصياً بالرسائل'],
+    perks: ['بتوصلك بعلبة بيلمونت المميّزة', 'مايكروفايبر فاخر بلمسات يدوية دقيقة', 'بنساعدك شخصياً بالرسائل'],
     related: 'ممكن تعجبك كمان',
     boxEyebrow: 'علبة بيلمونت',
     boxTitle: 'الفرق بالتفاصيل',
     boxText:
       'بنغلّف كل ربطة بعناية وبنحطّها بعلبة بيلمونت العنابية، مع بطاقة مختومة وكيس أنيق. جاهزة تلبسها أو تهديها لشخص عزيز عليك.',
     features: [
-      ['حرير خالص', 'حرير فاخر بلمسات يدوية دقيقة'],
+      ['مايكروفايبر فاخر', 'قماش ناعم بلمسات يدوية دقيقة'],
       ['جاهزة للإهداء', 'علبة بيلمونت المميّزة مع كل طلب'],
       ['توصيل سريع', 'بنوصّل لحدّ باب بيتك'],
     ],

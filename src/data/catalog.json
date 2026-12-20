@@ -1,10 +1,10 @@
 {
   "collections": [
-    { "id": "signature", "name": "The Signature", "name_ar": "التوقيع", "description": "Solid colours and fine textures. The ties you reach for first.", "description_ar": "ألوان سادة وأنسجة دقيقة. الربطات التي تختارها أولاً." },
-    { "id": "heritage", "name": "Heritage Stripes", "name_ar": "خطوط تراثية", "description": "Classic stripes reimagined with quiet confidence.", "description_ar": "خطوط كلاسيكية بروح جديدة وثقة هادئة." },
-    { "id": "evening", "name": "Evening Noir", "name_ar": "أمسيات سوداء", "description": "Black ties, plain and patterned, for the hours after dusk.", "description_ar": "ربطات سوداء، سادة ومنقوشة، لساعات ما بعد الغروب." },
-    { "id": "atelier", "name": "Atelier Patterns", "name_ar": "نقوش الأتيليه", "description": "Medallions, diamonds, checks and dots, drawn in miniature.", "description_ar": "ميداليات وماسات ومربعات ونقاط، مرسومة بدقة." },
-    { "id": "garden", "name": "Paisley & Bloom", "name_ar": "بيزلي وأزهار", "description": "Florals and paisleys, from barely-there to full bloom.", "description_ar": "نقوش زهرية وبيزلي، من الخافتة إلى المتفتحة." }
+    { "id": "signature", "name": "Plain & Subtle", "name_ar": "سادة ونقش خفيف", "description": "Solid colours and fine textures. The ties you reach for first.", "description_ar": "ألوان سادة وأنسجة دقيقة. الربطات التي تختارها أولاً." },
+    { "id": "heritage", "name": "Stripes", "name_ar": "مخطّط", "description": "Classic stripes reimagined with quiet confidence.", "description_ar": "خطوط كلاسيكية بروح جديدة وثقة هادئة." },
+    { "id": "evening", "name": "Black Ties", "name_ar": "ربطات بالأسود", "description": "Black ties, plain and patterned, for the hours after dusk.", "description_ar": "ربطات سوداء، سادة ومنقوشة، لساعات ما بعد الغروب." },
+    { "id": "atelier", "name": "Dots & Patterns", "name_ar": "نقط ونقوش", "description": "Medallions, diamonds, checks and dots, drawn in miniature.", "description_ar": "ميداليات وماسات ومربعات ونقاط، مرسومة بدقة." },
+    { "id": "garden", "name": "Flowers & Paisley", "name_ar": "ورد وبيزلي", "description": "Florals and paisleys, from barely-there to full bloom.", "description_ar": "نقوش زهرية وبيزلي، من الخافتة إلى المتفتحة." }
   ],
   "colors": [
     { "code": 0, "id": "black", "name": "Black", "name_ar": "أسود", "hex": "#151515", "suits": ["black", "charcoal", "grey"], "shirts": ["white", "light-grey"], "words": ["سوداء"] },
