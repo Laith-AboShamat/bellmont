@@ -4,7 +4,7 @@ import { Link } from 'react-router-dom'
 import { Gift, MessageCircle, Sparkles, Truck } from 'lucide-react'
 import Reveal from './Reveal'
 import TieVisual from './TieVisual'
-import { InstagramIcon, Monogram, WhatsAppIcon } from './Icons'
+import { InstagramIcon, WhatsAppIcon } from './Icons'
 import { byFeatured, formatPrice, instagramDmLink, instagramLink, site, ties, whatsappLink } from '../lib'
 import { useLang } from '../i18n'
 import { btn, container, cx, eyebrow, sectionHead, sectionTitle } from '../ui'
@@ -88,6 +88,54 @@ export function Experience() {
   )
 }
 
+/* ---------- Banner crest ---------- */
+/* Large BM crest: metallic gold monogram inside fine rings, with a slow light sweep */
+function BannerCrest() {
+  return (
+    <div className="relative mb-2 h-[150px] w-[150px] sm:h-[200px] sm:w-[200px]" aria-hidden="true">
+      <div className="absolute inset-[18%] rounded-full bg-[radial-gradient(circle,rgb(230_207_166/0.35),transparent_70%)] blur-xl" />
+      <motion.svg
+        viewBox="0 0 200 200"
+        className="absolute inset-0 h-full w-full text-gold/60"
+        animate={{ rotate: 360 }}
+        transition={{ duration: 60, repeat: Infinity, ease: 'linear' }}
+      >
+        <circle cx="100" cy="100" r="96" fill="none" stroke="currentColor" strokeWidth="0.7" strokeDasharray="1 6" strokeLinecap="round" />
+      </motion.svg>
+      <svg viewBox="0 0 200 200" className="latin absolute inset-0 h-full w-full drop-shadow-[0_6px_18px_rgba(0,0,0,0.6)]">
+        <defs>
+          <linearGradient id="crest-gold" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stopColor="#f8e7c4" />
+            <stop offset="0.45" stopColor="#d9b88a" />
+            <stop offset="0.55" stopColor="#a87d4a" />
+            <stop offset="1" stopColor="#e6cfa6" />
+          </linearGradient>
+          <linearGradient id="crest-sheen" x1="0" y1="0" x2="1" y2="0.4">
+            <stop offset="0" stopColor="#fff" stopOpacity="0" />
+            <stop offset="0.5" stopColor="#fff" stopOpacity="0.85" />
+            <stop offset="1" stopColor="#fff" stopOpacity="0" />
+            <animateTransform attributeName="gradientTransform" type="translate" values="-1.2 0; 1.2 0; 1.2 0" keyTimes="0; 0.4; 1" dur="6s" repeatCount="indefinite" />
+          </linearGradient>
+        </defs>
+        <circle cx="100" cy="100" r="86" fill="none" stroke="url(#crest-gold)" strokeWidth="1.4" />
+        <circle cx="100" cy="100" r="80" fill="none" stroke="url(#crest-gold)" strokeWidth="0.5" opacity="0.8" />
+        {[0, 90, 180, 270].map((a) => (
+          <path key={a} d="M100 9 l4 5 -4 5 -4 -5 Z" fill="url(#crest-gold)" transform={`rotate(${a} 100 100)`} />
+        ))}
+        {[45, 135, 225, 315].map((a) => (
+          <circle key={a} cx="100" cy="14" r="1.3" fill="#e6cfa6" transform={`rotate(${a} 100 100)`} />
+        ))}
+        <g fontFamily="Cinzel, 'Cormorant Garamond', serif" fontSize="78" textAnchor="middle" letterSpacing="-18">
+          <text x="91" y="121" fill="url(#crest-gold)">BM</text>
+          <text x="91" y="121" fill="url(#crest-sheen)" style={{ mixBlendMode: 'overlay' }}>BM</text>
+        </g>
+        <path d="M70 140 h22 l8 -4 8 4 h22" fill="none" stroke="url(#crest-gold)" strokeWidth="0.8" />
+        <path d="M100 133 l3 3 -3 3 -3 -3 Z" fill="#e6cfa6" />
+      </svg>
+    </div>
+  )
+}
+
 /* ---------- Banner ---------- */
 export function Banner() {
   const { t } = useLang()
@@ -96,10 +144,24 @@ export function Banner() {
   const y = useTransform(scrollYProgress, [0, 1], ['-15%', '15%'])
   return (
     <section className="relative grid h-[80vh] min-h-[480px] place-items-center overflow-hidden text-center text-cream" ref={ref}>
-      <motion.div className="absolute inset-x-0 -inset-y-[15%] bg-[url(/brand/coming.jpg)] bg-cover bg-position-[center_70%]" style={{ y }} />
-      <div className="absolute inset-0 bg-linear-to-b from-[rgb(20_5_8/0.9)] via-[rgb(20_5_8/0.55)] to-[rgb(20_5_8/0.9)]" />
+      {/* designed backdrop: burgundy depth, gold glow, a faint twill like a woven tie, grain */}
+      <div className="absolute inset-0 bg-[#120407]" />
+      <motion.div
+        className="absolute inset-x-0 -inset-y-[15%]"
+        style={{
+          y,
+          background:
+            'radial-gradient(ellipse 70% 55% at 50% 48%, rgb(122 26 42 / 0.85), transparent 70%), radial-gradient(ellipse 45% 30% at 50% 40%, rgb(201 162 122 / 0.22), transparent 70%), radial-gradient(ellipse 60% 40% at 85% 100%, rgb(90 18 30 / 0.7), transparent 70%), radial-gradient(ellipse 50% 40% at 10% 0%, rgb(90 18 30 / 0.55), transparent 70%)',
+        }}
+      />
+      <div
+        className="absolute inset-0 opacity-[0.07]"
+        style={{ backgroundImage: 'repeating-linear-gradient(135deg, rgb(232 205 160) 0 1px, transparent 1px 7px)' }}
+      />
+      <div className="bg-grain pointer-events-none absolute inset-0 opacity-7" />
+      <div className="absolute inset-0 bg-linear-to-b from-[rgb(20_5_8/0.75)] via-transparent to-[rgb(20_5_8/0.75)]" />
       <Reveal className="relative flex flex-col items-center gap-3 px-4">
-        <Monogram size={56} className="text-gold" />
+        <BannerCrest />
         <h2 className="font-caps text-[clamp(1.8rem,5vw,3.8rem)] font-normal tracking-[0.14em] text-gold-light ar:font-serif">{t('motto')}.</h2>
         <p className="text-[0.76rem] uppercase tracking-[0.5em] opacity-80 ar:text-base">{t('bannerSub')}</p>
       </Reveal>
