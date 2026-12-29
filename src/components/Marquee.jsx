@@ -1,8 +1,9 @@
 import { useLang } from '../i18n'
+import { campaign, offer } from '../lib'
 
 export default function Marquee() {
-  const { t } = useLang()
-  const words = t('marquee')
+  const { t, L } = useLang()
+  const words = offer ? [L(campaign, 'offerName'), ...t('marquee')] : t('marquee')
   const row = [...words, ...words]
   return (
     <div className="overflow-hidden border-y border-gold/30 bg-burgundy py-[18px] text-gold-light" aria-hidden="true">

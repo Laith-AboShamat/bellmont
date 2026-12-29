@@ -27,6 +27,10 @@ const dict = {
     // marquee
     marquee: ['Style', 'Character', 'Confidence', 'Details make a difference', 'A well-tied life', 'Style beyond time'],
     // spotlight
+    // offer: switched on or off in data/site.json, its name is in data/campaigns.json
+    offerAll: 'off our ties',
+    offerSpecials: 'off the specials',
+    offerText: '{percent}% off our ties · {special}% off the specials',
     mostWanted: 'Most wanted',
     houseFavourites: 'The House Favourites',
     // catalog
@@ -203,6 +207,9 @@ const dict = {
     heroEst: 'بيلمونت لربطات العنق',
     scroll: 'مرّر',
     marquee: ['أناقة', 'شخصية', 'ثقة', 'الفرق بالتفاصيل', 'حياة بعقدة متقنة', 'أناقة تتجاوز الزمن'],
+    offerAll: 'خصم على الربطات',
+    offerSpecials: 'خصم على المميّزة',
+    offerText: 'خصم {percent}% على الربطات · و{special}% على المميّزة',
     mostWanted: 'الأكثر طلباً',
     houseFavourites: 'الربطات المفضّلة عنا',
     theCollection: 'التشكيلة',

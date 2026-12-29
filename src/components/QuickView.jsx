@@ -5,6 +5,7 @@ import { X } from 'lucide-react'
 import TieVisual from './TieVisual'
 import HeartButton from './HeartButton'
 import { WhatsAppIcon } from './Icons'
+import { OfferBadge } from './Offer'
 import { findCollection, findColor, findPattern, formatPrice, tieOrderLine, whatsappLink } from '../lib'
 import { useBag } from '../context/BagContext'
 import { useLang } from '../i18n'
@@ -52,6 +53,7 @@ export default function QuickView({ tie, onClose }) {
               <div className="flex gap-3 text-[1.2rem] text-burgundy">
                 {tie.compareAt && <s className="text-muted">{formatPrice(tie.compareAt)}</s>}
                 {formatPrice(tie.price)}
+                <OfferBadge tie={tie} className="self-center" />
               </div>
               <p className="text-muted">{L(tie, 'description')}</p>
               <Specs

@@ -7,6 +7,11 @@
     "whatsappDisplay": "+970 592 397 405",
     "instagram": "bellmont.neckwear"
   },
+  "offer": {
+    "on": true,
+    "percent": 20,
+    "specialPercent": 15
+  },
   "ordersSheetUrl": "",
   "analytics": {
     "ga4": ""

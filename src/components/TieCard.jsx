@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom'
 import { Eye, Plus } from 'lucide-react'
 import TieVisual from './TieVisual'
 import HeartButton from './HeartButton'
+import { OfferBadge } from './Offer'
 import { findCollection, formatPrice } from '../lib'
 import { useBag } from '../context/BagContext'
 import { useLang } from '../i18n'
@@ -30,7 +31,8 @@ export default function TieCard({ tie, onQuickView, index = 0, id }) {
       {/* phones: buttons sit under the photo; larger screens: they slide up over it on hover */}
       <div className="relative overflow-hidden">
         <div className="relative aspect-[4/5] overflow-hidden bg-linear-160 from-cream to-cream-2 before:absolute before:inset-0 before:bg-[radial-gradient(circle_at_50%_35%,rgb(255_255_255/0.8),transparent_60%)]">
-          {tag && (
+          <OfferBadge tie={tie} className="absolute start-2.5 top-2.5 z-2 md:start-3.5 md:top-3.5" />
+          {tag && !tie.discount && (
             <span className={cx('absolute start-3.5 top-3.5 z-2 px-2.5 py-1.5 text-[0.6rem] uppercase tracking-[0.25em] ar:text-[0.75rem]', tagStyles[tag])}>
               {t('tags')[tag] ?? tag}
             </span>

@@ -1,4 +1,4 @@
-import { findTie, formatPrice } from './lib'
+import { findBaseTie, formatPrice, tieOrderLine, withDiscount } from './lib'
 
 /* ------------------------------------------------------------------ */
 /* Order id + plain-text message                                        */
@@ -22,7 +22,7 @@ export function orderMessage({ orderId, items, total, customer, link, t, L, bold
     t('orderIntro'),
     b(`${t('orderNo')}: ${orderId}`),
     '',
-    ...items.map(({ tie, qty }) => `• ${L(tie, 'name')} (${tie.id}) × ${qty} — ${formatPrice(tie.price * qty)}`),
+    ...items.map(({ tie, qty }) => tieOrderLine(tie, qty, L)),
     '',
     b(`${t('total')}: ${formatPrice(total)}`),
     '',
@@ -58,6 +58,8 @@ const fromB64Url = (b64) => {
  * Version 2 keeps the link short: plain fields joined by an invisible
  * separator, tie codes instead of page names, and the date read from the
  * order number. Old version 1 links (JSON) still open.
+ * A tie bought on offer carries its discount (T0608-20 = 20% off), so the
+ * order keeps its price after the offer ends.
  *   2 · 2612201927 · a · T0608,T0607*2 · name · phone · city · address · notes
  */
 const SEP = '\u001f'
@@ -67,7 +69,7 @@ export function encodeOrder({ orderId, lang, items, customer: c }) {
     '2',
     orderId.replace(/^BM-/, '').replace('-', ''),
     lang === 'ar' ? 'a' : 'e',
-    items.map(({ tie, qty }) => (qty > 1 ? `${tie.id}*${qty}` : tie.id)).join(','),
+    items.map(({ tie, qty }) => `${tie.id}${tie.discount ? `-${tie.discount}` : ''}${qty > 1 ? `*${qty}` : ''}`).join(','),
     ...[c.name, c.phone, c.city, c.address, c.notes].map((x) => (x || '').replace(/[\u001f\r]/g, '').trim()),
   ]
   while (fields.length > 4 && !fields[fields.length - 1]) fields.pop()
@@ -88,7 +90,10 @@ function readV2(text) {
     i: orderId,
     d: dateFromId(orderId).getTime(),
     l: l === 'a' ? 'ar' : 'en',
-    t: (list || '').split(',').filter(Boolean).map((x) => x.split('*')),
+    t: (list || '').split(',').filter(Boolean).map((x) => {
+      const [, code, percent, qty] = /^([^-*]+)(?:-(\d{1,2}))?(?:\*(\d+))?$/.exec(x) || [, x]
+      return [code, qty, Number(percent) || 0]
+    }),
     c,
   }
 }
@@ -100,7 +105,7 @@ export function decodeOrder(hash) {
     const text = fromB64Url(hash.replace(/^#/, ''))
     const o = text.startsWith('{') ? JSON.parse(text) : readV2(text)
     if (!o || (o.v !== undefined && o.v !== 1) || !o.i || !Array.isArray(o.t)) return null
-    const all = o.t.map(([slug, qty]) => ({ slug, tie: findTie(slug), qty: Math.max(1, parseInt(qty, 10) || 1) }))
+    const all = o.t.map(([slug, qty, percent]) => ({ slug, tie: findBaseTie(slug) && withDiscount(findBaseTie(slug), percent), qty: Math.max(1, parseInt(qty, 10) || 1) }))
     const items = all.filter((x) => x.tie)
     const [name = '', phone = '', city = '', address = '', notes = ''] = o.c || []
     return {

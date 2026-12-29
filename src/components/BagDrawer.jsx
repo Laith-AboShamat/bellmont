@@ -209,7 +209,10 @@ export default function BagDrawer() {
                           </div>
                         </div>
                         <div className="flex flex-col items-end justify-between text-burgundy">
-                          <span>{formatPrice(tie.price * qty)}</span>
+                          <span className="flex flex-col items-end">
+                            {tie.compareAt && <s className="text-[0.82rem] text-muted">{formatPrice(tie.compareAt * qty)}</s>}
+                            {formatPrice(tie.price * qty)}
+                          </span>
                           <button className="text-muted hover:text-burgundy" onClick={() => remove(tie.slug)} aria-label={t('remove')}>
                             <Trash2 size={15} strokeWidth={1.4} />
                           </button>

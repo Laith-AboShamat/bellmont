@@ -1,10 +1,24 @@
 import catalog from './data/catalog.json'
 import site from './data/site.json'
+import promo from './data/campaigns.json'
 
 export { catalog, site }
 
 /** One file per tie: src/data/ties/<code>.json */
-const allTies = Object.values(import.meta.glob('./data/ties/*.json', { eager: true, import: 'default' })).sort((a, b) => a.id.localeCompare(b.id))
+const baseTies = Object.values(import.meta.glob('./data/ties/*.json', { eager: true, import: 'default' })).sort((a, b) => a.id.localeCompare(b.id))
+
+/** A tie with a discount: `price` is what the customer pays (whole shekels, rounded down), `compareAt` the normal price. */
+export const withDiscount = (tie, percent) =>
+  percent ? { ...tie, price: Math.floor((tie.price * (100 - percent)) / 100), compareAt: tie.price, discount: percent } : tie
+
+/** The opening offer. Switch it on or off with "on" in src/data/site.json; the normal prices stay in the tie files. */
+export const offer = site.offer?.on ? site.offer : null
+
+/** The season's texts and look (floating tie, invitation card, offer name). Choose it with "current" in src/data/campaigns.json. */
+export const campaign = promo.campaigns[promo.current] ?? Object.values(promo.campaigns)[0]
+export const showWelcome = promo.show
+
+const allTies = baseTies.map((t) => (offer ? withDiscount(t, t.special ? offer.specialPercent : offer.percent) : t))
 
 /** Ties shown in the shop. A tie with "active": false is hidden, but old order links to it keep working. */
 export const ties = allTies.filter((t) => t.active !== false)
@@ -14,6 +28,8 @@ export const patterns = catalog.patterns
 export const occasions = catalog.occasions
 
 export const findTie = (key) => allTies.find((t) => t.slug === key || t.id === key)
+/** The tie at its normal price, whatever offer is running. */
+export const findBaseTie = (key) => baseTies.find((t) => t.slug === key || t.id === key)
 export const findCollection = (id) => collections.find((c) => c.id === id)
 export const findColor = (id) => colors.find((c) => c.id === id)
 export const findPattern = (id) => patterns.find((p) => p.id === id)
@@ -23,6 +39,17 @@ export const styleList = (kind, ids = []) => ids.map((id) => catalog[kind].find(
 
 /** The shop's picks first, in the order of their "featured" number. */
 export const byFeatured = (a, b) => (a.featured ?? Infinity) - (b.featured ?? Infinity) || a.id.localeCompare(b.id)
+
+const shuffled = (list) => {
+  const a = [...list]
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1))
+    ;[a[i], a[j]] = [a[j], a[i]]
+  }
+  return a
+}
+/** Three of the "special" ties, picked again on every visit. They stay put while the visitor moves around the site. */
+export const houseFavourites = [...shuffled(ties.filter((t) => t.special)), ...ties.filter((t) => !t.special).sort(byFeatured)].slice(0, 3)
 
 export const formatPrice = (n) => `${Number(n).toLocaleString('en')} ${site.currency}`
 
@@ -73,4 +100,4 @@ function legacyCopy(text) {
 
 /** One line of an order message, e.g. "• House Medallion (T5601) × 1 — 50 ₪" */
 export const tieOrderLine = (tie, qty = 1, L = (o, f) => o[f]) =>
-  `• ${L(tie, 'name')} (${tie.id}) × ${qty} — ${formatPrice(tie.price * qty)}`
+  `• ${L(tie, 'name')} (${tie.id}) × ${qty} — ${formatPrice(tie.price * qty)}${tie.discount ? ` (${L({ off: `${tie.discount}% off`, off_ar: `خصم ${tie.discount}%` }, 'off')})` : ''}`

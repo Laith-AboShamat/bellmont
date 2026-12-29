@@ -1,0 +1,84 @@
+{
+  "show": true,
+  "current": "opening",
+  "campaigns": {
+    "opening": {
+      "offerName": "Opening Offer",
+      "offerName_ar": "عرض الافتتاح",
+      "teaser": "Welcome! So happy you're here",
+      "teaser_ar": "نوّرتنا! مبسوطين إنك هون",
+      "title": "Welcome to Bellmont",
+      "title_ar": "نوّرت بيلمونت",
+      "text": "We're so happy you're here. We've just opened our doors, and we'd love you to celebrate with us.",
+      "text_ar": "مبسوطين كثير إنك هون معنا. لسّا فاتحين أبوابنا، وحابّين تفرح معنا.",
+      "tie": { "base": "#6b1424", "accent": "#e6cfa6", "pattern": "stripe" },
+      "card": ["#6b1424", "#2a0a10"],
+      "effect": "confetti"
+    },
+    "everyday": {
+      "offerName": "Special Offer",
+      "offerName_ar": "عرض خاص",
+      "teaser": "Welcome! So happy you're here",
+      "teaser_ar": "أهلاً وسهلاً فيك",
+      "title": "Welcome to Bellmont",
+      "title_ar": "أهلاً فيك ببيلمونت",
+      "text": "We're so happy you're here. Take your time and find the tie that feels like you.",
+      "text_ar": "مبسوطين إنك هون معنا. خذ راحتك، واختار الربطة اللي بتشبهك.",
+      "tie": { "base": "#1f2a44", "accent": "#c9a27a", "pattern": "dots" },
+      "card": ["#4a0c18", "#1a0d10"],
+      "effect": "none"
+    },
+    "ramadan": {
+      "offerName": "Ramadan Offer",
+      "offerName_ar": "عرض رمضان",
+      "teaser": "Ramadan Kareem",
+      "teaser_ar": "رمضان كريم",
+      "title": "Ramadan Kareem",
+      "title_ar": "رمضان كريم",
+      "text": "We're so happy you're here. May your month be full of warmth, family and good evenings.",
+      "text_ar": "مبسوطين إنك هون معنا. كل عام وأنت بخير، وإن شاء الله شهر خير ولمّة حلوة.",
+      "tie": { "base": "#14324a", "accent": "#e6cfa6", "pattern": "medallion" },
+      "card": ["#14324a", "#0b1826"],
+      "effect": "stars"
+    },
+    "eid": {
+      "offerName": "Eid Offer",
+      "offerName_ar": "عرض العيد",
+      "teaser": "Eid Mubarak",
+      "teaser_ar": "عيد مبارك",
+      "title": "Eid Mubarak",
+      "title_ar": "عيد مبارك",
+      "text": "We're so happy you're here. The Eid outfit isn't finished until the tie is on.",
+      "text_ar": "كل عام وأنت بخير، ومبسوطين إنك هون معنا. لبسة العيد ما بتكمل إلا بالربطة.",
+      "tie": { "base": "#1f4a3a", "accent": "#e6cfa6", "pattern": "medallion" },
+      "card": ["#1f4a3a", "#0d211a"],
+      "effect": "confetti"
+    },
+    "winter": {
+      "offerName": "Winter Offer",
+      "offerName_ar": "عرض الشتا",
+      "teaser": "A warm welcome",
+      "teaser_ar": "أهلاً فيك بدفا بيلمونت",
+      "title": "A warm welcome",
+      "title_ar": "أهلاً فيك بهالشتوية",
+      "text": "We're so happy you're here. Cold days call for deep colours and a well-tied knot.",
+      "text_ar": "مبسوطين إنك هون معنا. الشتا بدّه ألوان دافية وربطة مرتّبة.",
+      "tie": { "base": "#24364f", "accent": "#dfe8f2", "pattern": "stripe" },
+      "card": ["#24364f", "#101926"],
+      "effect": "snow"
+    },
+    "graduation": {
+      "offerName": "Graduation Offer",
+      "offerName_ar": "عرض التخرّج",
+      "teaser": "Congratulations, graduates!",
+      "teaser_ar": "مبروك التخرّج!",
+      "title": "Congratulations!",
+      "title_ar": "ألف مبروك التخرّج",
+      "text": "We're so happy you're here. A big day deserves a tie you'll remember in every photo.",
+      "text_ar": "مبسوطين إنك هون معنا. يومك كبير، وبدّه ربطة تضل حلوة بكل صورة.",
+      "tie": { "base": "#1a0d10", "accent": "#c9a27a", "pattern": "stripe" },
+      "card": ["#3a2a1c", "#1a0d10"],
+      "effect": "confetti"
+    }
+  }
+}

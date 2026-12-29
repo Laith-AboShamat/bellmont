@@ -10,6 +10,7 @@ import RecentlyViewed from '../components/RecentlyViewed'
 import { useWishlist } from '../context/WishlistContext'
 import { gaItem, track } from '../analytics'
 import { InstagramIcon, WhatsAppIcon } from '../components/Icons'
+import { OfferBadge } from '../components/Offer'
 import { findCollection, findColor, findPattern, findTie, styleList, formatPrice, instagramDmLink, tieOrderLine, ties, whatsappLink } from '../lib'
 import { useBag } from '../context/BagContext'
 import { useLang } from '../i18n'
@@ -111,6 +112,7 @@ export default function ProductPage() {
             <div className="mb-5 flex gap-3.5 text-[1.4rem] text-burgundy">
               {tie.compareAt && <s className="text-muted">{formatPrice(tie.compareAt)}</s>}
               {formatPrice(tie.price)}
+                <OfferBadge tie={tie} className="self-center" />
             </div>
             <p className="mb-6 text-[1.1rem] text-muted">{L(tie, 'description')}</p>
 

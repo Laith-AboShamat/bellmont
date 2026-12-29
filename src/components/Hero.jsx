@@ -1,7 +1,7 @@
 import { motion, useMotionValue, useScroll, useSpring, useTransform } from 'framer-motion'
 import { useEffect, useRef } from 'react'
 import { InstagramIcon, Monogram } from './Icons'
-import { instagramLink, site } from '../lib'
+import { instagramLink, offer, site } from '../lib'
 import { useLang } from '../i18n'
 import { cx } from '../ui'
 
@@ -138,7 +138,8 @@ export default function Hero({ ready }) {
     <section
       ref={ref}
       onMouseMove={onMove}
-      className="relative isolate grid min-h-svh grid-rows-[1fr_auto] place-items-center overflow-hidden bg-[#120407] px-[26px] pb-11 pt-[110px] text-cream sm:px-4 sm:pb-14 sm:pt-[130px]"
+      className="relative isolate grid min-h-svh grid-rows-[1fr_auto] place-items-center overflow-hidden bg-[#120407] px-[26px] pb-11 pt-[calc(110px+var(--offer-bar))] text-cream sm:px-4 sm:pb-14 sm:pt-[calc(130px+var(--offer-bar))]"
+      style={{ '--offer-bar': offer ? '34px' : '0px' }}
     >
       {/* photograph */}
       <motion.div className="absolute inset-0 -z-4" style={{ y: bgY }}>
@@ -156,7 +157,7 @@ export default function Hero({ ready }) {
       <div className="bg-grain pointer-events-none absolute inset-0 -z-1 opacity-7" />
 
       {/* gold frame */}
-      <div className="pointer-events-none absolute inset-x-3.5 top-[78px] bottom-3.5 text-gold lg:inset-x-7 lg:top-[92px] lg:bottom-7" aria-hidden="true">
+      <div className="pointer-events-none absolute inset-x-3.5 top-[calc(78px+var(--offer-bar))] bottom-3.5 text-gold lg:inset-x-7 lg:top-[calc(92px+var(--offer-bar))] lg:bottom-7" aria-hidden="true">
         {['top-0', 'bottom-0'].map((p) => (
           <motion.span
             key={p}

@@ -65,7 +65,8 @@ The search understands English and Arabic. A colour word finds ties by their mai
 | `price`, `compareAt` | price; `compareAt` shows a crossed-out old price (or `null`) |
 | `material`, `width`, `length` + `_ar` | hidden on the site while `null`. Fill them in to show them |
 | `style` | `occasions`, `suits`, `shirts`, `season` (ids from `catalog.json`) and `knot` (id from `guide.json`) |
-| `featured` | `1`, `2`, `3`… = order in "Featured"; the first three appear on the home page. `null` = not featured |
+| `featured` | `1`, `2`, `3`… = order in "Featured" in the collection. `null` = not featured |
+| `special` | `true` = one of the specials: gets the smaller discount in an offer, and *The House Favourites* shows three of them, picked again on every visit |
 | `addedOn` | date, used by the "Newest" sort |
 | `tags` | badge on the card: `bestseller`, `new`, `limited` |
 | `images`, `thumb` | photos, and the small version for the grid |
@@ -75,6 +76,21 @@ The search understands English and Arabic. A colour word finds ties by their mai
 The full-size originals are in `tie-originals/`, named by code. That folder is not uploaded to GitHub, so keep a backup; the site only uses the web copies in `public/ties/`.
 
 There is no stock / sold-out system on purpose: customers can order any tie, and if one isn't available you suggest an alternative in the chat.
+
+## Offer on / off — `src/data/site.json`
+
+```json
+"offer": { "on": true, "percent": 20, "specialPercent": 15 }
+```
+
+`"on": false` ends the offer: normal prices return and the top strip and badges disappear. `percent` is for all ties, `specialPercent` for ties with `"special": true`. Leave the prices in the tie files alone; they are the normal prices. Offer prices are whole shekels, rounded down. Orders already sent keep the price they were made with.
+
+## Seasons: floating tie and welcome card — `src/data/campaigns.json`
+
+- `"current"` picks the season: `opening`, `everyday`, `ramadan`, `eid`, `winter`, `graduation`. It changes the hanging tie, the greeting, the card and the offer's name in the top strip.
+- `"show": false` hides the floating tie.
+- Each season has its texts (`…_ar` for Arabic), the tie (`base`, `accent`, `pattern`), the two `card` colours and an `effect` (`confetti`, `snow`, `stars` or `none`). Copy a block to make a new season.
+- The percentages come from the offer in `site.json`; with the offer off, the card only welcomes the visitor.
 
 ## Contact & brand — `src/data/site.json`
 

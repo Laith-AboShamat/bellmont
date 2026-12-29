@@ -40,6 +40,7 @@
     "knot": "windsor"
   },
   "featured": 2,
+  "special": true,
   "addedOn": "2026-12-17",
   "tags": [],
   "palette": {

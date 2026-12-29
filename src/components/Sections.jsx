@@ -5,14 +5,14 @@ import { Gift, MessageCircle, Sparkles, Truck } from 'lucide-react'
 import Reveal from './Reveal'
 import TieVisual from './TieVisual'
 import { InstagramIcon, WhatsAppIcon } from './Icons'
-import { byFeatured, formatPrice, instagramDmLink, instagramLink, site, ties, whatsappLink } from '../lib'
+import { OfferBadge } from './Offer'
+import { formatPrice, houseFavourites, instagramDmLink, instagramLink, site, whatsappLink } from '../lib'
 import { useLang } from '../i18n'
 import { btn, container, cx, eyebrow, sectionHead, sectionTitle } from '../ui'
 
 /* ---------- House favourites ---------- */
 export function Spotlight() {
   const { t, L } = useLang()
-  const picks = [...ties].sort(byFeatured).slice(0, 3)
   return (
     <section className="bg-linear-to-b from-burgundy-night to-[#1c070b] py-[90px] text-cream md:pb-[120px] md:pt-[110px]">
       <div className={container}>
@@ -21,11 +21,12 @@ export function Spotlight() {
           <h2 className={cx(sectionTitle, 'text-cream')}>{t('houseFavourites')}</h2>
         </Reveal>
         <div className="mx-auto grid max-w-[360px] grid-cols-1 gap-7 md:max-w-none md:grid-cols-3">
-          {picks.map((x, i) => (
+          {houseFavourites.map((x, i) => (
             <Reveal key={x.slug} delay={i * 0.12}>
               <Link to={`/tie/${x.slug}`} className="group flex flex-col items-center text-center">
                 <div className="relative mb-[22px] grid aspect-[4/5] w-full place-items-center overflow-hidden border border-gold/20 bg-[radial-gradient(circle_at_50%_40%,rgb(201_162_122/0.16),transparent_65%)] transition-colors duration-500 group-hover:border-gold">
                   <span className="absolute start-[22px] top-[18px] z-1 font-serif text-[1.6rem] italic text-gold-deep ar:not-italic">0{i + 1}</span>
+                  <OfferBadge tie={x} className="absolute end-[22px] top-[22px] z-1" />
                   <TieVisual
                     tie={x}
                     alt={L(x, 'name')}
@@ -35,7 +36,10 @@ export function Spotlight() {
                   />
                 </div>
                 <h3 className="mb-1 font-serif text-[1.6rem] font-normal">{L(x, 'name')}</h3>
-                <span className="text-[0.8rem] tracking-[0.25em] text-gold-light">{formatPrice(x.price)}</span>
+                <span className="flex items-center gap-3 text-[0.8rem] tracking-[0.25em] text-gold-light">
+                  {x.compareAt && <s className="opacity-55">{formatPrice(x.compareAt)}</s>}
+                  {formatPrice(x.price)}
+                </span>
               </Link>
             </Reveal>
           ))}

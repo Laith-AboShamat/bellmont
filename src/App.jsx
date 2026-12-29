@@ -4,6 +4,7 @@ import Curtain from './components/Curtain'
 import Navbar from './components/Navbar'
 import Hero from './components/Hero'
 import Marquee from './components/Marquee'
+import Welcome from './components/Welcome'
 import Catalog from './components/Catalog'
 import BagDrawer from './components/BagDrawer'
 import { Banner, Experience, FloatingWhatsApp, Footer, HowToOrder, Spotlight } from './components/Sections'
@@ -48,7 +49,7 @@ function Home({ ready }) {
 export default function App() {
   // order links are opened by Bellmont from the chat — no curtain there
   const { pathname } = useLocation()
-  const isOrderLink = pathname.startsWith('/order')
+  const isOrderLink = ['/o', '/order'].includes(pathname)
 
   useEffect(() => {
     initAnalytics()
@@ -73,6 +74,7 @@ export default function App() {
       </Routes>
       <Footer />
       <FloatingWhatsApp />
+      <Welcome ready={ready} />
       <BagDrawer />
     </>
   )

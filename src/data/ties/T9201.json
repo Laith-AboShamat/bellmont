@@ -39,6 +39,7 @@
     "knot": "half-windsor"
   },
   "featured": 7,
+  "special": true,
   "addedOn": "2026-12-15",
   "tags": [],
   "palette": {

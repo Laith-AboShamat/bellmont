@@ -88,6 +88,7 @@ export function check() {
     slugs.add(tie.slug)
     for (const f of ['name', 'name_ar', 'description', 'description_ar']) if (!tie[f]?.trim()) bad(`"${f}" is empty`)
     if (!(tie.price > 0)) bad('price must be a number above 0')
+    if (tie.special !== undefined && typeof tie.special !== 'boolean') bad('special must be true or false')
     if (!Array.isArray(tie.tags)) bad('tags must be a list')
     const s = tie.style ?? {}
     for (const [key, list] of [['occasions', catalog.occasions], ['suits', catalog.suits], ['shirts', catalog.shirts]]) {
@@ -175,6 +176,7 @@ async function add(argv) {
     length_ar: null,
     style: { occasions: ['work'], suits: color.suits, shirts: color.shirts, season: 'all', knot: 'half-windsor' },
     featured: null,
+    special: false,
     addedOn: new Date().toISOString().slice(0, 10),
     tags: ['new'],
     palette: { base: color.hex, accent: color.hex },

@@ -5,7 +5,8 @@ import { Globe, Heart, Menu, ShoppingBag, X } from 'lucide-react'
 import { useWishlist } from '../context/WishlistContext'
 import { useBag } from '../context/BagContext'
 import { useLang } from '../i18n'
-import { site } from '../lib'
+import { offer, site } from '../lib'
+import { OfferBar } from './Offer'
 import { container, cx } from '../ui'
 
 const links = [
@@ -61,14 +62,18 @@ export default function Navbar() {
 
   const solid = scrolled || location.pathname !== '/'
 
+  const showOffer = offer && !['/o', '/order'].includes(location.pathname)
+
   return (
     <>
       <header
         className={cx(
           'fixed inset-x-0 top-0 z-100 text-cream transition-all duration-500 ease-lux',
-          solid ? 'bg-burgundy-night/92 py-3 shadow-[0_10px_40px_rgba(0,0,0,0.18)] backdrop-blur-md' : 'py-[22px]',
+          solid ? 'bg-burgundy-night/92 pb-3 shadow-[0_10px_40px_rgba(0,0,0,0.18)] backdrop-blur-md' : 'pb-[22px]',
         )}
       >
+        {showOffer && <OfferBar open={!scrolled} />}
+        <div className={cx('transition-[padding] duration-500 ease-lux', solid ? 'pt-3' : 'pt-[22px]')}>
         <div className={cx(container, 'grid grid-cols-[1fr_auto_1fr] items-center gap-4')}>
           <button
             className="grid h-[42px] w-[42px] place-items-center justify-self-start lg:hidden"
@@ -125,6 +130,7 @@ export default function Navbar() {
               </AnimatePresence>
             </button>
           </div>
+        </div>
         </div>
       </header>
 
