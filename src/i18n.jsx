@@ -80,13 +80,14 @@ const dict = {
     perks: ['Delivered in the signature Bellmont box', 'Hand-finished, hand-rolled edges', 'Personal service by message'],
     related: 'You may also like',
     // experience
-    boxEyebrow: 'The Bellmont Box',
+    boxEyebrow: 'The Bellmont Touch',
+    detailsAlt: 'Hands in a suit tear the paper open and the Bellmont logo appears',
     boxTitle: 'Details make a difference.',
     boxText:
-      'Every tie arrives folded in monogrammed tissue, banded by hand and laid in our signature burgundy box — finished with a sealed card and a rope-handled carrier. Ready to wear, or ready to give.',
+      'Look closely: the weave, the colour, the way a pattern meets the edge. Stripes, dots, florals and quiet solids, each one chosen to finish the outfit and say something about you.',
     features: [
       ['Fine microfiber', 'Soft microfiber, hand-finished edges'],
-      ['Gift ready', 'Signature box in every order'],
+      ['A tie for every look', 'From quiet black to bold red'],
       ['Fast delivery', 'Delivered to your door'],
     ],
     bannerSub: 'Style — Character — Confidence',
@@ -256,13 +257,14 @@ const dict = {
     askInstagram: 'اسألنا على إنستغرام',
     perks: ['بتوصلك بعلبة بيلمونت المميّزة', 'مايكروفايبر فاخر بلمسات يدوية دقيقة', 'بنساعدك شخصياً بالرسائل'],
     related: 'ممكن تعجبك كمان',
-    boxEyebrow: 'علبة بيلمونت',
+    boxEyebrow: 'لمسة بيلمونت',
+    detailsAlt: 'إيدين ببدلة رسمية بتشق الورقة وبيظهر شعار بيلمونت',
     boxTitle: 'الفرق بالتفاصيل',
     boxText:
-      'بنغلّف كل ربطة بعناية وبنحطّها بعلبة بيلمونت العنابية، مع بطاقة مختومة وكيس أنيق. جاهزة تلبسها أو تهديها لشخص عزيز عليك.',
+      'قرّب وشوف: النسيج، واللون، وترتيب النقشة. خطوط ونقط وورد وألوان سادة، وكل ربطة مختارة عشان تكمّل إطلالتك وتحكي عنك.',
     features: [
       ['مايكروفايبر فاخر', 'قماش ناعم بلمسات يدوية دقيقة'],
-      ['جاهزة للإهداء', 'علبة بيلمونت المميّزة مع كل طلب'],
+      ['ربطة لكل إطلالة', 'من الأسود الهادي للأحمر الجريء'],
       ['توصيل سريع', 'بنوصّل لحدّ باب بيتك'],
     ],
     bannerSub: 'أناقة — شخصية — ثقة',

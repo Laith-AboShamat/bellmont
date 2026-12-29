@@ -6,3 +6,7 @@ dist
 
 # full-size tie photos (the site uses the web copies in public/ties)
 tie-originals
+
+# Private keys, never upload
+.env
+.env.*

@@ -1,7 +1,8 @@
 import { motion, useScroll, useTransform } from 'framer-motion'
 import { useRef } from 'react'
 import { Link } from 'react-router-dom'
-import { Gift, MessageCircle, Sparkles, Truck } from 'lucide-react'
+import { Gift, MessageCircle, Palette, Sparkles, Truck } from 'lucide-react'
+import TearVideo from './TearVideo'
 import Reveal from './Reveal'
 import TieVisual from './TieVisual'
 import { InstagramIcon, WhatsAppIcon } from './Icons'
@@ -49,20 +50,16 @@ export function Spotlight() {
   )
 }
 
-/* ---------- Packaging experience ---------- */
+/* ---------- The details (fabric and patterns) ---------- */
 export function Experience() {
   const { t } = useLang()
-  const ref = useRef(null)
-  const { scrollYProgress } = useScroll({ target: ref, offset: ['start end', 'end start'] })
-  const y = useTransform(scrollYProgress, [0, 1], ['-8%', '8%'])
-  const scale = useTransform(scrollYProgress, [0, 0.5], [1.15, 1])
-  const icons = [Sparkles, Gift, Truck]
+  const icons = [Sparkles, Palette, Truck]
 
   return (
-    <section className="scroll-mt-10 overflow-hidden bg-cream py-[90px] md:py-[130px]" id="experience" ref={ref}>
+    <section className="scroll-mt-10 overflow-hidden bg-cream py-[90px] md:py-[130px]" id="experience">
       <div className={cx(container, 'grid items-center gap-11 lg:grid-cols-[1.05fr_0.95fr] lg:gap-20')}>
-        <div className="aspect-square overflow-hidden shadow-[0_40px_80px_-30px_rgba(42,10,16,0.45)]">
-          <motion.img src="/brand/packaging.jpg" alt="Bellmont" className="h-full w-full object-cover" style={{ y, scale }} />
+        <div className="-mx-4 sm:mx-0">
+          <TearVideo label={t('detailsAlt')} />
         </div>
         <div>
           <Reveal>
