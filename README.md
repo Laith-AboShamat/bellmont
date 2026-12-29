@@ -85,12 +85,25 @@ There is no stock / sold-out system on purpose: customers can order any tie, and
 
 `"on": false` ends the offer: normal prices return and the top strip and badges disappear. `percent` is for all ties, `specialPercent` for ties with `"special": true`. Leave the prices in the tie files alone; they are the normal prices. Offer prices are whole shekels, rounded down. Orders already sent keep the price they were made with.
 
-## Seasons: floating tie and welcome card — `src/data/campaigns.json`
+## Seasons: Bell's greeting and colours — `src/data/campaigns.json`
 
-- `"current"` picks the season: `opening`, `everyday`, `ramadan`, `eid`, `winter`, `graduation`. It changes the hanging tie, the greeting, the card and the offer's name in the top strip.
-- `"show": false` hides the floating tie.
-- Each season has its texts (`…_ar` for Arabic), the tie (`base`, `accent`, `pattern`), the two `card` colours and an `effect` (`confetti`, `snow`, `stars` or `none`). Copy a block to make a new season.
-- The percentages come from the offer in `site.json`; with the offer off, the card only welcomes the visitor.
+- `"current"` picks the season: `opening`, `everyday`, `ramadan`, `eid`, `winter`, `graduation`. It changes Bell's tie, his greeting, the header colours and the offer's name.
+- `"show": false` hides Bell.
+- Each season has its texts (`…_ar` for Arabic), the tie colours (`base`, `accent`), the two `card` colours and an `effect` (`confetti`, `snow`, `stars` or `none`). Copy a block to make a new season.
+
+## Bell and the FAQ page — `src/data/faq.json`
+
+Bell (the helper in the corner) and `/faq` use the same answers, so change them once here.
+
+- `q` / `a` are the question and answer, `…_ar` the Arabic. `aNoOffer` is used when no offer is running.
+- `words` are the words customers may type; Bell picks the answer with the most matches.
+- `{normal}`, `{price}`, `{specialPrice}`, `{percent}`, `{special}`, `{offerName}` are filled in automatically.
+- `action` adds a button: `catalog`, `guide`, `wishlist`, `privacy` or `whatsapp`. `next` lists the questions offered afterwards.
+- `bellOnly` answers are not shown on the FAQ page.
+
+## Privacy policy — `src/data/privacy.json`
+
+It describes what the site does today. Update it (and `updated`) before switching on analytics or `ordersSheetUrl`, or adding any new service.
 
 ## Contact & brand — `src/data/site.json`
 

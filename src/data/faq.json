@@ -1,0 +1,195 @@
+{
+  "groups": [
+    { "id": "order", "name": "Ordering", "name_ar": "الطلب" },
+    { "id": "price", "name": "Prices and payment", "name_ar": "الأسعار والدفع" },
+    { "id": "delivery", "name": "Delivery and exchange", "name_ar": "التوصيل والتبديل" },
+    { "id": "ties", "name": "Our ties", "name_ar": "ربطاتنا" },
+    { "id": "help", "name": "Help", "name_ar": "مساعدة" }
+  ],
+  "start": ["how-to-order", "offer", "choose", "delivery", "payment", "exchange"],
+  "items": [
+    {
+      "id": "how-to-order", "group": "order",
+      "q": "How do I order?", "q_ar": "كيف بطلب؟",
+      "a": "1. Open the collection and add the ties you like.\n2. Open your bag, check the order and write your name and phone number.\n3. Send it to us on WhatsApp or Instagram.\nThen we confirm everything with you in the chat.",
+      "a_ar": "1. افتح التشكيلة وضيف الربطات اللي بتعجبك للسلة.\n2. افتح السلة، راجع طلبك، واكتب اسمك ورقم تلفونك.\n3. ابعت الطلب إلنا على واتساب أو إنستغرام.\nوبعدها بنأكّد معك كل شي بالمحادثة.",
+      "words": ["order", "ordering", "buy", "purchase", "how does it work", "checkout", "اطلب", "بطلب", "أطلب", "طلب", "الطلب", "طلبية", "أوصي", "اشتري", "بشتري", "شراء", "كيف الطلب"],
+      "action": "catalog", "next": ["instagram", "payment", "delivery"]
+    },
+    {
+      "id": "instagram", "group": "order",
+      "q": "How do I send my order on Instagram?", "q_ar": "كيف ببعت طلبي على إنستغرام؟",
+      "a": "Instagram doesn't let websites type a message for you, so it takes two taps: copy your order, then open our chat, paste it and send. WhatsApp is quicker, because your order is already typed in.",
+      "a_ar": "إنستغرام ما بيسمح للمواقع تكتب الرسالة عنك، فبدها خطوتين: انسخ الطلب، وبعدين افتح محادثتنا والصقه وابعته. على واتساب أسرع، لأنه الطلب بيكون مكتوب جاهز.",
+      "words": ["instagram", "insta", "paste", "انستغرام", "إنستغرام", "انستا", "انستجرام", "انستقرام"],
+      "next": ["how-to-order", "contact"]
+    },
+    {
+      "id": "stock", "group": "order",
+      "q": "Is the tie I chose available?", "q_ar": "الربطة اللي اخترتها متوفرة؟",
+      "a": "Send us your order and we'll confirm in the chat that your tie is available before we prepare it. You pay nothing on the website.",
+      "a_ar": "ابعتلنا طلبك وبنأكّدلك بالمحادثة إنها متوفرة قبل ما نجهّزها. ما في أي دفع على الموقع.",
+      "words": ["available", "availability", "stock", "in stock", "متوفر", "متوفرة", "موجودة", "موجود", "ضايل"],
+      "next": ["how-to-order", "contact"]
+    },
+    {
+      "id": "change-order", "group": "order",
+      "q": "Can I change or cancel my order?", "q_ar": "بقدر أغيّر طلبي أو ألغيه؟",
+      "a": "Message us in the same chat as soon as you can, with your order number. If it hasn't been sent out yet, we'll sort it out with you.",
+      "a_ar": "ابعتلنا بنفس المحادثة بأسرع وقت مع رقم طلبك. إذا لسّا ما طلع للتوصيل، بنرتّبها معك.",
+      "words": ["cancel", "change order", "change my order", "edit order", "إلغاء", "ألغي", "الغي", "ألغيه", "أعدل", "تعديل", "أغير الطلب", "أغير طلبي"],
+      "action": "whatsapp", "next": ["exchange", "contact"]
+    },
+    {
+      "id": "price", "group": "price",
+      "q": "How much are the ties?", "q_ar": "قديش سعر الربطة؟",
+      "a": "Our ties are {normal}. With the {offerName} you pay {price}, or {specialPrice} for the specials. You'll see the final price on every tie.",
+      "a_ar": "سعر الربطة {normal}. ومع {offerName} بتدفع {price}، والربطات المميّزة {specialPrice}. السعر النهائي مكتوب على كل ربطة.",
+      "aNoOffer": "Our ties are {normal}. You'll see the price on every tie.",
+      "aNoOffer_ar": "سعر الربطة {normal}، والسعر مكتوب على كل ربطة.",
+      "words": ["price", "prices", "cost", "how much", "expensive", "cheap", "سعر", "سعرها", "أسعار", "بكم", "قديش", "قديه", "كم سعر", "حقها", "غالي", "رخيص"],
+      "action": "catalog", "next": ["offer", "payment", "delivery"]
+    },
+    {
+      "id": "offer", "group": "price",
+      "q": "What is the offer now?", "q_ar": "شو العرض الموجود هلأ؟",
+      "a": "It's our {offerName}: {percent}% off our ties and {special}% off the specials. The discount is already in the price you see, so you don't need a code.",
+      "a_ar": "{offerName}: خصم {percent}% على الربطات، و{special}% على الربطات المميّزة. الخصم محسوب بالسعر اللي بتشوفه، وما بدك أي كود.",
+      "aNoOffer": "There's no offer running right now. Follow us on Instagram and you'll be the first to know about the next one.",
+      "aNoOffer_ar": "هلأ ما في عرض. تابعنا على إنستغرام عشان تعرف بالعرض الجاي أول واحد.",
+      "words": ["offer", "offers", "discount", "sale", "code", "coupon", "عرض", "عروض", "خصم", "تخفيض", "تنزيلات", "كوبون", "كود"],
+      "action": "catalog", "next": ["price", "how-to-order", "choose"]
+    },
+    {
+      "id": "payment", "group": "price",
+      "q": "How do I pay?", "q_ar": "كيف بدفع؟",
+      "a": "Cash, when your order arrives. If you'd like another way to pay, tell us in the chat and we'll agree on it together. You never pay or enter a card on the website.",
+      "a_ar": "كاش عند الاستلام. وإذا بتفضّل طريقة ثانية، احكيلنا بالمحادثة وبنتّفق عليها سوا. ما في دفع على الموقع، ولا بنطلب رقم بطاقتك.",
+      "words": ["pay", "payment", "paying", "cash", "card", "visa", "credit", "transfer", "cod", "دفع", "الدفع", "أدفع", "بدفع", "كاش", "نقدي", "فيزا", "بطاقة", "تحويل", "عند الاستلام"],
+      "next": ["delivery", "exchange", "how-to-order"]
+    },
+    {
+      "id": "delivery", "group": "delivery",
+      "q": "Do you deliver? How much is it and how long does it take?", "q_ar": "في توصيل؟ قديش بيكلّف وقديش بياخذ وقت؟",
+      "a": "Yes, to your door. Tell us your city when you order, and we'll confirm the delivery price and time with you in the chat before we send anything.",
+      "a_ar": "أكيد، لحدّ باب بيتك. اكتبلنا مدينتك مع الطلب، وبنأكّد معك سعر التوصيل ووقته بالمحادثة قبل ما نبعت الطلب.",
+      "words": ["delivery", "deliver", "shipping", "ship", "arrive", "how long", "city", "توصيل", "التوصيل", "توصلوا", "بتوصلوا", "توصل", "بتوصل", "بتوصلي", "شحن", "يوصل", "بيوصل", "مدينة", "وصل"],
+      "next": ["payment", "box", "exchange"]
+    },
+    {
+      "id": "box", "group": "delivery",
+      "q": "How will my tie arrive?", "q_ar": "كيف بتوصلني الربطة؟",
+      "a": "In the signature Bellmont box, ready to wear or to give.",
+      "a_ar": "بتوصلك بعلبة بيلمونت المميّزة، جاهزة تلبسها أو تهديها.",
+      "words": ["box", "packaging", "wrapped", "علبة", "بوكس", "تغليف", "صندوق"],
+      "next": ["gift", "delivery"]
+    },
+    {
+      "id": "gift", "group": "delivery",
+      "q": "Can I order a tie as a gift?", "q_ar": "بقدر أطلب ربطة هدية؟",
+      "a": "Yes, a tie in the Bellmont box makes a lovely gift. Write that it's a gift in the notes when you order, and we'll agree on the details in the chat.",
+      "a_ar": "أكيد، الربطة بعلبة بيلمونت هدية مرتّبة. اكتب بالملاحظات إنها هدية لما تطلب، وبنتّفق على التفاصيل بالمحادثة.",
+      "words": ["gift", "present", "birthday", "هدية", "هديه", "هدايا", "أهدي", "عيد ميلاد"],
+      "action": "catalog", "next": ["choose", "box", "delivery"]
+    },
+    {
+      "id": "exchange", "group": "delivery",
+      "q": "Can I exchange or return a tie?", "q_ar": "بقدر أبدّل أو أرجّع الربطة؟",
+      "a": "We don't exchange or return ties, so please look at the photos well before you order, and ask us if you're unsure. If your tie arrives damaged, or it isn't the one you ordered, that's on us: message us and we'll exchange it.",
+      "a_ar": "ما عنا تبديل أو إرجاع، فشوف الصور منيح قبل ما تطلب، وإذا محتار اسألنا. أما إذا وصلتك الربطة فيها عيب أو مش اللي طلبتها، فالحق علينا: ابعتلنا وبنبدّلها إلك.",
+      "words": ["exchange", "return", "refund", "returns", "damaged", "wrong", "broken", "تبديل", "أبدل", "ابدلها", "إرجاع", "أرجع", "ارجعها", "ترجيع", "استبدال", "عيب", "خربانة", "غلط", "مرتجع"],
+      "next": ["contact", "photos"]
+    },
+    {
+      "id": "material", "group": "ties",
+      "q": "What are the ties made of?", "q_ar": "من شو معمولة الربطات؟",
+      "a": "Fine microfiber: soft, with a neat finish and edges finished by hand.",
+      "a_ar": "مايكروفايبر فاخر: قماش ناعم ومرتّب، بلمسات يدوية دقيقة.",
+      "words": ["material", "fabric", "microfiber", "silk", "polyester", "quality", "قماش", "خامة", "مايكروفايبر", "ماكروفايبر", "حرير", "جودة", "نوعية"],
+      "next": ["care", "photos", "size"]
+    },
+    {
+      "id": "size", "group": "ties",
+      "q": "What are the width and length?", "q_ar": "شو عرض الربطة وطولها؟",
+      "a": "Send us the code of the tie you like (for example {code}) and we'll give you its exact measurements.",
+      "a_ar": "ابعتلنا رمز الربطة اللي عاجبتك (مثلاً {code}) وبنعطيك قياسها بالضبط.",
+      "words": ["size", "width", "length", "long", "wide", "slim", "measurements", "قياس", "مقاس", "الطول", "طول", "طولها", "عرضها", "عريضة", "رفيعة"],
+      "action": "whatsapp", "next": ["material", "knot"]
+    },
+    {
+      "id": "photos", "group": "ties",
+      "q": "Will the colour look the same as the photo?", "q_ar": "اللون نفس الصورة؟",
+      "a": "The colour can look a little different from one screen to another. If the exact shade matters to you, ask us in the chat before you order.",
+      "a_ar": "اللون ممكن يختلف شوي من شاشة لشاشة. إذا بتهمّك الدرجة بالضبط، اسألنا بالمحادثة قبل ما تطلب.",
+      "words": ["photo", "photos", "picture", "same colour", "same color", "صورة", "صور", "الصورة", "نفس اللون", "حقيقي"],
+      "next": ["exchange", "choose"]
+    },
+    {
+      "id": "choose", "group": "ties",
+      "q": "Which tie suits me?", "q_ar": "أي ربطة بتناسبني؟",
+      "a": "Start with the occasion, then the suit: a quiet colour for work, and a richer colour or pattern for weddings and evenings. Every tie's page shows the suits and shirts that go with it.",
+      "a_ar": "ابدأ بالمناسبة وبعدين البدلة: لون هادي للدوام، ولون أو نقشة أغنى للأعراس والسهرات. وبصفحة كل ربطة بتلاقي البدلات والقمصان اللي بتلبق معها.",
+      "words": ["choose", "suggest", "recommend", "suit", "suits", "which", "match", "shirt", "help me", "تناسبني", "بتناسبني", "تنصحني", "بتنصحني", "اقترح", "أختار", "اختار", "بدلة", "قميص", "تلبق", "بتلبق", "محتار", "ساعدني"],
+      "pick": true, "next": ["knot", "gift"]
+    },
+    {
+      "id": "knot", "group": "ties",
+      "q": "How do I tie a tie?", "q_ar": "كيف بربط ربطة العنق؟",
+      "a": "Our Tie Guide has a video for three knots. If it's your first time, start with the Four-in-Hand.",
+      "a_ar": "بدليل الربطة عنا فيديو لثلاث عقد. إذا هاي أول مرة، ابدأ بعقدة فور إن هاند.",
+      "words": ["knot", "windsor", "how to tie", "tie a tie", "video", "عقدة", "أربط", "بربط", "اربطها", "وندسور", "فيديو"],
+      "action": "guide", "next": ["care", "choose"]
+    },
+    {
+      "id": "care", "group": "ties",
+      "q": "How do I look after my tie?", "q_ar": "كيف بعتني بالربطة؟",
+      "a": "After wearing it, undo the knot gently, then hang the tie or roll it so it goes back to its shape.",
+      "a_ar": "بعد ما تلبسها، فكّ العقدة بهدوء، وعلّق الربطة أو لفّها عشان ترجع لشكلها.",
+      "words": ["care", "wash", "washing", "clean", "iron", "wrinkle", "غسيل", "أغسل", "اغسلها", "كوي", "تنظيف", "عناية", "بعتني"],
+      "next": ["material", "knot"]
+    },
+    {
+      "id": "wishlist", "group": "help",
+      "q": "Can I save the ties I like?", "q_ar": "بقدر أحفظ الربطات اللي عجبتني؟",
+      "a": "Yes. Tap the heart on any tie and it's saved in your wishlist on this device. You can also share the list, which is handy as a gift hint.",
+      "a_ar": "أكيد. اضغط القلب على أي ربطة وبتنحفظ بالمفضلة على جهازك. وبتقدر تشارك القائمة مع حدا، حلوة كتلميح لهدية.",
+      "words": ["wishlist", "save", "favourite", "favorite", "heart", "مفضلة", "أحفظ", "احفظ", "قلب"],
+      "action": "wishlist", "next": ["how-to-order", "choose"]
+    },
+    {
+      "id": "privacy", "group": "help",
+      "q": "What happens to my details?", "q_ar": "شو بيصير ببياناتي؟",
+      "a": "We use your name, phone and address only to handle your order. Our privacy policy explains it all in simple words.",
+      "a_ar": "بنستخدم اسمك ورقمك وعنوانك بس عشان طلبك. وسياسة الخصوصية بتشرح كل شي بكلام بسيط.",
+      "words": ["privacy", "data", "details", "personal", "safe", "secure", "خصوصية", "بياناتي", "معلوماتي", "بيانات", "أمان", "آمن"],
+      "action": "privacy", "next": ["payment", "contact"]
+    },
+    {
+      "id": "contact", "group": "help",
+      "q": "How can I talk to you?", "q_ar": "كيف بتواصل معكم؟",
+      "a": "Write to us on WhatsApp or Instagram. A real person from Bellmont will answer you.",
+      "a_ar": "ابعتلنا على واتساب أو إنستغرام، وبيرد عليك حدا من بيلمونت شخصياً.",
+      "words": ["contact", "phone", "number", "whatsapp", "human", "person", "talk", "call", "تواصل", "أتواصل", "رقم", "رقمكم", "واتساب", "واتس", "موظف", "احكي", "أحكي", "شخص"],
+      "action": "whatsapp", "next": ["how-to-order", "delivery"]
+    },
+    {
+      "id": "hello", "bellOnly": true,
+      "a": "Hello! How can I help you?", "a_ar": "أهلاً وسهلاً! كيف بقدر أساعدك؟",
+      "words": ["hello", "hi", "hey", "good morning", "good evening", "مرحبا", "أهلا", "اهلين", "هلا", "السلام عليكم", "سلام", "صباح الخير", "مساء الخير"],
+      "next": ["how-to-order", "offer", "choose"]
+    },
+    {
+      "id": "thanks", "bellOnly": true,
+      "a": "You're welcome! I'm here if you need anything else.", "a_ar": "ولو، أهلاً فيك! أنا هون إذا احتجت أي شي ثاني.",
+      "words": ["thanks", "thank", "thank you", "شكرا", "يسلمو", "يسلموا", "مشكور", "يعطيك العافية"],
+      "next": ["how-to-order", "choose"]
+    },
+    {
+      "id": "who", "bellOnly": true,
+      "a": "I'm Bell, Bellmont's automatic helper. I'm not a person, so if I can't answer something, I'll take you to our WhatsApp.",
+      "a_ar": "أنا بيل، المساعد التلقائي لبيلمونت. أنا مش شخص حقيقي، وإذا ما عرفت أجاوبك بوصّلك لواتساب بيلمونت.",
+      "words": ["who are you", "robot", "bot", "ai", "are you real", "مين انت", "مين أنت", "روبوت", "بوت", "ذكاء اصطناعي", "بيل"],
+      "next": ["how-to-order", "contact"]
+    }
+  ]
+}

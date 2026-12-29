@@ -1,0 +1,42 @@
+{
+  "updated": "2026-12-29",
+  "short": "There are no accounts and no online payments on this website, and we don't sell your details to anyone.",
+  "short_ar": "ما في حسابات ولا دفع على الموقع، وما بنبيع بياناتك لأي حدا.",
+  "sections": [
+    {
+      "title": "What you give us", "title_ar": "شو بتعطينا",
+      "text": ["When you order, you write your name and phone number. You can also add your city, address and notes.", "This reaches us only when you send the order yourself on WhatsApp or Instagram. The message has your details, the ties you chose and a link to your order."],
+      "text_ar": ["لما تطلب، بتكتب اسمك ورقم تلفونك. وإذا حبيت بتضيف مدينتك وعنوانك وملاحظاتك.", "هالمعلومات بتوصلنا بس لما تبعت الطلب بنفسك على واتساب أو إنستغرام. الرسالة فيها بياناتك والربطات اللي اخترتها ورابط طلبك."]
+    },
+    {
+      "title": "How we use it", "title_ar": "كيف بنستخدمها",
+      "text": ["To confirm your order, prepare it, deliver it and answer your questions.", "We share your name, phone number and address with whoever delivers your order, and only for that delivery."],
+      "text_ar": ["عشان نأكّد طلبك ونجهّزه ونوصّله ونرد على أسئلتك.", "بنعطي اسمك ورقمك وعنوانك للي رح يوصّل الطلب، وبس عشان التوصيل."]
+    },
+    {
+      "title": "What stays on your device", "title_ar": "شو بيضل على جهازك",
+      "text": ["Your browser remembers your bag, wishlist, recently viewed ties, language and the details you typed in the order form, so you don't have to start again next time.", "You can delete all of it at any time by clearing this website's data in your browser. If you use a shared device, please do that after you order."],
+      "text_ar": ["المتصفح بيتذكّر السلة والمفضلة والربطات اللي شفتها واللغة والبيانات اللي كتبتها بنموذج الطلب، عشان ما تعيد من الأول المرة الجاي.", "بتقدر تمسحها كلها بأي وقت من إعدادات المتصفح، بمسح بيانات هالموقع. وإذا الجهاز مش إلك لحالك، امسحها بعد ما تطلب."]
+    },
+    {
+      "title": "Your order link", "title_ar": "رابط طلبك",
+      "text": ["The link in your order message holds the order itself, including your name, phone number and address. Anyone who has the link can read it, so share it only with people you trust."],
+      "text_ar": ["الرابط اللي برسالة الطلب بيحتوي على الطلب نفسه، ومعه اسمك ورقمك وعنوانك. أي حدا معه الرابط بيقدر يقرأه، فلا تشاركه إلا مع ناس بتثق فيهم."]
+    },
+    {
+      "title": "Bell, our helper", "title_ar": "بيل، المساعد",
+      "text": ["Bell answers from a list of ready answers inside the website. What you type to Bell isn't sent to us or saved, and it's gone when you refresh the page. If you choose to continue on WhatsApp, your question is typed into the message for you, and you decide whether to send it."],
+      "text_ar": ["بيل بيجاوب من أجوبة جاهزة موجودة بالموقع. اللي بتكتبه لبيل ما بيوصلنا وما بينحفظ، وبيختفي لما تحدّث الصفحة. وإذا اخترت تكمّل على واتساب، بنكتبلك سؤالك بالرسالة، وإنت بتقرّر إذا بدك تبعتها."]
+    },
+    {
+      "title": "Other services", "title_ar": "خدمات ثانية",
+      "text": ["The website uses a hosting company, fonts from Google and tie videos from YouTube. Like any website, they receive technical information such as your IP address and browser type.", "WhatsApp and Instagram chats follow the privacy policies of those apps."],
+      "text_ar": ["الموقع بيستخدم شركة استضافة، وخطوط من جوجل، وفيديوهات ربط من يوتيوب. ومثل أي موقع، بتوصلهم معلومات تقنية مثل عنوان الإنترنت (IP) ونوع المتصفح.", "ومحادثات واتساب وإنستغرام بتمشي على سياسة الخصوصية تبعت هالتطبيقات."]
+    },
+    {
+      "title": "Your choice", "title_ar": "القرار إلك",
+      "text": ["Message us if you want to know what we have about you, correct it or have it deleted.", "If we change this policy, we'll update this page and the date at the top."],
+      "text_ar": ["ابعتلنا إذا بدك تعرف شو عنا من بياناتك، أو تصحّحها، أو نمسحها.", "وإذا غيّرنا هالسياسة، بنحدّث هالصفحة والتاريخ اللي فوق."]
+    }
+  ]
+}

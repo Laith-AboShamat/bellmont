@@ -4,12 +4,13 @@ import Curtain from './components/Curtain'
 import Navbar from './components/Navbar'
 import Hero from './components/Hero'
 import Marquee from './components/Marquee'
-import Welcome from './components/Welcome'
+import Bell from './components/Bell'
 import Catalog from './components/Catalog'
 import BagDrawer from './components/BagDrawer'
 import { Banner, Experience, FloatingWhatsApp, Footer, HowToOrder, Spotlight } from './components/Sections'
 import ProductPage from './pages/ProductPage'
 import WishlistPage from './pages/WishlistPage'
+import { FaqPage, PrivacyPage } from './pages/InfoPages'
 import TieGuide from './components/TieGuide'
 import RecentlyViewed from './components/RecentlyViewed'
 import { initAnalytics, trackPage } from './analytics'
@@ -68,13 +69,15 @@ export default function App() {
         <Route path="/" element={<Home ready={ready} />} />
         <Route path="/tie/:slug" element={<ProductPage />} />
         <Route path="/wishlist" element={<WishlistPage />} />
+        <Route path="/faq" element={<FaqPage />} />
+        <Route path="/privacy" element={<PrivacyPage />} />
         <Route path="/order" element={<Suspense fallback={<main className="min-h-screen" />}><OrderPage /></Suspense>} />
         <Route path="/o" element={<Suspense fallback={<main className="min-h-screen" />}><OrderPage /></Suspense>} />
         <Route path="*" element={<Home ready={ready} />} />
       </Routes>
       <Footer />
       <FloatingWhatsApp />
-      <Welcome ready={ready} />
+      <Bell ready={ready} />
       <BagDrawer />
     </>
   )

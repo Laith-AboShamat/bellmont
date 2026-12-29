@@ -236,9 +236,18 @@ export function Footer() {
             <a className={footLink} href={whatsappLink(t('hello'))} target="_blank" rel="noreferrer">
               <WhatsAppIcon size={16} /> <bdi dir="ltr">{site.contact.whatsappDisplay}</bdi>
             </a>
-            <a className={footLink} href="#order">
+          </div>
+          <div className="flex flex-col gap-3">
+            <h4 className="mb-1.5 text-[0.66rem] font-normal uppercase tracking-[0.32em] text-gold ar:text-[0.85rem]">{t('footHelp')}</h4>
+            <Link className={footLink} to="/" state={{ scrollTo: 'order' }}>
               {t('howToOrder')}
-            </a>
+            </Link>
+            <Link className={footLink} to="/faq">
+              {t('faqTitle')}
+            </Link>
+            <Link className={footLink} to="/privacy">
+              {t('privacyTitle')}
+            </Link>
           </div>
         </div>
       </div>
