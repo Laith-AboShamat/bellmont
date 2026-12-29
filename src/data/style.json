@@ -1,0 +1,138 @@
+{
+  "colors": [
+    { "id": "navy", "name": "navy", "name_ar": "كحلي", "f_ar": "كحلي", "hex": "#1c2a44", "words": ["navy blue", "dark blue", "أزرق غامق", "أزرق داكن", "زرقا غامقة", "أزرق كحلي"] },
+    { "id": "charcoal", "name": "charcoal", "name_ar": "فحمي", "f_ar": "فحمي", "hex": "#36393d", "words": ["charcoal", "dark grey", "dark gray", "فحمي", "رمادي غامق", "رمادية غامقة", "رصاصي غامق", "سكني غامق"] },
+    { "id": "grey", "name": "grey", "name_ar": "رمادي", "f_ar": "رمادي", "hex": "#7b7f85", "words": ["light grey", "light gray", "رمادي فاتح", "رمادية فاتحة", "سكنية", "رصاصية"] },
+    { "id": "silver", "name": "silver", "name_ar": "فضي", "f_ar": "فضي", "like": "grey", "words": ["silver", "فضي", "فضية"] },
+    { "id": "black", "name": "black", "name_ar": "أسود", "f_ar": "سودا", "hex": "#151515", "words": ["سودا"] },
+    { "id": "brown", "name": "brown", "name_ar": "بني", "f_ar": "بني", "hex": "#4b3026", "words": ["coffee", "chocolate", "قهوائي"] },
+    { "id": "beige", "name": "beige", "name_ar": "بيج", "f_ar": "بيج", "hex": "#c8ad86", "words": ["sand", "khaki", "كاكي", "light brown", "بني فاتح"] },
+    { "id": "white", "name": "white", "name_ar": "أبيض", "f_ar": "بيضا", "hex": "#f2efe9", "words": ["white", "أبيض", "بيضا", "بيضاء"] },
+    { "id": "cream", "name": "cream", "name_ar": "كريمي", "f_ar": "كريمي", "like": "beige", "hex": "#efe4cd", "words": ["cream", "ivory", "off white", "كريمي", "سكري", "أوف وايت", "عاجي"] },
+    { "id": "blue", "name": "blue", "name_ar": "أزرق", "f_ar": "زرقا", "hex": "#2f5fa3", "words": ["royal blue", "زرقا", "ازرق ملكي", "بترولي", "تركواز", "petrol"] },
+    { "id": "light-blue", "name": "light blue", "name_ar": "أزرق فاتح", "f_ar": "زرقا فاتحة", "like": "blue", "hex": "#b9cfe6", "words": ["light blue", "sky blue", "baby blue", "أزرق فاتح", "زرقا فاتحة", "سماوي", "أزرق سماوي", "لبني"] },
+    { "id": "green", "name": "green", "name_ar": "أخضر", "f_ar": "خضرا", "hex": "#24452f", "words": ["dark green", "خضرا", "أخضر غامق", "زيتي", "زيتية", "olive"] },
+    { "id": "burgundy", "name": "burgundy", "name_ar": "عنابي", "f_ar": "عنابي", "hex": "#5a1522", "words": ["dark red", "أحمر غامق", "خمرية", "نبيذية"] },
+    { "id": "red", "name": "red", "name_ar": "أحمر", "f_ar": "حمرا", "hex": "#b80f3c", "words": ["حمرا"] },
+    { "id": "purple", "name": "purple", "name_ar": "بنفسجي", "f_ar": "بنفسجي", "hex": "#5b3a63", "words": ["plum", "lilac", "بنفسجية"] },
+    { "id": "pink", "name": "pink", "name_ar": "زهري", "f_ar": "زهرية", "like": "burgundy", "hex": "#e9c3c9", "words": ["pink", "rose", "زهري", "زهرية", "وردي", "وردية", "روز"] },
+    { "id": "gold", "name": "gold", "name_ar": "ذهبي", "f_ar": "ذهبية", "like": "beige", "hex": "#b8924a", "words": ["gold", "golden", "ذهبي", "ذهبية"] }
+  ],
+  "suits": {
+    "navy": {
+      "tip": "Navy on navy makes the tie disappear, so I looked for colours that stand out.",
+      "tip_ar": "كحلي على كحلي بيخلّي الربطة تختفي، فدوّرتلك على ألوان بتبيّن.",
+      "ties": {
+        "burgundy": [5, "The classic partner for navy: warm, rich and always right", "أحسن رفيق للكحلي: لون دافي وفخم وما بيغلط"],
+        "red": [4.4, "Stands out clearly and looks confident", "بتبيّن بوضوح وبتعطي ثقة"],
+        "brown": [4, "Warm brown against cool navy, very elegant", "دفا البني مع برودة الكحلي، أناقة هادية"],
+        "green": [3.8, "Different from the usual and still calm next to navy", "مختلفة عن العادي وهادية مع الكحلي"],
+        "purple": [3.4, "Close to navy but richer, lovely in the evening", "قريبة من الكحلي بس أغنى، حلوة بالمسا"],
+        "beige": [3.6, "Light and fresh on dark navy", "فاتحة ومنعشة على الكحلي الغامق"],
+        "blue": [2.8, "A lighter blue on navy, calm and tidy", "أزرق أفتح من البدلة، هادي ومرتّب"],
+        "grey": [3.2, "Quiet and modern", "هادية وعصرية"], "navy": [1], "black": [0.5]
+      }
+    },
+    "charcoal": {
+      "tip": "Charcoal is a calm base, so the tie can carry the colour.", "tip_ar": "الفحمي لون هادي، فالربطة هي اللي بتعطي اللون.",
+      "ties": {
+        "burgundy": [5, "Gives charcoal warmth without shouting", "بتعطي الفحمي دفا بدون مبالغة"],
+        "navy": [4.2, "Serious and tidy, made for work", "جدية ومرتّبة، للدوام ممتازة"],
+        "purple": [4.2, "The richest look with charcoal", "أفخم لون مع الفحمي"],
+        "red": [4, "One strong colour on a quiet suit", "لون قوي على بدلة هادية"],
+        "blue": [3.4, "Fresh against dark grey", "منعشة على الرمادي الغامق"],
+        "green": [3.2, "Different and calm", "مختلفة وهادية"], "black": [3, "Very formal", "رسمية كثير"], "beige": [2.4], "brown": [1.5], "grey": [1]
+      }
+    },
+    "grey": {
+      "tip": "Grey goes with almost everything; a deep colour gives it life.", "tip_ar": "الرمادي بيلبق مع كل شي تقريباً، واللون الغامق بيعطيه حياة.",
+      "ties": {
+        "navy": [4.8, "The most trusted match for grey", "أضمن لون مع الرمادي"],
+        "burgundy": [4.8, "Warms the grey and looks rich", "بتدفّي الرمادي وبتبيّن فخمة"],
+        "blue": [3.9, "Cool, fresh and easy", "منعشة وسهلة"],
+        "purple": [3.8, "Soft and elegant with grey", "ناعمة وأنيقة مع الرمادي"],
+        "green": [3.7, "A calm colour people notice", "لون هادي بس ملفت"],
+        "black": [3.2, "Simple and formal", "بسيطة ورسمية"], "red": [3.2, "A bold touch on a light suit", "لمسة جريئة على بدلة فاتحة"], "brown": [2.4], "beige": [2], "grey": [1]
+      }
+    },
+    "black": {
+      "tip": "With black, keep the tie either black and formal, or one deep colour.", "tip_ar": "مع الأسود، يا ربطة سودا رسمية، يا لون واحد غامق وواضح.",
+      "ties": {
+        "black": [5, "Black on black, the most formal look", "أسود على أسود، أكثر إطلالة رسمية"],
+        "red": [4.6, "Strong and clear on black", "قوية وواضحة على الأسود"],
+        "burgundy": [4.5, "Rich, and softer than red", "فخمة وأهدى من الأحمر"],
+        "purple": [3.9, "A quiet evening colour", "لون سهرة هادي"],
+        "grey": [3.6, "Soft and modern", "ناعمة وعصرية"], "blue": [2.8, "A cool touch on black", "لمسة باردة على الأسود"], "green": [2.8, "Deep green looks special on black", "الأخضر الغامق مميّز على الأسود"], "navy": [1], "brown": [0.5], "beige": [2]
+      }
+    },
+    "brown": {
+      "tip": "Brown likes earthy colours, and a cool blue to balance them.", "tip_ar": "البني بيحب ألوان الطبيعة، والأزرق بيوازنه.",
+      "ties": {
+        "green": [5, "The natural partner for brown", "الرفيق الطبيعي للبني"],
+        "navy": [4.4, "Cool navy balances the warm suit", "برودة الكحلي بتوازن دفا البدلة"],
+        "burgundy": [4.2, "Two warm colours, very rich", "لونين دافيين، فخامة"],
+        "blue": [4, "Freshens up the brown", "بتعطي البني انتعاش"],
+        "beige": [3.8, "Light and in the same family", "فاتحة ومن نفس العيلة"], "brown": [2], "red": [2.2], "purple": [2], "grey": [1.5], "black": [0.5]
+      }
+    },
+    "beige": {
+      "tip": "A light suit needs a tie that is clearly darker.", "tip_ar": "البدلة الفاتحة بدها ربطة أغمق منها بوضوح.",
+      "ties": {
+        "navy": [4.8, "Clear contrast, and always right with beige", "تباين واضح ومضمون مع البيج"],
+        "blue": [4.5, "Summer colours, easy and fresh", "ألوان صيف، سهلة ومنعشة"],
+        "brown": [4.3, "The same warm family, only deeper", "من نفس العيلة الدافية بس أغمق"],
+        "green": [4.2, "Natural and calm", "طبيعية وهادية"],
+        "burgundy": [4, "Gives a light suit some depth", "بتعطي البدلة الفاتحة عمق"], "red": [2.4], "purple": [2.4], "beige": [1], "black": [1], "grey": [1.5]
+      }
+    },
+    "white": {
+      "tip": "On white every colour shows, so choose one clear, deep colour.", "tip_ar": "على الأبيض كل لون بيبيّن، فاختار لون واحد غامق وواضح.",
+      "ties": {
+        "navy": [4.7, "Clean and sharp on white", "نظيفة وواضحة على الأبيض"], "burgundy": [4.6, "Rich and special for occasions", "فخمة ومميّزة للمناسبات"], "black": [4.4, "Black and white, always formal", "أسود وأبيض، رسمية دايماً"],
+        "blue": [4, "Fresh summer look", "إطلالة صيفية منعشة"], "green": [3.9, "Deep green looks lovely on white", "الأخضر الغامق حلو على الأبيض"], "beige": [3], "brown": [3], "red": [3.4, "Bold and clear", "جريئة وواضحة"], "purple": [3], "grey": [2.5]
+      }
+    },
+    "blue": {
+      "tip": "A blue suit already has colour, so the tie should be deeper or warmer.", "tip_ar": "البدلة الزرقا فيها لون لحالها، فالربطة لازم تكون أغمق أو أدفى.",
+      "ties": {
+        "burgundy": [5, "Warm and deep, the best with blue", "دافية وغامقة، الأحسن مع الأزرق"], "navy": [4.4, "The same family, but darker", "من نفس العيلة بس أغمق"], "brown": [4.3, "Brown and blue are always elegant", "البني مع الأزرق دايماً أنيق"],
+        "beige": [3.5, "Light and summery", "فاتحة وصيفية"], "red": [3], "green": [2.5], "purple": [2.5], "black": [2.6], "grey": [3], "blue": [1]
+      }
+    },
+    "green": {
+      "tip": "Green goes best with warm, earthy colours.", "tip_ar": "الأخضر أحسن شي مع الألوان الدافية.",
+      "ties": {
+        "brown": [5, "Earthy and warm with green", "دافية وطبيعية مع الأخضر"], "burgundy": [4.5, "Deep and rich next to green", "غامقة وفخمة جنب الأخضر"], "beige": [4.2, "Light and calm on green", "فاتحة وهادية على الأخضر"], "navy": [4, "Dark and tidy", "غامقة ومرتّبة"], "black": [3], "blue": [2], "red": [1.5], "purple": [1.5], "green": [1], "grey": [2.5]
+      }
+    },
+    "burgundy": {
+      "tip": "A burgundy suit is the star, so keep the tie dark and quiet.", "tip_ar": "البدلة العنابي هي النجمة، فخلّي الربطة غامقة وهادية.",
+      "ties": {
+        "black": [5, "Dark and formal, lets the suit speak", "غامقة ورسمية وبتخلّي البدلة تحكي"], "navy": [4.6, "Quiet and elegant with burgundy", "هادية وأنيقة مع العنابي"], "beige": [3.6, "A light touch on a deep suit", "لمسة فاتحة على بدلة غامقة"], "grey": [3.6], "green": [2.8], "brown": [2.4], "blue": [2.4], "purple": [1.5], "burgundy": [1], "red": [0.5]
+      }
+    }
+  },
+  "shirts": {
+    "white": {},
+    "light-blue": { "burgundy": 1, "navy": 1, "brown": 0.8, "green": 0.5, "black": -1 },
+    "pink": { "navy": 1.2, "burgundy": 1, "purple": 1, "red": -3, "green": -0.5, "brown": -0.5 },
+    "cream": { "brown": 1.2, "green": 1.2, "burgundy": 1, "navy": 0.5, "beige": -1 },
+    "grey": { "black": 1, "burgundy": 1, "purple": 1, "navy": 0.8, "beige": -1, "brown": -1 },
+    "blue": { "burgundy": 1, "navy": 1, "brown": 1, "blue": -2, "green": -1, "purple": -1 },
+    "black": { "black": 1.5, "red": 1.2, "burgundy": 1.2, "purple": 0.5, "navy": -2, "brown": -2, "green": -0.5 }
+  },
+  "patterns": {
+    "work": ["solid", "weave", "stripe", "dots", "check"],
+    "wedding": ["solid", "weave", "floral", "medallion", "paisley"],
+    "evening": ["solid", "medallion", "paisley", "geometric"],
+    "ceremony": ["solid", "weave", "dots", "stripe"],
+    "casual": ["check", "floral", "weave", "stripe"]
+  },
+  "occasionWords": {
+    "work": ["interview", "meeting", "مقابلة", "اجتماع", "الشغل", "للشغل"],
+    "wedding": ["engagement", "bride", "خطوبة", "خطوبتي", "خطبة", "كتب", "عرسي", "عروس", "فرح"],
+    "ceremony": ["graduation", "funeral", "condolence", "conference", "تخرج", "تخرجي", "عزاء", "عزا", "مؤتمر", "حفلة"],
+    "evening": ["dinner", "عشا", "عشاء"]
+  },
+  "mourning": ["funeral", "condolence", "عزاء", "عزا"]
+}

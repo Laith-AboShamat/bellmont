@@ -15,8 +15,8 @@
     },
     {
       "title": "What stays on your device", "title_ar": "شو بيضل على جهازك",
-      "text": ["Your browser remembers your bag, wishlist, recently viewed ties, language and the details you typed in the order form, so you don't have to start again next time.", "You can delete all of it at any time by clearing this website's data in your browser. If you use a shared device, please do that after you order."],
-      "text_ar": ["المتصفح بيتذكّر السلة والمفضلة والربطات اللي شفتها واللغة والبيانات اللي كتبتها بنموذج الطلب، عشان ما تعيد من الأول المرة الجاي.", "بتقدر تمسحها كلها بأي وقت من إعدادات المتصفح، بمسح بيانات هالموقع. وإذا الجهاز مش إلك لحالك، امسحها بعد ما تطلب."]
+      "text": ["Your browser remembers your bag, wishlist, recently viewed ties, language, chat with Bell and the details you typed in the order form, so you don't have to start again next time.", "You can delete all of it at any time by clearing this website's data in your browser. If you use a shared device, please do that after you order."],
+      "text_ar": ["المتصفح بيتذكّر السلة والمفضلة والربطات اللي شفتها واللغة ومحادثتك مع بيل والبيانات اللي كتبتها بنموذج الطلب، عشان ما تعيد من الأول المرة الجاي.", "بتقدر تمسحها كلها بأي وقت من إعدادات المتصفح، بمسح بيانات هالموقع. وإذا الجهاز مش إلك لحالك، امسحها بعد ما تطلب."]
     },
     {
       "title": "Your order link", "title_ar": "رابط طلبك",
@@ -25,13 +25,13 @@
     },
     {
       "title": "Bell, our helper", "title_ar": "بيل، المساعد",
-      "text": ["Bell answers from a list of ready answers inside the website. What you type to Bell isn't sent to us or saved, and it's gone when you refresh the page. If you choose to continue on WhatsApp, your question is typed into the message for you, and you decide whether to send it."],
-      "text_ar": ["بيل بيجاوب من أجوبة جاهزة موجودة بالموقع. اللي بتكتبه لبيل ما بيوصلنا وما بينحفظ، وبيختفي لما تحدّث الصفحة. وإذا اخترت تكمّل على واتساب، بنكتبلك سؤالك بالرسالة، وإنت بتقرّر إذا بدك تبعتها."]
+      "text": ["Bell answers from a list of ready answers inside the website. Your chat is saved only in your browser, so Bell remembers it next time. It isn't sent to us. You can delete it with the bin button at the top of the chat. If you choose to continue on WhatsApp, your question is typed into the message for you, and you decide whether to send it."],
+      "text_ar": ["بيل بيجاوب من أجوبة جاهزة موجودة بالموقع. محادثتك محفوظة بالمتصفح تبعك بس، عشان بيل يتذكّرها المرة الجاي، وما بتوصلنا. وبتقدر تمسحها من زر سلة المهملات فوق بالمحادثة. وإذا اخترت تكمّل على واتساب، بنكتبلك سؤالك بالرسالة، وإنت بتقرّر إذا بدك تبعتها."]
     },
     {
       "title": "Visitor statistics", "title_ar": "إحصائيات الزوار",
-      "text": ["We use Vercel Web Analytics to see how many people visit, which pages they open, which site they came from, and their country, device and browser type. It doesn't use cookies, and we don't see who you are. Order links are not counted."],
-      "text_ar": ["بنستخدم Vercel Web Analytics عشان نعرف كم زائر عنا، وأي صفحات بتنفتح، ومن أي موقع إجوا، والبلد ونوع الجهاز والمتصفح. ما بتستخدم كوكيز، وما بنعرف مين إنت. وروابط الطلبات ما بتنحسب."]
+      "text": ["We use Vercel Web Analytics to see how many people visit, which pages they open, which site they came from, and their country, device and browser type. Vercel Speed Insights measures how fast the pages open. They don't use cookies, and we don't see who you are. Order links are not counted."],
+      "text_ar": ["بنستخدم Vercel Web Analytics عشان نعرف كم زائر عنا، وأي صفحات بتنفتح، ومن أي موقع إجوا، والبلد ونوع الجهاز والمتصفح. وVercel Speed Insights بتقيس سرعة فتح الصفحات. ما بيستخدموا كوكيز، وما بنعرف مين إنت. وروابط الطلبات ما بتنحسب."]
     },
     {
       "title": "Other services", "title_ar": "خدمات ثانية",

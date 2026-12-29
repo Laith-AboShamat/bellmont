@@ -99,7 +99,13 @@ Bell (the helper in the corner) and `/faq` use the same answers, so change them 
 - `words` are the words customers may type; Bell picks the answer with the most matches.
 - `{normal}`, `{price}`, `{specialPrice}`, `{percent}`, `{special}`, `{offerName}` are filled in automatically.
 - `action` adds a button: `catalog`, `guide`, `wishlist`, `privacy` or `whatsapp`. `next` lists the questions offered afterwards.
+- Cities Bell knows are in `src/data/places.json`: `deliver` gets a clear yes, `ask` sends the customer to WhatsApp first. Each line is English name, Arabic name, then other spellings.
+- Bell's styling advice is in `src/data/style.json`: for each suit colour, the tie colours that go with it, a score from 0 to 5 and the reason he gives (English, Arabic). He also uses each tie's occasions, accent colours and photo colour.
 - `bellOnly` answers are not shown on the FAQ page.
+
+## Google search — `src/seo.js`
+
+Every build writes a page for each tie with its own title and description, plus `sitemap.xml` and `robots.txt`. New ties are added by themselves. The titles of the home, FAQ and privacy pages are in `src/seo.js`; ties use their name and description.
 
 ## Privacy policy — `src/data/privacy.json`
 

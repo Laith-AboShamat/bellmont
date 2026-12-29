@@ -1,10 +1,12 @@
 import { useEffect, useRef, useState } from 'react'
 import { Link, useLocation } from 'react-router-dom'
 import { AnimatePresence, motion, useReducedMotion } from 'framer-motion'
-import { ArrowUp, X } from 'lucide-react'
+import { ArrowUp, Trash2, X } from 'lucide-react'
 import BellFace from './BellFace'
 import { WhatsAppIcon } from './Icons'
-import { answerText, faq, findAnswer, reply, tiesFor } from '../bell'
+import { answerText, faq, findAnswer, reply, styled } from '../bell'
+import { CHAT_KEY, loadChat, saveChat } from '../bellMemory'
+import { bestColors, colorName, pairReason, suitTip, verdict, whyThis } from '../stylist'
 import { campaign, catalog, findTie, formatPrice, offer, showWelcome, whatsappLink } from '../lib'
 import { useLang } from '../i18n'
 import { cx } from '../ui'
@@ -79,8 +81,8 @@ export default function Bell({ ready }) {
   const still = useReducedMotion()
   const [open, setOpen] = useState(false)
   const [teaser, setTeaser] = useState(false)
-  // messages keep ids, not texts, so the whole chat follows the language switch
-  const [chat, setChat] = useState([])
+  // messages keep ids, not texts, so the whole chat follows the language switch; it is kept in this browser
+  const [chat, setChat] = useState(loadChat)
   const [typing, setTyping] = useState(false)
   const [draft, setDraft] = useState('')
   const root = useRef(null)
@@ -108,8 +110,12 @@ export default function Bell({ ready }) {
       setTeaser(false)
       setOpen(true)
     }
+    // the same chat in every open tab
+    const sync = (e) => e.key === CHAT_KEY && setChat(loadChat())
+    window.addEventListener('storage', sync)
     window.addEventListener('bell:open', show)
     return () => {
+      window.removeEventListener('storage', sync)
       window.removeEventListener('bell:open', show)
       clearTimeout(timer.current)
     }
@@ -144,23 +150,39 @@ export default function Bell({ ready }) {
 
   const { tie, card, effect } = campaign
 
+  const style = [...chat].reverse().find((m) => m.kind === 'style')
   const say = (mine, answers) => {
     clearTimeout(timer.current)
-    setChat((c) => [...c, { ...mine, me: true }])
+    const asked = [...chat, { ...mine, me: true }]
+    // saved with the answer already, in case the page is closed while he is "typing"
+    saveChat([...asked, ...answers])
+    setChat(asked)
     setTyping(true)
     timer.current = setTimeout(() => {
       setTyping(false)
-      setChat((c) => [...c, ...answers])
+      setChat([...asked, ...answers])
     }, still ? 0 : 650)
   }
-  const ask = (id) => say({ kind: 'question', id }, [{ kind: 'answer', id }])
-  const pick = (id) => say({ kind: 'occasion', id }, [{ kind: 'ties', ids: tiesFor(id) }])
+  const forget = () => {
+    clearTimeout(timer.current)
+    setTyping(false)
+    setChat([])
+    saveChat([])
+  }
+  // the visitor's city, once he knows it
+  const place = [...chat].reverse().find((m) => m.city && ['city', 'city-ask', 'area'].includes(m.id))
+  const ask = (id) => say({ kind: 'question', id }, [id === 'delivery' && place ? place : { kind: 'answer', id }])
+  const pick = (id) => say({ kind: 'choice', type: 'occasion', id }, [styled({ ...style?.outfit, occasion: id }, [], style)])
+  const choose = (type, id) => say({ kind: 'choice', type, id }, [styled({ ...style.outfit, [type]: id }, [], style)])
+  const more = () => say({ kind: 'more' }, [styled(style.outfit, style.shown, style)])
   const send = (e) => {
     e.preventDefault()
     const text = draft.trim()
     if (!text || typing) return
     setDraft('')
-    say({ kind: 'text', text }, reply(text))
+    // "okay" or a question he couldn't answer doesn't change the subject
+    const last = [...chat].reverse().find((m) => !m.me && m.kind !== 'unknown' && m.id !== 'okay')
+    say({ kind: 'text', text }, reply(text, { last: last?.id, lastCity: last?.city ?? place?.city, place, style, fresh: Boolean(style) && [...chat].reverse().find((m) => !m.me) === style }))
   }
 
   const toggle = () => {
@@ -172,7 +194,7 @@ export default function Bell({ ready }) {
 
   const last = chat[chat.length - 1]
   const lastItem = last?.kind === 'answer' ? findAnswer(last.id) : null
-  const chips = typing ? [] : (!chat.length ? faq.start : lastItem?.next ?? ['how-to-order', 'delivery', 'contact']).map(findAnswer).filter((x) => x?.q)
+  const chips = typing || last?.kind === 'style' ? [] : (!chat.length ? faq.start : lastItem?.next ?? ['how-to-order', 'delivery', 'contact']).map(findAnswer).filter((x) => x?.q)
 
   return (
     <div ref={root} className="fixed bottom-4 left-4 z-250 md:bottom-[22px] md:left-[22px]">
@@ -196,6 +218,11 @@ export default function Bell({ ready }) {
                   <h2 className="font-serif text-[1.65rem] leading-tight text-gold-light">{t('bellName')}</h2>
                   <p className="text-[0.85rem] leading-snug text-cream/85">{t('bellRole')}</p>
                 </div>
+                {chat.length > 0 && (
+                  <button className="-me-4 grid h-11 w-11 shrink-0 place-items-center self-start text-gold-light/75 transition-colors hover:text-cream" onClick={forget} aria-label={t('bellForget')} title={t('bellForget')}>
+                    <Trash2 size={17} strokeWidth={1.4} />
+                  </button>
+                )}
                 <button className="-me-2 grid h-11 w-11 shrink-0 place-items-center self-start text-gold-light transition-colors hover:text-cream" onClick={close} aria-label={t('close')}>
                   <X size={20} strokeWidth={1.4} />
                 </button>
@@ -210,7 +237,7 @@ export default function Bell({ ready }) {
             <div ref={list} className="no-scrollbar flex min-h-0 flex-1 flex-col [&>*]:shrink-0 gap-2.5 overflow-y-auto overscroll-contain px-4 py-4" aria-live="polite">
               <p className={cx(bubble, 'self-start bg-cream-2')}>{`${L(campaign, 'title')}! ${t('bellIntro')}`}</p>
               {chat.map((m, i) => (
-                <Message key={i} m={m} t={t} L={L} still={still} onLink={close} onPick={(id) => !typing && pick(id)} />
+                <Message key={i} m={m} t={t} L={L} still={still} onLink={close} onPick={(id) => !typing && pick(id)} onChoose={choose} onMore={more} active={!typing && i === chat.length - 1} />
               ))}
               {typing && (
                 <span className="flex w-max gap-1.5 self-start bg-cream-2 px-4 py-4" aria-label={t('bellTyping')}>
@@ -299,8 +326,8 @@ function WhatsAppButton({ text, t }) {
 }
 
 /** The button under an answer: "action" in faq.json. */
-function Action({ name, t, onLink }) {
-  if (name === 'whatsapp') return <WhatsAppButton text={t('hello')} t={t} />
+function Action({ name, t, onLink, message }) {
+  if (name === 'whatsapp') return <WhatsAppButton text={message ? `${t('hello')}\n${message}` : t('hello')} t={t} />
   const [to, state, label] =
     {
       catalog: ['/', { scrollTo: 'catalog' }, t('heroCta')],
@@ -315,13 +342,90 @@ function Action({ name, t, onLink }) {
   ) : null
 }
 
-function Message({ m, t, L, still, onLink, onPick }) {
+const optionName = (type, id, L) => L(catalog[{ suit: 'suits', shirt: 'shirts', occasion: 'occasions' }[type]].find((o) => o.id === id), 'name')
+
+/** Bell as a stylist: what he understood, his advice, the ties with a reason each, and his next question. */
+function Styled({ m, t, L, isAr, enter, onLink, onChoose, onMore, active }) {
+  const { suit, shirt, occasion, color, dress, busy, code } = m.outfit
+  const wanted = code ? findTie(m.ids[0]).color : color
+  const parts = [
+    suit && t('bellSuit').replace('{color}', colorName(suit, isAr, true)),
+    shirt && t('bellShirt').replace('{color}', colorName(shirt, isAr)),
+    occasion && optionName('occasion', occasion, L),
+  ].filter(Boolean)
+  const advice = []
+  if (m.outfit.mourning) advice.push(t('bellPicked'))
+  else if (dress) advice.push(t('bellDress').replace('{color}', colorName(color, isAr)))
+  else if (m.near) advice.push(t('bellNear').replace('{color}', colorName(color, isAr, true)))
+  else if (suit && wanted) {
+    const level = verdict(suit, wanted)
+    const better = bestColors(suit, wanted).map((id) => colorName(id, isAr, true)).join(t('bellOr'))
+    const text = t({ great: 'bellGreat', fine: 'bellFine', weak: 'bellWeak' }[level])
+    advice.push(text.replace('{tie}', colorName(wanted, isAr, true)).replace('{suit}', colorName(suit, isAr, true)).replace('{better}', better))
+    if (level === 'great' && pairReason(suit, wanted, isAr)) advice.push(`${pairReason(suit, wanted, isAr)}.`)
+  } else if (m.same) advice.push(t('bellSame'))
+  else if (suit && !m.again) advice.push(suitTip(suit, L))
+  else if (m.again) advice.push(t('bellPicked'))
+  if (busy) advice.push(t('bellBusy'))
+  const options = m.asks && catalog[{ suit: 'suits', shirt: 'shirts', occasion: 'occasions' }[m.asks]]
+  return (
+    <motion.div className="flex w-full flex-col items-start gap-2" {...enter}>
+      {m.ids.length > 0 && (
+        <>
+          <p className={cx(bubble, 'bg-cream-2')}>
+            {parts.length > 0 && <strong className="block font-medium text-burgundy">{t('bellFor').replace('{list}', parts.join(isAr ? '، ' : ', '))}</strong>}
+            {advice.filter(Boolean).join(' ') || t('bellTies')}
+          </p>
+          <div className="flex w-full flex-col gap-2 empty:hidden">
+            {(m.same ? [] : m.ids).map(findTie).map((x) => (
+              <Link key={x.id} to={`/tie/${x.slug}`} onClick={onLink} className="group flex items-stretch gap-3 bg-white shadow-[0_0_0_1px_var(--color-line)]">
+                <img src={x.thumb} alt="" loading="lazy" className="h-[92px] w-[74px] shrink-0 object-cover" />
+                <span className="flex min-w-0 flex-1 flex-col justify-center gap-0.5 py-2 pe-3">
+                  <span className="text-[0.92rem] leading-snug text-ink group-hover:text-burgundy">{L(x, 'name')}</span>
+                  <span className="text-[0.8rem] leading-snug text-muted">{whyThis(x, m.outfit, { L, t, isAr })}</span>
+                  <span className="text-[0.88rem] text-burgundy">{formatPrice(x.price)}</span>
+                </span>
+              </Link>
+            ))}
+          </div>
+        </>
+      )}
+      {m.asks && <p className={cx(bubble, 'bg-cream-2')}>{t(`bellAsk_${m.asks}`)}</p>}
+      {active && (
+        <div className="flex flex-wrap gap-2">
+          {options?.map((o) => (
+            <button key={o.id} className={chip} onClick={() => onChoose(m.asks, o.id)}>
+              {L(o, 'name')}
+            </button>
+          ))}
+          {m.ids.length > 0 && !code && (
+            <button className={cx(chip, 'border-gold bg-cream')} onClick={onMore}>
+              {t('bellMore')}
+            </button>
+          )}
+        </div>
+      )}
+    </motion.div>
+  )
+}
+
+function Message({ m, t, L, still, onLink, onPick, onChoose, onMore, active }) {
+  const { isAr } = useLang()
   const enter = still ? {} : { initial: { opacity: 0, y: 10 }, animate: { opacity: 1, y: 0 }, transition: { duration: 0.35, ease: EASE } }
   if (m.me) {
-    const text = m.kind === 'text' ? m.text : m.kind === 'occasion' ? L(catalog.occasions.find((o) => o.id === m.id), 'name') : L(findAnswer(m.id), 'q')
+    const text = m.kind === 'text' ? m.text : m.kind === 'more' ? t('bellMore') : m.kind === 'choice' ? optionName(m.type, m.id, L) : L(findAnswer(m.id), 'q')
     return (
       <motion.p data-asked className={cx(bubble, 'self-end break-words bg-burgundy text-cream')} dir="auto" {...enter}>
         {text}
+      </motion.p>
+    )
+  }
+  if (m.kind === 'style') return <Styled {...{ m, t, L, isAr, enter, onLink, onChoose, onMore, active }} />
+  if (m.kind === 'suits') {
+    const list = m.ids.map((id) => colorName(id, isAr, true)).join(isAr ? '، ' : ', ')
+    return (
+      <motion.p className={cx(bubble, 'self-start bg-cream-2')} {...enter}>
+        {t('bellSuits').replace('{tie}', colorName(m.color, isAr, true)).replace('{list}', list)}
       </motion.p>
     )
   }
@@ -355,7 +459,7 @@ function Message({ m, t, L, still, onLink, onPick }) {
   const item = findAnswer(m.id)
   return (
     <motion.div className="flex flex-col items-start gap-1.5" {...enter}>
-      <p className={cx(bubble, 'bg-cream-2')}>{answerText(item, L)}</p>
+      <p className={cx(bubble, 'bg-cream-2')}>{answerText(item, L, m.city)}</p>
       {item.pick && (
         <>
           <p className={cx(bubble, 'bg-cream-2')}>{t('bellPick')}</p>
@@ -368,7 +472,14 @@ function Message({ m, t, L, still, onLink, onPick }) {
           </div>
         </>
       )}
-      {item.action && <Action name={item.action} t={t} onLink={onLink} />}
+      {item.action && (
+        <Action
+          name={item.action}
+          t={t}
+          onLink={onLink}
+          message={m.city ? t('bellAskCity').replace('{city}', L(m.city, 'name')) : m.id === 'delivery' ? t('bellAskDelivery') : ''}
+        />
+      )}
     </motion.div>
   )
 }

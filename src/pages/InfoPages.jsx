@@ -17,13 +17,6 @@ function Page({ eyebrowText, title, lead, children }) {
     // Back and Forward return to the old position by themselves
     if (navType !== 'POP') window.scrollTo({ top: 0, behavior: 'instant' })
   }, [key, navType])
-  useEffect(() => {
-    const before = document.title
-    document.title = `${title} · Bellmont`
-    return () => {
-      document.title = before
-    }
-  }, [title])
   return (
     <main className="min-h-[80vh] pb-[100px] pt-[130px]">
       <div className={cx(container, 'max-w-[820px]')}>

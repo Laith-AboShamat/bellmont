@@ -9,7 +9,7 @@ const ID = site.analytics?.ga4?.trim()
 let started = false
 
 /**
- * Vercel Web Analytics (the Analytics tab in Vercel): what may be counted.
+ * Vercel Web Analytics and Speed Insights (two tabs in Vercel): what may be reported.
  * Order links are never reported, because the order and the customer's details are inside the link.
  * Other pages are sent as a plain address, without anything after ? or #.
  */

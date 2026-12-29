@@ -14,6 +14,8 @@ import { FaqPage, PrivacyPage } from './pages/InfoPages'
 import TieGuide from './components/TieGuide'
 import RecentlyViewed from './components/RecentlyViewed'
 import { Analytics } from '@vercel/analytics/react'
+import { SpeedInsights } from '@vercel/speed-insights/react'
+import PageHead from './components/PageHead'
 import { cleanVisit, initAnalytics, trackPage } from './analytics'
 const OrderPage = lazy(() => import('./pages/OrderPage'))
 
@@ -65,6 +67,7 @@ export default function App() {
   return (
     <>
       {!isOrderLink && <Curtain onOpened={onOpened} />}
+      <PageHead />
       <Navbar />
       <Routes>
         <Route path="/" element={<Home ready={ready} />} />
@@ -81,6 +84,8 @@ export default function App() {
       <Bell ready={ready} />
       <BagDrawer />
       <Analytics beforeSend={cleanVisit} />
+      {/* all tie pages count as one page, so their speed is easy to read */}
+      <SpeedInsights beforeSend={cleanVisit} route={pathname.startsWith('/tie/') ? '/tie/[slug]' : pathname} />
     </>
   )
 }

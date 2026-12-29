@@ -71,10 +71,10 @@
     {
       "id": "delivery", "group": "delivery",
       "q": "Do you deliver? How much is it and how long does it take?", "q_ar": "في توصيل؟ قديش بيكلّف وقديش بياخذ وقت؟",
-      "a": "Yes, to your door. Tell us your city when you order, and we'll confirm the delivery price and time with you in the chat before we send anything.",
-      "a_ar": "أكيد، لحدّ باب بيتك. اكتبلنا مدينتك مع الطلب، وبنأكّد معك سعر التوصيل ووقته بالمحادثة قبل ما نبعت الطلب.",
-      "words": ["delivery", "deliver", "shipping", "ship", "arrive", "how long", "city", "توصيل", "التوصيل", "توصلوا", "بتوصلوا", "توصل", "بتوصل", "بتوصلي", "شحن", "يوصل", "بيوصل", "مدينة", "وصل"],
-      "next": ["payment", "box", "exchange"]
+      "a": "Yes, to your door. The price and time depend on your city, and you'll get them when you message us on WhatsApp. Which city are you in?",
+      "a_ar": "آه أكيد، لحدّ باب بيتك. التكلفة والوقت حسب مدينتك، وبتعرفهم لما تتواصل معنا على واتساب. من أي مدينة إنت؟",
+      "words": ["delivery", "deliver", "shipping", "ship", "arrive", "how long", "city", "توصيل", "التوصيل", "توصلوا", "بتوصلوا", "توصل", "بتوصل", "بتوصلي", "شحن", "يوصل", "بيوصل", "مدينة", "وصل", "توصلولي", "بتوصلولي", "how much is delivery", "how much is shipping", "delivery cost", "قديش التوصيل", "بكم التوصيل", "كم التوصيل", "سعر التوصيل", "تكلفة التوصيل"],
+      "action": "whatsapp", "next": ["payment", "box", "exchange"]
     },
     {
       "id": "box", "group": "delivery",
@@ -97,7 +97,7 @@
       "q": "Can I exchange or return a tie?", "q_ar": "بقدر أبدّل أو أرجّع الربطة؟",
       "a": "We don't exchange or return ties, so please look at the photos well before you order, and ask us if you're unsure. If your tie arrives damaged, or it isn't the one you ordered, that's on us: message us and we'll exchange it.",
       "a_ar": "ما عنا تبديل أو إرجاع، فشوف الصور منيح قبل ما تطلب، وإذا محتار اسألنا. أما إذا وصلتك الربطة فيها عيب أو مش اللي طلبتها، فالحق علينا: ابعتلنا وبنبدّلها إلك.",
-      "words": ["exchange", "return", "refund", "returns", "damaged", "wrong", "broken", "تبديل", "أبدل", "ابدلها", "إرجاع", "أرجع", "ارجعها", "ترجيع", "استبدال", "عيب", "خربانة", "غلط", "مرتجع"],
+      "words": ["exchange", "return", "refund", "returns", "damaged", "wrong", "broken", "تبديل", "أبدل", "ابدلها", "إرجاع", "أرجع", "ارجعها", "ترجيع", "استبدال", "عيب", "خربانة", "غلط", "مرتجع", "عجبتني", "ما عجبتني", "ما عجبني"],
       "next": ["contact", "photos"]
     },
     {
@@ -145,7 +145,7 @@
       "q": "How do I look after my tie?", "q_ar": "كيف بعتني بالربطة؟",
       "a": "After wearing it, undo the knot gently, then hang the tie or roll it so it goes back to its shape.",
       "a_ar": "بعد ما تلبسها، فكّ العقدة بهدوء، وعلّق الربطة أو لفّها عشان ترجع لشكلها.",
-      "words": ["care", "wash", "washing", "clean", "iron", "wrinkle", "غسيل", "أغسل", "اغسلها", "كوي", "تنظيف", "عناية", "بعتني"],
+      "words": ["care", "wash", "washing", "clean", "iron", "wrinkle", "غسيل", "أغسل", "اغسلها", "بغسل", "بغسلها", "بنظف", "بكوي", "كوي", "تنظيف", "عناية", "بعتني"],
       "next": ["material", "knot"]
     },
     {
@@ -173,9 +173,81 @@
       "action": "whatsapp", "next": ["how-to-order", "delivery"]
     },
     {
+      "id": "city", "bellOnly": true,
+      "a": "Yes, we deliver to {city}! You'll get the price and time when you message us on WhatsApp.",
+      "a_ar": "آه أكيد، في توصيل على {city}! والتكلفة والوقت بتعرفهم لما تتواصل معنا على واتساب.",
+      "words": [], "action": "whatsapp", "next": ["how-to-order", "payment", "exchange"]
+    },
+    {
+      "id": "city-ask", "bellOnly": true,
+      "a": "For {city}, please ask us on WhatsApp first and we'll tell you if we can deliver there and what it costs.",
+      "a_ar": "بالنسبة للتوصيل على {city}، اسألنا على واتساب أول وبنحكيلك إذا بنقدر نوصّل هناك وقديش التكلفة.",
+      "words": [], "action": "whatsapp", "next": ["how-to-order", "payment"]
+    },
+    {
+      "id": "city-cost", "bellOnly": true,
+      "a": "I don't have the delivery price and time for {city} here. Press the button and we'll tell you on WhatsApp, your question is already typed in.",
+      "a_ar": "تكلفة التوصيل على {city} ووقته مش عندي هون. اكبس الزر وبنحكيلك على واتساب، والسؤال مكتوب جاهز.",
+      "words": [], "action": "whatsapp", "next": ["how-to-order", "payment"]
+    },
+    {
+      "id": "area", "bellOnly": true,
+      "a": "If {city} is your area, message us on WhatsApp and we'll give you the delivery price and time.",
+      "a_ar": "إذا {city} منطقتك، تواصل معنا على واتساب وبنعطيك تكلفة التوصيل ووقته.",
+      "words": [], "action": "whatsapp", "next": ["how-to-order", "payment", "contact"]
+    },
+    {
+      "id": "shop", "bellOnly": true,
+      "a": "We sell online, through this website, WhatsApp and Instagram, and deliver to your door.",
+      "a_ar": "بنبيع أونلاين عن طريق الموقع وواتساب وإنستغرام، وبنوصّل لحدّ باب بيتك.",
+      "words": ["store", "shop", "branch", "location", "where are you", "visit", "محل", "محلكم", "فرعكم", "فرع", "فروع", "معرض", "موقعكم", "وين انتو", "وينكم", "وين المحل", "عنوانكم"],
+      "action": "whatsapp", "next": ["delivery", "how-to-order"]
+    },
+    {
+      "id": "products", "bellOnly": true,
+      "a": "Right now we only have neckties, and we have them in many colours and patterns.",
+      "a_ar": "هلأ عنا بس ربطات عنق، بألوان ونقشات كثيرة.",
+      "words": ["bow tie", "bowtie", "pocket square", "cufflinks", "shirts for sale", "ببيونة", "ببيون", "بابيون", "منديل", "كبكات", "أحزمة", "حزام", "قمصان", "بدلات"],
+      "action": "catalog", "next": ["choose", "price"]
+    },
+    {
+      "id": "wholesale", "bellOnly": true,
+      "a": "For a larger quantity, message us on WhatsApp with how many ties you need and we'll talk about it.",
+      "a_ar": "للكميات، ابعتلنا على واتساب كم ربطة بدك وبنحكي بالتفاصيل.",
+      "words": ["wholesale", "bulk", "quantity", "جملة", "الجملة", "كمية", "كميات"],
+      "action": "whatsapp", "next": ["price", "delivery"]
+    },
+    {
+      "id": "track", "bellOnly": true,
+      "a": "Send us your order number on WhatsApp and we'll tell you where your order is.",
+      "a_ar": "ابعتلنا رقم طلبك على واتساب وبنحكيلك وين صار.",
+      "words": ["where is my order", "track", "tracking", "my order late", "وين طلبي", "وين الطلب", "وين صار", "تأخر", "تأخر الطلب", "تتبع", "ما وصل", "ما وصلني"],
+      "action": "whatsapp", "next": ["change-order", "contact"]
+    },
+    {
+      "id": "expensive", "bellOnly": true,
+      "a": "Each tie costs {normal} normally, and it comes in the Bellmont box. If you want several, message us on WhatsApp.",
+      "aNoOffer": "Each tie costs {normal}, and it comes in the Bellmont box. If you want several, message us on WhatsApp.",
+      "a_ar": "سعر الربطة العادي {normal}، وبتيجي مع علبة بيلمونت. وإذا بدك أكثر من وحدة، احكي معنا على واتساب.",
+      "words": ["expensive", "too much", "غالي", "غالية", "غاليين"],
+      "action": "whatsapp", "next": ["offer", "box", "choose"]
+    },
+    {
+      "id": "okay", "bellOnly": true,
+      "a": "Great! What else would you like to know?", "a_ar": "تمام! شو بتحب تعرف كمان؟",
+      "words": ["ok", "okay", "yes", "yeah", "no", "great", "اه", "آه", "نعم", "ايوا", "أيوه", "تمام", "ماشي", "طيب", "اوك", "اوكي", "لا", "حلو"],
+      "next": ["how-to-order", "choose", "delivery"]
+    },
+    {
+      "id": "how-are-you", "bellOnly": true,
+      "a": "Ringing along nicely, thank you! How can I help you?", "a_ar": "الحمد لله، تمام! كيف بقدر أساعدك؟",
+      "words": ["how are you", "كيفك", "كيف حالك", "شو اخبارك", "شلونك"],
+      "next": ["offer", "choose", "how-to-order"]
+    },
+    {
       "id": "hello", "bellOnly": true,
       "a": "Hello! How can I help you?", "a_ar": "أهلاً وسهلاً! كيف بقدر أساعدك؟",
-      "words": ["hello", "hi", "hey", "good morning", "good evening", "مرحبا", "أهلا", "اهلين", "هلا", "السلام عليكم", "سلام", "صباح الخير", "مساء الخير"],
+      "words": ["hello", "الو", "hi", "hey", "good morning", "good evening", "مرحبا", "أهلا", "اهلين", "هلا", "السلام عليكم", "سلام", "صباح الخير", "مساء الخير"],
       "next": ["how-to-order", "offer", "choose"]
     },
     {

@@ -1,0 +1,13 @@
+{
+  "deliver": [
+    ["Nablus", "نابلس"], ["Ramallah", "رام الله", "رامالله"], ["Al-Bireh", "البيرة", "bireh", "al bireh"], ["Jerusalem", "القدس", "quds"], ["Hebron", "الخليل", "khalil"], ["Bethlehem", "بيت لحم"],
+    ["Jenin", "جنين"], ["Tulkarm", "طولكرم", "tulkarem", "طول كرم"], ["Qalqilya", "قلقيلية", "qalqilia"], ["Salfit", "سلفيت"], ["Tubas", "طوباس"], ["Jericho", "أريحا"],
+    ["Beit Jala", "بيت جالا"], ["Beit Sahour", "بيت ساحور"], ["Birzeit", "بيرزيت", "بير زيت"], ["Beitunia", "بيتونيا"], ["Rawabi", "روابي"], ["Huwara", "حوارة"], ["Halhul", "حلحول"], ["Yatta", "يطا"], ["Dura", "دورا"], ["Anabta", "عنبتا"], ["Al-Eizariya", "العيزرية"], ["Abu Dis", "أبو ديس"],
+    ["Nazareth", "الناصرة"], ["Haifa", "حيفا"], ["Acre", "عكا", "akka"], ["Jaffa", "يافا", "yafa"], ["Umm al-Fahm", "أم الفحم"], ["Tayibe", "الطيبة"], ["Tira", "الطيرة"], ["Kafr Qasim", "كفر قاسم"], ["Baqa al-Gharbiyye", "باقة الغربية", "باقة"], ["Sakhnin", "سخنين"], ["Tamra", "طمرة"], ["Shefa-Amr", "شفاعمرو", "شفا عمرو"], ["Lod", "اللد"], ["Ramla", "الرملة"], ["Rahat", "راهط"], ["Beersheba", "بئر السبع", "بير السبع"],
+    ["the 48 areas", "الداخل", "48 areas", "مناطق 48", "عرب 48"],
+    ["the West Bank", "الضفة", "west bank", "الضفة الغربية"]
+  ],
+  "ask": [
+    ["Gaza", "غزة"], ["Amman", "عمان"], ["Jordan", "الأردن"], ["Saudi Arabia", "السعودية", "saudi"], ["the UAE", "الإمارات", "uae", "emirates"], ["Dubai", "دبي"], ["Qatar", "قطر"], ["Kuwait", "الكويت"], ["Egypt", "مصر"], ["Lebanon", "لبنان"], ["Turkey", "تركيا"], ["the USA", "أمريكا", "usa", "america"], ["Europe", "أوروبا"], ["abroad", "برا البلاد", "برا", "الخارج", "خارج البلاد", "international"]
+  ]
+}
