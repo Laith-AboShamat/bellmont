@@ -56,6 +56,7 @@
 | **T0606** | <img src="public/ties/T0606-small.webp" width="70"> | Black with Raised Pink Details | أسود بنقشة زهرية بارزة | Black | Medallion |
 | **T0607** | <img src="public/ties/T0607-small.webp" width="70"> | Black with Blue & Coral | أسود بنقشة أزرق ومرجاني | Black | Medallion |
 | **T0608** | <img src="public/ties/T0608-small.webp" width="70"> | Black with Copper Stars | أسود بنجوم نحاسية | Black | Medallion |
+| **T0609** | <img src="public/ties/T0609-small.webp" width="70"> | Black with Grey Details & Pink Dots | أسود بنقشة رمادية ونقط زهرية | Black | Medallion |
 | **T0701** | — | Copper Blossom (hidden) | زهور نحاسية | Black | Floral |
 | **T0702** | — | Scattered Bloom (hidden) | زهور متناثرة | Black | Floral |
 | **T0703** | <img src="public/ties/T0703-small.webp" width="70"> | Black with Burgundy Flowers | أسود بورد عنابي | Black | Floral |
@@ -73,6 +74,7 @@
 | **T2501** | — | Copper Tile (hidden) | بلاط نحاسي | Navy | Geometric |
 | **T2502** | <img src="public/ties/T2502-small.webp" width="70"> | Navy with Tiny Red Squares | كحلي بمربعات حمرا صغيرة | Navy | Geometric |
 | **T2503** | <img src="public/ties/T2503-small.webp" width="70"> | Navy with Gold Dashes | كحلي بشرطات ذهبية | Navy | Geometric |
+| **T2504** | <img src="public/ties/T2504-small.webp" width="70"> | Navy with Silver Details | كحلي بنقشة فضية | Navy | Geometric |
 | **T2601** | — | Tonal Rosette (hidden) | وردة كحلية | Navy | Medallion |
 | **T2602** | — | Azure Medallion (hidden) | ميدالية لازوردية | Navy | Medallion |
 | **T2603** | — | Silver Ornament (hidden) | زخرفة فضية | Navy | Medallion |
@@ -81,6 +83,7 @@
 | **T2608** | <img src="public/ties/T2608-small.webp" width="70"> | Navy with Gold Details | كحلي بنقشة ذهبية | Navy | Medallion |
 | **T2609** | <img src="public/ties/T2609-small.webp" width="70"> | Navy with Copper Squares | كحلي بمربعات نحاسية | Navy | Medallion |
 | **T2801** | — | Navy Paisley (hidden) | بيزلي كحلي | Navy | Paisley |
+| **T2802** | <img src="public/ties/T2802-small.webp" width="70"> | Navy with Sky Blue Paisley | كحلي بنقشة بيزلي سماوية | Navy | Paisley |
 | **T3001** | <img src="public/ties/T3001-small.webp" width="70"> | Petrol Blue | أزرق بترولي | Blue | Solid |
 | **T3002** | — | Sky Twill (hidden) | تويل سماوي | Blue | Solid |
 | **T3003** | <img src="public/ties/T3003-small.webp" width="70"> | Light Blue | أزرق فاتح | Blue | Solid |
@@ -89,8 +92,10 @@
 | **T3103** | <img src="public/ties/T3103-small.webp" width="70"> | Copper with Blue Dots | نحاسي بنقط زرقا | Blue | Textured |
 | **T3201** | <img src="public/ties/T3201-small.webp" width="70"> | Blue-Grey with Silver & Navy Stripes | أزرق رمادي بخطوط فضي وكحلي | Blue | Stripe |
 | **T3202** | — | Herringbone Stripe (hidden) | خطوط عظم السمكة | Blue | Stripe |
+| **T3203** | <img src="public/ties/T3203-small.webp" width="70"> | Bright Blue with Silver & Black Stripes | أزرق فاقع بخطوط فضي وأسود | Blue | Stripe |
 | **T3601** | — | Plum Medallion (hidden) | ميدالية البرقوق | Blue | Medallion |
 | **T3602** | <img src="public/ties/T3602-small.webp" width="70"> | Blue-Grey with Navy Details | أزرق رمادي بنقشة كحلية | Blue | Medallion |
+| **T3603** | <img src="public/ties/T3603-small.webp" width="70"> | Bright Blue with Copper Details | أزرق فاقع بنقشة نحاسية | Blue | Medallion |
 | **T3801** | <img src="public/ties/T3801-small.webp" width="70"> | Light Blue Paisley | أزرق فاتح بنقشة ناعمة | Blue | Paisley |
 | **T4001** | <img src="public/ties/T4001-small.webp" width="70"> | Grass Green | أخضر عشبي | Green | Solid |
 | **T4101** | <img src="public/ties/T4101-small.webp" width="70"> | Emerald Green with a Soft Shine | أخضر زمردي بلمعة خفيفة | Green | Textured |
@@ -105,6 +110,7 @@
 | **T4402** | <img src="public/ties/T4402-small.webp" width="70"> | Teal with Light Green Checks | أخضر بترولي بمربعات فاتحة | Green | Check |
 | **T4501** | — | Burgundy Keystone (hidden) | مربعات عنابية | Green | Geometric |
 | **T4502** | <img src="public/ties/T4502-small.webp" width="70"> | Dark Green with Red-Centred Squares | أخضر غامق بمربعات قلبها أحمر | Green | Geometric |
+| **T4503** | <img src="public/ties/T4503-small.webp" width="70"> | Green with Blue & Gold Triangles | أخضر بمثلثات زرقا وذهبية | Green | Geometric |
 | **T4701** | — | Berry Sprig (hidden) | زهور التوت | Green | Floral |
 | **T4702** | — | Coral Garden (hidden) | حديقة المرجان | Green | Floral |
 | **T4703** | <img src="public/ties/T4703-small.webp" width="70"> | Green with Honey Gold Flowers | أخضر بورد عسلي | Green | Floral |
@@ -141,6 +147,7 @@
 | **T8207** | <img src="public/ties/T8207-small.webp" width="70"> | Dark Brown with Copper & Black Stripes | بني غامق بخطوط نحاسي وأسود | Brown | Stripe |
 | **T8208** | <img src="public/ties/T8208-small.webp" width="70"> | Brown with Navy & Camel Stripes | بني بخطوط كحلي وجملي | Brown | Stripe |
 | **T8209** | <img src="public/ties/T8209-small.webp" width="70"> | Brown with Navy Stripes & Copper Details | بني بخطوط كحلية ونقشة نحاسية | Brown | Stripe |
+| **T8210** | <img src="public/ties/T8210-small.webp" width="70"> | Brown with Thin Beige Stripes | بني بخطوط بيج رفيعة | Brown | Stripe |
 | **T8301** | — | Mocha Pindot (hidden) | نقاط الموكا | Brown | Dots |
 | **T8302** | <img src="public/ties/T8302-small.webp" width="70"> | Dark Brown with White & Pink Dots | بني غامق بنقط بيضا وزهرية | Brown | Dots |
 | **T8401** | — | Copper Check (hidden) | مربعات نحاسية | Brown | Check |

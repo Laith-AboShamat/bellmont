@@ -1,0 +1,57 @@
+{
+  "id": "T8210",
+  "slug": "t8210-fawn-stripe",
+  "active": true,
+  "name": "Brown with Thin Beige Stripes",
+  "name_ar": "بني بخطوط بيج رفيعة",
+  "description": "Thin beige stripes on a warm, textured brown.",
+  "description_ar": "خطوط بيج رفيعة على بني دافئ بنسيج بارز.",
+  "collection": "heritage",
+  "color": "brown",
+  "accentColors": [
+    "beige"
+  ],
+  "pattern": "stripe",
+  "price": 50,
+  "compareAt": null,
+  "material": null,
+  "material_ar": null,
+  "width": null,
+  "width_ar": null,
+  "length": null,
+  "length_ar": null,
+  "style": {
+    "occasions": [
+      "work",
+      "casual"
+    ],
+    "suits": [
+      "navy",
+      "brown",
+      "beige"
+    ],
+    "shirts": [
+      "white",
+      "cream",
+      "light-blue"
+    ],
+    "season": "cool",
+    "knot": "half-windsor"
+  },
+  "featured": null,
+  "addedOn": "2026-12-29",
+  "tags": [],
+  "palette": {
+    "base": "#5a4838",
+    "accent": "#b89f84"
+  },
+  "images": [
+    "/ties/T8210-1.webp",
+    "/ties/T8210-2.webp"
+  ],
+  "thumb": "/ties/T8210-small.webp",
+  "sourcePhotos": [
+    "T8210-1.png",
+    "T8210-2.png"
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "id": "T0609",
+  "slug": "t0609-rose-point",
+  "active": true,
+  "name": "Black with Grey Details & Pink Dots",
+  "name_ar": "أسود بنقشة رمادية ونقط زهرية",
+  "description": "Fine grey outlines and small pink points on textured black.",
+  "description_ar": "خطوط رمادية دقيقة ونقاط وردية صغيرة على أسود بارز النسيج.",
+  "collection": "evening",
+  "color": "black",
+  "accentColors": [
+    "grey",
+    "red"
+  ],
+  "pattern": "medallion",
+  "price": 50,
+  "compareAt": null,
+  "material": null,
+  "material_ar": null,
+  "width": null,
+  "width_ar": null,
+  "length": null,
+  "length_ar": null,
+  "style": {
+    "occasions": [
+      "evening",
+      "wedding"
+    ],
+    "suits": [
+      "black",
+      "charcoal",
+      "grey"
+    ],
+    "shirts": [
+      "white",
+      "light-grey"
+    ],
+    "season": "all",
+    "knot": "half-windsor"
+  },
+  "featured": null,
+  "addedOn": "2026-12-29",
+  "tags": [],
+  "palette": {
+    "base": "#1c1c1f",
+    "accent": "#c8506e"
+  },
+  "images": [
+    "/ties/T0609-1.webp",
+    "/ties/T0609-2.webp"
+  ],
+  "thumb": "/ties/T0609-small.webp",
+  "sourcePhotos": [
+    "T0609-1.png",
+    "T0609-2.png"
+  ]
+}

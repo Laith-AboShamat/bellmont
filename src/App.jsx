@@ -1,5 +1,5 @@
 import { Suspense, lazy, useCallback, useEffect, useState } from 'react'
-import { Route, Routes, useLocation } from 'react-router-dom'
+import { Route, Routes, useLocation, useNavigationType } from 'react-router-dom'
 import Curtain from './components/Curtain'
 import Navbar from './components/Navbar'
 import Hero from './components/Hero'
@@ -16,12 +16,19 @@ const OrderPage = lazy(() => import('./pages/OrderPage'))
 
 function Home({ ready }) {
   const location = useLocation()
+  const navType = useNavigationType()
   useEffect(() => {
-    const target = location.state?.scrollTo
-    if (target) {
-      requestAnimationFrame(() => document.getElementById(target)?.scrollIntoView({ behavior: 'smooth' }))
-    }
-  }, [location])
+    // the browser's own Back and Forward return to the old scroll position by themselves
+    if (navType === 'POP') return
+    const { scrollTo: target, tie } = location.state ?? {}
+    if (!target) return
+    requestAnimationFrame(() => {
+      // back from a tie: straight to its card, if it's in the open list
+      const card = tie && document.getElementById(`tie-${tie}`)
+      if (card) card.scrollIntoView({ behavior: 'instant', block: 'center' })
+      else document.getElementById(target)?.scrollIntoView({ behavior: 'smooth' })
+    })
+  }, [location, navType])
 
   return (
     <main>

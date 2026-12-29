@@ -68,7 +68,7 @@ export default function ProductPage() {
       <div className={container}>
         <Link
           to="/"
-          state={{ scrollTo: 'catalog' }}
+          state={{ scrollTo: 'catalog', tie: tie.slug }}
           className="mb-[30px] inline-flex items-center gap-2 text-[0.7rem] uppercase tracking-[0.25em] text-muted transition-colors hover:text-burgundy ar:text-[0.85rem]"
         >
           <ArrowLeft size={16} strokeWidth={1.3} className="rtl:-scale-x-100" /> {t('back')}

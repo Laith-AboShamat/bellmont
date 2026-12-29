@@ -11,7 +11,7 @@ import { cx, tagStyles } from '../ui'
 const actionBtn =
   'flex items-center justify-center gap-1.5 whitespace-nowrap bg-cream px-1 md:bg-paper/95 py-[9px] text-[0.56rem] uppercase tracking-[0.1em] text-burgundy-deep backdrop-blur-sm transition-colors hover:bg-burgundy hover:text-cream disabled:cursor-not-allowed disabled:opacity-50 disabled:hover:bg-paper/95 disabled:hover:text-burgundy-deep md:py-[11px] md:text-[0.64rem] md:tracking-[0.16em] ar:text-[0.75rem]'
 
-export default function TieCard({ tie, onQuickView, index = 0 }) {
+export default function TieCard({ tie, onQuickView, index = 0, id }) {
   const { add } = useBag()
   const { t, L } = useLang()
   const tag = tie.tags?.[0]
@@ -20,6 +20,7 @@ export default function TieCard({ tie, onQuickView, index = 0 }) {
   return (
     <motion.article
       layout
+      id={id}
       className="group flex flex-col"
       initial={{ opacity: 0, y: 40 }}
       animate={{ opacity: 1, y: 0 }}

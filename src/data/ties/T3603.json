@@ -1,0 +1,58 @@
+{
+  "id": "T3603",
+  "slug": "t3603-copper-medallion",
+  "active": true,
+  "name": "Bright Blue with Copper Details",
+  "name_ar": "أزرق فاقع بنقشة نحاسية",
+  "description": "Copper-framed medallions with cream centres on a bright, textured blue.",
+  "description_ar": "ميداليات بإطار نحاسي وقلب كريمي على أزرق زاهٍ بنسيج بارز.",
+  "collection": "atelier",
+  "color": "blue",
+  "accentColors": [
+    "brown",
+    "beige"
+  ],
+  "pattern": "medallion",
+  "price": 50,
+  "compareAt": null,
+  "material": null,
+  "material_ar": null,
+  "width": null,
+  "width_ar": null,
+  "length": null,
+  "length_ar": null,
+  "style": {
+    "occasions": [
+      "wedding",
+      "work",
+      "casual"
+    ],
+    "suits": [
+      "navy",
+      "grey",
+      "beige"
+    ],
+    "shirts": [
+      "white",
+      "light-blue"
+    ],
+    "season": "all",
+    "knot": "half-windsor"
+  },
+  "featured": null,
+  "addedOn": "2026-12-29",
+  "tags": [],
+  "palette": {
+    "base": "#2f74c8",
+    "accent": "#8a4a35"
+  },
+  "images": [
+    "/ties/T3603-1.webp",
+    "/ties/T3603-2.webp"
+  ],
+  "thumb": "/ties/T3603-small.webp",
+  "sourcePhotos": [
+    "T3603-1.png",
+    "T3603-2.png"
+  ]
+}

@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo, useState } from 'react'
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { AnimatePresence, LayoutGroup, motion } from 'framer-motion'
 import { ChevronDown, Search, SlidersHorizontal, X } from 'lucide-react'
 import TieCard from './TieCard'
@@ -6,6 +6,7 @@ import QuickView from './QuickView'
 import Reveal from './Reveal'
 import { byFeatured, catalog, collections, colors, occasions, patterns, ties } from '../lib'
 import { createSearch } from '../search'
+import { readView, saveView } from '../catalogView'
 import { useLang } from '../i18n'
 import { btn, container, cx, eyebrow, linkUnderline, sectionHead, sectionTitle } from '../ui'
 
@@ -29,13 +30,14 @@ const filterLabel = 'text-[0.66rem] uppercase tracking-[0.3em] text-muted ar:tex
 
 export default function Catalog() {
   const { t, L } = useLang()
-  const [collection, setCollection] = useState('all')
-  const [color, setColor] = useState(null)
-  const [pattern, setPattern] = useState('all')
-  const [occasion, setOccasion] = useState('all')
-  const [limit, setLimit] = useState(PAGE)
-  const [query, setQuery] = useState('')
-  const [sort, setSort] = useState('featured')
+  const [saved] = useState(readView)
+  const [collection, setCollection] = useState(saved.collection ?? 'all')
+  const [color, setColor] = useState(saved.color ?? null)
+  const [pattern, setPattern] = useState(saved.pattern ?? 'all')
+  const [occasion, setOccasion] = useState(saved.occasion ?? 'all')
+  const [limit, setLimit] = useState(saved.limit ?? PAGE)
+  const [query, setQuery] = useState(saved.query ?? '')
+  const [sort, setSort] = useState(SORTS[saved.sort] ? saved.sort : 'featured')
   const [quick, setQuick] = useState(null)
   const [panel, setPanel] = useState(false)
   const closeQuick = useCallback(() => setQuick(null), [])
@@ -51,8 +53,18 @@ export default function Catalog() {
       .sort((a, b) => SORTS[sort].fn(a, b, L))
   }, [collection, color, pattern, occasion, query, sort, L])
 
-  // a new selection starts again from the first page
-  useEffect(() => setLimit(PAGE), [collection, color, pattern, occasion, query, sort])
+  // a new selection starts again from the first page; coming back to the same one doesn't
+  const selection = JSON.stringify([collection, color, pattern, occasion, query, sort])
+  const lastSelection = useRef(selection)
+  useEffect(() => {
+    if (lastSelection.current === selection) return
+    lastSelection.current = selection
+    setLimit(PAGE)
+  }, [selection])
+
+  useEffect(() => {
+    saveView({ collection, color, pattern, occasion, query, sort, limit })
+  }, [collection, color, pattern, occasion, query, sort, limit])
 
   const active = collection !== 'all' || color || pattern !== 'all' || occasion !== 'all' || query
   const reset = () => {
@@ -196,7 +208,7 @@ export default function Catalog() {
         <motion.div layout className="grid grid-cols-2 gap-x-3.5 gap-y-8 md:grid-cols-3 md:gap-x-[26px] md:gap-y-11 xl:grid-cols-4">
           {/* no exit animation: ties that don't match must disappear at once */}
           {results.slice(0, limit).map((x, i) => (
-            <TieCard key={x.slug} tie={x} index={i % PAGE} onQuickView={setQuick} />
+            <TieCard key={x.slug} id={`tie-${x.slug}`} tie={x} index={i % PAGE} onQuickView={setQuick} />
           ))}
         </motion.div>
 

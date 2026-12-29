@@ -1,0 +1,59 @@
+{
+  "id": "T4503",
+  "slug": "t4503-mosaic-triangles",
+  "active": true,
+  "name": "Green with Blue & Gold Triangles",
+  "name_ar": "أخضر بمثلثات زرقا وذهبية",
+  "description": "Tiny blue, gold and copper triangles across a deep green ground.",
+  "description_ar": "مثلثات صغيرة زرقاء وذهبية ونحاسية على أرضية خضراء عميقة.",
+  "collection": "atelier",
+  "color": "green",
+  "accentColors": [
+    "blue",
+    "beige"
+  ],
+  "pattern": "geometric",
+  "price": 50,
+  "compareAt": null,
+  "material": null,
+  "material_ar": null,
+  "width": null,
+  "width_ar": null,
+  "length": null,
+  "length_ar": null,
+  "style": {
+    "occasions": [
+      "work",
+      "wedding",
+      "casual"
+    ],
+    "suits": [
+      "navy",
+      "brown",
+      "grey"
+    ],
+    "shirts": [
+      "white",
+      "cream",
+      "light-blue"
+    ],
+    "season": "all",
+    "knot": "half-windsor"
+  },
+  "featured": null,
+  "addedOn": "2026-12-29",
+  "tags": [],
+  "palette": {
+    "base": "#2a5c56",
+    "accent": "#c9a56a"
+  },
+  "images": [
+    "/ties/T4503-1.webp",
+    "/ties/T4503-2.webp"
+  ],
+  "thumb": "/ties/T4503-small.webp",
+  "sourcePhotos": [
+    "T4503-1.png",
+    "T4503-2.png"
+  ]
+}

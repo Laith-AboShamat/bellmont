@@ -5,6 +5,7 @@ import { BagProvider } from './context/BagContext'
 import { WishlistProvider } from './context/WishlistContext'
 import { LangProvider } from './i18n'
 import App from './App'
+import { clearView } from './catalogView'
 import './index.css'
 
 /*
@@ -16,6 +17,7 @@ if (performance.getEntriesByType('navigation')[0]?.type === 'reload') {
   // drop "#catalog" and any remembered scroll target, which would scroll the page down again
   window.history.replaceState(null, '', window.location.pathname + window.location.search)
   window.scrollTo(0, 0)
+  clearView()
   window.addEventListener('load', () => setTimeout(() => (window.history.scrollRestoration = 'auto'), 500), { once: true })
 }
 
