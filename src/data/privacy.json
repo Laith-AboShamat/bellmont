@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "short": "There are no accounts and no online payments on this website, and we don't sell your details to anyone.",
   "short_ar": "ما في حسابات ولا دفع على الموقع، وما بنبيع بياناتك لأي حدا.",
   "sections": [
@@ -29,9 +29,14 @@
       "text_ar": ["بيل بيجاوب من أجوبة جاهزة موجودة بالموقع. اللي بتكتبه لبيل ما بيوصلنا وما بينحفظ، وبيختفي لما تحدّث الصفحة. وإذا اخترت تكمّل على واتساب، بنكتبلك سؤالك بالرسالة، وإنت بتقرّر إذا بدك تبعتها."]
     },
     {
+      "title": "Visitor statistics", "title_ar": "إحصائيات الزوار",
+      "text": ["We use Vercel Web Analytics to see how many people visit, which pages they open, which site they came from, and their country, device and browser type. It doesn't use cookies, and we don't see who you are. Order links are not counted."],
+      "text_ar": ["بنستخدم Vercel Web Analytics عشان نعرف كم زائر عنا، وأي صفحات بتنفتح، ومن أي موقع إجوا، والبلد ونوع الجهاز والمتصفح. ما بتستخدم كوكيز، وما بنعرف مين إنت. وروابط الطلبات ما بتنحسب."]
+    },
+    {
       "title": "Other services", "title_ar": "خدمات ثانية",
-      "text": ["The website uses a hosting company, fonts from Google and tie videos from YouTube. Like any website, they receive technical information such as your IP address and browser type.", "WhatsApp and Instagram chats follow the privacy policies of those apps."],
-      "text_ar": ["الموقع بيستخدم شركة استضافة، وخطوط من جوجل، وفيديوهات ربط من يوتيوب. ومثل أي موقع، بتوصلهم معلومات تقنية مثل عنوان الإنترنت (IP) ونوع المتصفح.", "ومحادثات واتساب وإنستغرام بتمشي على سياسة الخصوصية تبعت هالتطبيقات."]
+      "text": ["The website uses Vercel for hosting, fonts from Google and tie videos from YouTube. Like any website, they receive technical information such as your IP address and browser type.", "WhatsApp and Instagram chats follow the privacy policies of those apps."],
+      "text_ar": ["الموقع بيستخدم Vercel للاستضافة، وخطوط من جوجل، وفيديوهات ربط من يوتيوب. ومثل أي موقع، بتوصلهم معلومات تقنية مثل عنوان الإنترنت (IP) ونوع المتصفح.", "ومحادثات واتساب وإنستغرام بتمشي على سياسة الخصوصية تبعت هالتطبيقات."]
     },
     {
       "title": "Your choice", "title_ar": "القرار إلك",

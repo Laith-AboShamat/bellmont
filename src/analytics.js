@@ -8,6 +8,17 @@ import { site } from './lib'
 const ID = site.analytics?.ga4?.trim()
 let started = false
 
+/**
+ * Vercel Web Analytics (the Analytics tab in Vercel): what may be counted.
+ * Order links are never reported, because the order and the customer's details are inside the link.
+ * Other pages are sent as a plain address, without anything after ? or #.
+ */
+export function cleanVisit(event) {
+  const { origin, pathname } = new URL(event.url, window.location.origin)
+  if (/^\/(o|order)\/?$/.test(pathname)) return null
+  return { ...event, url: origin + pathname }
+}
+
 export function initAnalytics() {
   if (!ID || started || typeof window === 'undefined') return
   started = true

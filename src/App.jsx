@@ -13,7 +13,8 @@ import WishlistPage from './pages/WishlistPage'
 import { FaqPage, PrivacyPage } from './pages/InfoPages'
 import TieGuide from './components/TieGuide'
 import RecentlyViewed from './components/RecentlyViewed'
-import { initAnalytics, trackPage } from './analytics'
+import { Analytics } from '@vercel/analytics/react'
+import { cleanVisit, initAnalytics, trackPage } from './analytics'
 const OrderPage = lazy(() => import('./pages/OrderPage'))
 
 function Home({ ready }) {
@@ -79,6 +80,7 @@ export default function App() {
       <FloatingWhatsApp />
       <Bell ready={ready} />
       <BagDrawer />
+      <Analytics beforeSend={cleanVisit} />
     </>
   )
 }

@@ -103,7 +103,7 @@ Bell (the helper in the corner) and `/faq` use the same answers, so change them 
 
 ## Privacy policy — `src/data/privacy.json`
 
-It describes what the site does today. Update it (and `updated`) before switching on analytics or `ordersSheetUrl`, or adding any new service.
+It describes what the site does today. Update it (and `updated`) before switching on Google Analytics (`analytics.ga4`) or `ordersSheetUrl`, or adding any new service.
 
 ## Contact & brand — `src/data/site.json`
 
