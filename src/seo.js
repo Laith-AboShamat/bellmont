@@ -9,20 +9,20 @@ export const ORIGIN = 'https://www.bellmontofficial.com'
 
 const PAGES = {
   '/': {
-    title: 'Bellmont | Men’s Ties in Palestine · ربطات عنق رجالية',
-    title_ar: 'بيلمونت | ربطات عنق رجالية في فلسطين · Bellmont',
+    title: 'Bellmont',
+    title_ar: 'Bellmont',
     text: 'Men’s ties for work, weddings and evenings, in every colour and pattern, delivered to your door in the Bellmont box. ربطات عنق رجالية للأعراس والدوام والسهرات، مع توصيل لباب البيت.',
     text_ar: 'ربطات عنق رجالية للأعراس والدوام والسهرات، سادة ومخططة ومنقوشة، مع علبة بيلمونت وتوصيل لباب البيت.',
   },
   '/faq': {
-    title: 'Questions & Answers · أسئلة وأجوبة | Bellmont',
-    title_ar: 'أسئلة وأجوبة | Bellmont بيلمونت',
+    title: 'Questions & Answers | Bellmont',
+    title_ar: 'أسئلة وأجوبة | Bellmont',
     text: 'How to order a Bellmont tie, prices, delivery, payment, exchange and tie care. كيف تطلب ربطة من بيلمونت: الأسعار والتوصيل والدفع والتبديل.',
     text_ar: 'كيف تطلب ربطة من بيلمونت: الأسعار والتوصيل والدفع والتبديل والعناية بالربطة.',
   },
   '/privacy': {
-    title: 'Privacy Policy · سياسة الخصوصية | Bellmont',
-    title_ar: 'سياسة الخصوصية | Bellmont بيلمونت',
+    title: 'Privacy Policy | Bellmont',
+    title_ar: 'سياسة الخصوصية | Bellmont',
     text: 'What Bellmont does with your details, in simple words. شو بنعمل ببياناتك، بكلام بسيط.',
     text_ar: 'شو بنعمل ببياناتك، بكلام بسيط.',
   },
@@ -61,7 +61,7 @@ export function pageHead(pathname, isAr = false) {
   const tie = path.startsWith('/tie/') && findTie(path.slice(5))
   if (tie) {
     return {
-      title: isAr ? `${tie.name_ar} · ربطة عنق ${tie.id} | Bellmont` : `${tie.name} Tie ${tie.id} · ${tie.name_ar} | Bellmont`,
+      title: isAr ? `${tie.name_ar} | Bellmont` : `${tie.name} | Bellmont`,
       description: isAr ? tie.description_ar : `${tie.description} ${tie.description_ar}`,
       url: `${ORIGIN}/tie/${tie.slug}`,
       index: tie.active !== false,
