@@ -1,11 +1,10 @@
 import { findAnswer } from './bell'
-import { catalog, findTie } from './lib'
+import { findTie } from './lib'
+import { optionsFor } from './stylist'
 
 /** Bell's memory: the chat stays in this browser (localStorage) until the visitor clears it. Nothing is sent anywhere. */
 export const CHAT_KEY = 'bellmont-bell-chat'
 const MAX = 120
-
-const LISTS = { suit: 'suits', shirt: 'shirts', occasion: 'occasions' }
 
 /** An old message, checked against today's shop: a tie or an answer may be gone since then. Null when it can't be shown. */
 function revive(m) {
@@ -19,7 +18,7 @@ function revive(m) {
     case 'answer':
       return findAnswer(m.id) ? m : null
     case 'choice':
-      return catalog[LISTS[m.type]]?.some((o) => o.id === m.id) ? m : null
+      return optionsFor(m.type).some((o) => o.id === m.id) ? m : null
     case 'more':
       return m
     case 'suits':
@@ -30,7 +29,7 @@ function revive(m) {
     }
     case 'style': {
       const ids = known(m.ids)
-      if (!m.outfit || typeof m.outfit !== 'object' || (!ids.length && !m.asks)) return null
+      if (!m.outfit || typeof m.outfit !== 'object' || (!ids.length && !m.asks && !Array.isArray(m.want))) return null
       const outfit = m.outfit.code && !findTie(m.outfit.code) ? { ...m.outfit, code: undefined } : m.outfit
       return { ...m, outfit, ids, shown: known(m.shown) }
     }

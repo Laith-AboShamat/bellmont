@@ -75,6 +75,12 @@
   html[lang='ar'] body { font-weight: 400; }
   /* letter-spacing breaks Arabic letter joining; `.latin` keeps it for the BELLMONT wordmark */
   html[lang='ar'] :where(body *):not(.latin, .latin *) { letter-spacing: 0 !important; }
+  /* Bell answers in the customer's language, also when the site is in the other one */
+  .bell-tongue { font-family: var(--font-sans); }
+  .bell-tongue[lang='ar'] { --font-sans: 'Tajawal', 'Jost', system-ui, sans-serif; font-weight: 400; letter-spacing: 0; }
+  .bell-tongue[lang='en'] { --font-sans: 'Jost', system-ui, sans-serif; font-weight: 300; }
+  .bell-tongue[lang='ar'] > :is(p:not([dir]), div > *) { direction: rtl; }
+  .bell-tongue[lang='en'] > :is(p:not([dir]), div > *) { direction: ltr; }
   button:not(:disabled), [role='button'] { cursor: pointer; }
   ::selection { background: var(--color-burgundy); color: var(--color-cream); }
 }

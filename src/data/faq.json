@@ -6,7 +6,7 @@
     { "id": "ties", "name": "Our ties", "name_ar": "ربطاتنا" },
     { "id": "help", "name": "Help", "name_ar": "مساعدة" }
   ],
-  "start": ["how-to-order", "offer", "choose", "delivery", "payment", "exchange"],
+  "start": ["how-to-order", "offer", "choose", "gift", "delivery", "payment", "exchange"],
   "items": [
     {
       "id": "how-to-order", "group": "order",
@@ -81,7 +81,7 @@
       "q": "How will my tie arrive?", "q_ar": "كيف بتوصلني الربطة؟",
       "a": "In the signature Bellmont box, ready to wear or to give.",
       "a_ar": "بتوصلك بعلبة بيلمونت المميّزة، جاهزة تلبسها أو تهديها.",
-      "words": ["box", "packaging", "wrapped", "علبة", "بوكس", "تغليف", "صندوق"],
+      "words": ["box", "packaging", "wrapped", "علبة", "بوكس", "تغليف", "صندوق", "بتغلفوا", "تغلفوا", "مغلفة", "gift box", "gift wrap", "wrapping"],
       "next": ["gift", "delivery"]
     },
     {
@@ -130,7 +130,7 @@
       "a": "Start with the occasion, then the suit: a quiet colour for work, and a richer colour or pattern for weddings and evenings. Every tie's page shows the suits and shirts that go with it.",
       "a_ar": "ابدأ بالمناسبة وبعدين البدلة: لون هادي للدوام، ولون أو نقشة أغنى للأعراس والسهرات. وبصفحة كل ربطة بتلاقي البدلات والقمصان اللي بتلبق معها.",
       "words": ["choose", "suggest", "recommend", "suit", "suits", "which", "match", "shirt", "help me", "تناسبني", "بتناسبني", "تنصحني", "بتنصحني", "اقترح", "أختار", "اختار", "بدلة", "قميص", "تلبق", "بتلبق", "محتار", "ساعدني"],
-      "pick": true, "next": ["knot", "gift"]
+      "pick": true, "next": ["party", "compare", "knot", "gift"]
     },
     {
       "id": "knot", "group": "ties",
@@ -204,10 +204,26 @@
       "action": "whatsapp", "next": ["delivery", "how-to-order"]
     },
     {
+      "id": "party", "bellOnly": true,
+      "q": "Ties for a groom and his groomsmen?", "q_ar": "ربطات للعريس وشبابه؟",
+      "a": "With pleasure! A special tie for the groom, and matching, quieter ones for the men with him.",
+      "a_ar": "على راسي! ربطة مميّزة للعريس، وربطات أهدى ومتناسقة معها للشباب اللي معه.",
+      "words": [],
+      "next": ["compare", "delivery"]
+    },
+    {
+      "id": "compare", "bellOnly": true,
+      "q": "Can't decide between two ties?", "q_ar": "محتار بين ربطتين؟",
+      "a": "Write me their two codes, like {code} or {code2}, and I'll pick the better one and tell you why. The code is on every tie in the collection.",
+      "a_ar": "اكتبلي الكودين، مثل {code} ولا {code2}، وبختارلك الأنسب وبحكيلك ليش. الكود موجود على كل ربطة بالتشكيلة.",
+      "words": ["compare", "comparison", "between two ties", "between two", "قارن", "قارنلي", "قارني", "مقارنة", "بين ربطتين", "بين ثنتين", "بين تنتين"],
+      "action": "catalog", "next": ["choose", "how-to-order"]
+    },
+    {
       "id": "products", "bellOnly": true,
       "a": "Right now we only have neckties, and we have them in many colours and patterns.",
       "a_ar": "هلأ عنا بس ربطات عنق، بألوان ونقشات كثيرة.",
-      "words": ["bow tie", "bowtie", "pocket square", "cufflinks", "shirts for sale", "ببيونة", "ببيون", "بابيون", "منديل", "كبكات", "أحزمة", "حزام", "قمصان", "بدلات"],
+      "words": ["bow tie", "bowtie", "pocket square", "cufflinks", "shirts for sale", "ببيونة", "ببيون", "بابيون", "منديل", "كبكات", "أحزمة", "حزام", "قمصان", "بدلات", "كندرة", "كنادر", "أحذية", "حذاء", "جرابات", "ساعات", "فساتين", "shoes", "belt", "belts", "socks", "watches", "dresses"],
       "action": "catalog", "next": ["choose", "price"]
     },
     {
