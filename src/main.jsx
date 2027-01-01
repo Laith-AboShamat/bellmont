@@ -5,6 +5,7 @@ import { BagProvider } from './context/BagContext'
 import { WishlistProvider } from './context/WishlistContext'
 import { LangProvider } from './i18n'
 import App from './App'
+import SafeArea from './components/SafeArea'
 import { clearView } from './catalogView'
 import './index.css'
 
@@ -25,6 +26,7 @@ if (performance.getEntriesByType('navigation')[0]?.type === 'reload') {
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
+    <SafeArea>
     <BrowserRouter>
       <LangProvider>
         <BagProvider>
@@ -34,5 +36,6 @@ createRoot(document.getElementById('root')).render(
         </BagProvider>
       </LangProvider>
     </BrowserRouter>
+    </SafeArea>
   </StrictMode>,
 )

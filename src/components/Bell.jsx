@@ -30,32 +30,6 @@ const markSeen = () => {
   }
 }
 
-/** A soft bell "ding", made in the browser: no sound file. */
-let sound
-function ding() {
-  try {
-    sound ??= new (window.AudioContext || window.webkitAudioContext)()
-    const now = sound.currentTime
-    const out = sound.createGain()
-    out.connect(sound.destination)
-    out.gain.setValueAtTime(0.0001, now)
-    out.gain.exponentialRampToValueAtTime(0.16, now + 0.01)
-    out.gain.exponentialRampToValueAtTime(0.0001, now + 1.4)
-    // a bell is a few tones at once, the high ones fading first
-    for (const [freq, level] of [[1319, 1], [2637, 0.35], [3951, 0.12]]) {
-      const tone = sound.createOscillator()
-      const gain = sound.createGain()
-      tone.frequency.value = freq
-      gain.gain.value = level
-      tone.connect(gain).connect(out)
-      tone.start(now)
-      tone.stop(now + 1.5)
-    }
-  } catch {
-    /* no sound: nothing else changes */
-  }
-}
-
 /** Opens Bell from anywhere on the site. */
 export const openBell = () => window.dispatchEvent(new Event('bell:open'))
 
@@ -231,7 +205,6 @@ export default function Bell({ ready }) {
   const toggle = () => {
     markSeen()
     setTeaser(false)
-    if (!open) ding()
     setOpen((v) => !v)
   }
   const close = () => setOpen(false)

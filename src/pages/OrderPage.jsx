@@ -45,7 +45,7 @@ export default function OrderPage() {
     )
   }
 
-  const { orderId, date, items, missing, total, customer } = order
+  const { orderId, date, items, missing, total, customer, changed } = order
   const rows = [
     [t('name'), customer.name],
     [t('phone'), customer.phone, true],
@@ -91,6 +91,7 @@ export default function OrderPage() {
               </li>
             ))}
           </ul>
+          {changed && <p className="border border-burgundy/40 bg-burgundy/5 px-3 py-2 text-[0.85rem] text-burgundy">{t('orderChanged')}</p>}
           <div className="flex items-baseline justify-between">
             <span className="text-[0.72rem] uppercase tracking-[0.3em] ar:text-[0.9rem]">{t('total')}</span>
             <strong className="font-serif text-[1.8rem] font-medium text-burgundy-deep">{formatPrice(total)}</strong>

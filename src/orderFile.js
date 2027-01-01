@@ -1,4 +1,8 @@
-import { findBaseTie, formatPrice, tieOrderLine, withDiscount } from './lib'
+import { findBaseTie, formatPrice, site, tieOrderLine, withDiscount } from './lib'
+
+// an order link carries each tie's discount. Anyone can edit a link, so no discount above the shop's biggest one is believed
+const MAX_PERCENT = Math.max(site.offer?.percent || 0, site.offer?.specialPercent || 0)
+const MAX_QTY = 20
 
 /* ------------------------------------------------------------------ */
 /* Order id + plain-text message                                        */
@@ -105,7 +109,13 @@ export function decodeOrder(hash) {
     const text = fromB64Url(hash.replace(/^#/, ''))
     const o = text.startsWith('{') ? JSON.parse(text) : readV2(text)
     if (!o || (o.v !== undefined && o.v !== 1) || !o.i || !Array.isArray(o.t)) return null
-    const all = o.t.map(([slug, qty, percent]) => ({ slug, tie: findBaseTie(slug) && withDiscount(findBaseTie(slug), percent), qty: Math.max(1, parseInt(qty, 10) || 1) }))
+    let changed = false
+    const all = o.t.slice(0, 50).map(([slug, qty, percent]) => {
+      const asked = Math.max(0, Number(percent) || 0)
+      const count = Math.max(1, parseInt(qty, 10) || 1)
+      if (asked > MAX_PERCENT || count > MAX_QTY) changed = true
+      return { slug, tie: findBaseTie(slug) && withDiscount(findBaseTie(slug), Math.min(asked, MAX_PERCENT)), qty: Math.min(count, MAX_QTY) }
+    })
     const items = all.filter((x) => x.tie)
     const [name = '', phone = '', city = '', address = '', notes = ''] = o.c || []
     return {
@@ -116,6 +126,8 @@ export function decodeOrder(hash) {
       missing: all.filter((x) => !x.tie).map((x) => x.slug),
       total: items.reduce((s, { tie, qty }) => s + tie.price * qty, 0),
       customer: { name, phone, city, address, notes },
+      // the link was edited by hand: a discount or a quantity the shop never gives
+      changed,
     }
   } catch {
     return null
