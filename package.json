@@ -11,7 +11,8 @@
     "tie:add": "node scripts/ties.mjs add",
     "tie:photo": "node scripts/ties.mjs photo",
     "ties:check": "node scripts/ties.mjs check",
-    "ties:index": "node scripts/ties.mjs index"
+    "ties:index": "node scripts/ties.mjs index",
+    "bell:test": "node scripts/bell-test.mjs"
   },
   "dependencies": {
     "@vercel/analytics": "^2.0.1",

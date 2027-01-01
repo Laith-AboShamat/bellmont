@@ -230,8 +230,8 @@
   "occasionWords": {
     "work": ["interview", "meeting", "مقابلة", "اجتماع", "الشغل", "للشغل"],
     "wedding": ["engagement", "bride", "خطوبة", "خطوبتي", "خطبة", "كتب", "عرسي", "عروس", "فرح"],
-    "ceremony": ["graduation", "funeral", "condolence", "conference", "تخرج", "تخرجي", "عزاء", "عزا", "مؤتمر", "حفلة"],
-    "evening": ["dinner", "عشا", "عشاء"]
+    "ceremony": ["graduation", "funeral", "condolence", "conference", "تخرج", "تخرجي", "عزاء", "عزا", "جنازة", "جنازه", "مؤتمر", "حفلة", "العيد", "عيد الفطر", "عيد الاضحى"],
+    "evening": ["dinner", "iftar", "ramadan", "عشا", "عشاء", "افطار", "إفطار", "رمضان", "سحور", "عزومة", "عزيمة"]
   },
-  "mourning": ["funeral", "condolence", "عزاء", "عزا"]
+  "mourning": ["funeral", "condolence", "عزاء", "عزا", "جنازة", "جنازه", "الجنازة", "بيت العزا", "دفن"]
 }

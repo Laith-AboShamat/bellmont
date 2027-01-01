@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react'
 import { Link, useLocation } from 'react-router-dom'
 import { AnimatePresence, motion, useReducedMotion } from 'framer-motion'
 import { ArrowUp, Trash2, X } from 'lucide-react'
+import BellActor from './BellActor'
 import BellFace from './BellFace'
 import { WhatsAppIcon } from './Icons'
 import { answerText, chosen, faq, findAnswer, languageOf, reply, startGift, startParty, styled } from '../bell'
@@ -26,6 +27,32 @@ const markSeen = () => {
     sessionStorage.setItem(SEEN, '1')
   } catch {
     /* private mode */
+  }
+}
+
+/** A soft bell "ding", made in the browser: no sound file. */
+let sound
+function ding() {
+  try {
+    sound ??= new (window.AudioContext || window.webkitAudioContext)()
+    const now = sound.currentTime
+    const out = sound.createGain()
+    out.connect(sound.destination)
+    out.gain.setValueAtTime(0.0001, now)
+    out.gain.exponentialRampToValueAtTime(0.16, now + 0.01)
+    out.gain.exponentialRampToValueAtTime(0.0001, now + 1.4)
+    // a bell is a few tones at once, the high ones fading first
+    for (const [freq, level] of [[1319, 1], [2637, 0.35], [3951, 0.12]]) {
+      const tone = sound.createOscillator()
+      const gain = sound.createGain()
+      tone.frequency.value = freq
+      gain.gain.value = level
+      tone.connect(gain).connect(out)
+      tone.start(now)
+      tone.stop(now + 1.5)
+    }
+  } catch {
+    /* no sound: nothing else changes */
   }
 }
 
@@ -81,6 +108,10 @@ export default function Bell({ ready }) {
   const still = useReducedMotion()
   const [open, setOpen] = useState(false)
   const [teaser, setTeaser] = useState(false)
+  // on every page load he walks in from the side, bows, straightens his tie and settles in his button (BellActor)
+  const walks = !still
+  const [entered, setEntered] = useState(false)
+  const [walkedIn, setWalkedIn] = useState(false)
   // messages keep ids, not texts, so the whole chat follows the language switch; it is kept in this browser.
   // `lang` is the language the customer wrote in, while the site was in `site`: it counts until he switches the site
   const [chat, setChat] = useState(loadChat)
@@ -89,12 +120,19 @@ export default function Bell({ ready }) {
   const root = useRef(null)
   const button = useRef(null)
   const input = useRef(null)
+  // the message box grows with what's typed in it
+  useEffect(() => {
+    const box = input.current
+    if (!box) return
+    box.style.height = 'auto'
+    box.style.height = `${box.scrollHeight}px`
+  }, [draft, open])
   const list = useRef(null)
   const timer = useRef()
 
-  // the greeting bubble: once per visit, for a few seconds
+  // with reduced motion there is no walk: a greeting bubble instead, once per visit, for a few seconds
   useEffect(() => {
-    if (!ready || wasSeen()) return
+    if (!ready || walks || wasSeen()) return
     const show = setTimeout(() => {
       setTeaser(true)
       markSeen()
@@ -104,7 +142,7 @@ export default function Bell({ ready }) {
       clearTimeout(show)
       clearTimeout(hide)
     }
-  }, [ready])
+  }, [ready, walks])
 
   useEffect(() => {
     const show = () => {
@@ -193,6 +231,7 @@ export default function Bell({ ready }) {
   const toggle = () => {
     markSeen()
     setTeaser(false)
+    if (!open) ding()
     setOpen((v) => !v)
   }
   const close = () => setOpen(false)
@@ -262,15 +301,20 @@ export default function Bell({ ready }) {
               )}
             </div>
 
-            <form className="flex shrink-0 items-center gap-2 border-t border-line bg-white p-2.5" onSubmit={send}>
-              <input
+            <form className="flex shrink-0 items-end gap-2 border-t border-line bg-white p-2.5" onSubmit={send}>
+              {/* grows with the message up to five lines, then scrolls. Enter sends, Shift+Enter starts a new line */}
+              <textarea
                 ref={input}
-                className="h-11 min-w-0 flex-1 bg-transparent px-2 text-[16px] text-ink outline-none placeholder:text-muted"
+                rows={1}
+                className="max-h-[128px] min-h-11 min-w-0 flex-1 resize-none bg-transparent px-2 py-[10px] text-[16px] leading-[24px] text-ink outline-none placeholder:text-muted"
                 value={draft}
                 onChange={(e) => setDraft(e.target.value)}
+                onKeyDown={(e) => {
+                  if (e.key === 'Enter' && !e.shiftKey && !e.nativeEvent.isComposing) send(e)
+                }}
                 placeholder={t('bellPlaceholder')}
                 aria-label={t('bellPlaceholder')}
-                maxLength={200}
+                maxLength={500}
                 enterKeyHint="send"
               />
               <button className="grid h-11 w-11 shrink-0 place-items-center bg-burgundy text-cream transition-colors hover:bg-burgundy-deep disabled:opacity-35" disabled={!draft.trim() || typing} aria-label={t('bellSend')}>
@@ -297,15 +341,39 @@ export default function Bell({ ready }) {
         )}
       </AnimatePresence>
 
+      {walks && !walkedIn && (
+        <BellActor
+          tie={tie}
+          onSettle={() => setEntered(true)}
+          onDone={() => setWalkedIn(true)}
+          onClick={() => {
+            setEntered(true)
+            setWalkedIn(true)
+            toggle()
+          }}
+          className="absolute -bottom-2 -left-2 h-[170px] w-auto md:h-[215px]"
+        />
+      )}
+
       <motion.button
         ref={button}
         className="relative block h-[54px] w-[54px] rounded-full bg-[radial-gradient(circle_at_50%_30%,var(--color-burgundy),var(--color-burgundy-night))] shadow-[0_0_0_1.5px_var(--color-gold),0_14px_30px_-6px_rgba(0,0,0,0.5)] md:h-[60px] md:w-[60px]"
         onClick={toggle}
         aria-expanded={open}
         aria-label={t('bellTeaser')}
-        initial={{ opacity: 0, y: 40 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ delay: 1.4, type: 'spring', stiffness: 220, damping: 16 }}
+        {...(walks
+          ? {
+              // hidden while he walks in, then he pops into it
+              initial: { opacity: 0, scale: 0.4 },
+              animate: entered ? { opacity: 1, scale: 1 } : { opacity: 0, scale: 0.4 },
+              transition: { type: 'spring', stiffness: 320, damping: 15 },
+              style: { pointerEvents: entered ? 'auto' : 'none' },
+            }
+          : {
+              initial: { opacity: 0, y: 40 },
+              animate: { opacity: 1, y: 0 },
+              transition: { delay: 1.4, type: 'spring', stiffness: 220, damping: 16 },
+            })}
         whileHover={{ scale: 1.06 }}
         whileTap={{ scale: 0.95 }}
       >

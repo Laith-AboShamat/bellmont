@@ -255,7 +255,7 @@ function styling(text, best, { last, style, fresh }) {
   const color = said.mourning ? 'black' : said.tie[said.tie.length - 1]
   const wears = said.suit || said.shirt || said.shoes || said.belt || said.dress
   // a clear question about something else (price, delivery) wins, unless clothes are named
-  const other = best.n >= 2 && !['choose', 'gift', 'how-to-order', 'stock', 'okay', 'hello', 'exchange'].includes(best.item.id)
+  const other = best.n >= 2 && (!['choose', 'gift', 'how-to-order', 'stock', 'okay', 'hello', 'exchange'].includes(best.item.id) || (best.item.id === 'exchange' && best.n >= 5 && !said.suit && !said.shirt && !said.shoes))
 
   // "مساء الخير" is a greeting, not an evening out
   if (best.item?.id === 'hello' && best.n >= 2 && (said.occasion === 'evening' || said.time) && !said.garments.size && !color) return null
@@ -350,16 +350,31 @@ export function languageOf(text) {
 
 /** What Bell says back; `last` is the answer he gave just before, `lastCity` the city in it, `place` the answer about the visitor's own city, `style` his latest styling message.
  * A list of { kind: 'answer', id, city? } | { kind: 'style', outfit, ids, asks } | { kind: 'suits', color | shoes, ids } | { kind: 'ties', ids, missing?, instead? } | { kind: 'unknown', text } */
-export function reply(text, { last, lastCity, place: home, style, fresh } = {}) {
-  // "توصيييييل" → "توصيل"
-  const words = tokenize(text.replace(/(\p{L})\1{2,}/gu, '$1'))
-  // a code that isn't in the shop (any more): say so, and show the closest ones
-  const codes = codesIn(text)
-  if (codes.length && !codes.some(inShop)) return [{ kind: 'ties', ids: similarTo(codes[0]), missing: codes[0] }]
-  const best = index
+export function reply(text, context) {
+  const out = answer(text, context)
+  const best = bestMatch(wordsOf(text))
+  // a style question ("where should the tip land?", "what's black tie?"): the guide's answer first, even when it names colours or clothes
+  if (best.item?.group !== 'style' || best.n < 4 || codesIn(text).length) return out
+  const guide = { kind: 'answer', id: best.item.id }
+  // ties picked for what he named come after it; a question about the rules themselves needs none
+  const picks = best.item.id === 'style-basis' ? [] : out.filter((m) => (m.kind === 'style' && m.ids.length) || m.kind === 'suits')
+  return [guide, ...picks]
+}
+
+// "توصيييييل" → "توصيل"
+const wordsOf = (text) => tokenize(text.replace(/(\p{L})\1{2,}/gu, '$1'))
+const bestMatch = (words) =>
+  index
     .map(({ item, keys }) => ({ item, n: score(keys, words) }))
     .filter((x) => x.n)
     .sort((a, b) => b.n - weak(b) - (a.n - weak(a)))[0] ?? { n: 0 }
+
+function answer(text, { last, lastCity, place: home, style, fresh } = {}) {
+  const words = wordsOf(text)
+  // a code that isn't in the shop (any more): say so, and show the closest ones
+  const codes = codesIn(text)
+  if (codes.length && !codes.some(inShop)) return [{ kind: 'ties', ids: similarTo(codes[0]), missing: codes[0] }]
+  const best = bestMatch(words)
   const compared = comparing(text, codes, best, { style, fresh })
   if (compared) return [compared]
   // two codes, but only one is in the shop: no comparing needed
@@ -401,5 +416,13 @@ export function reply(text, { last, lastCity, place: home, style, fresh } = {}) 
   const known = best.n >= 2 || (best.n === 1 && !found)
   if (known && (best.n >= 5 && PLAIN.includes(best.item.id) || !(found?.length && WITH_TIES.includes(best.item.id)))) return [{ kind: 'answer', id: best.item.id }]
   if (found?.length) return known && best.item.id === 'price' ? [{ kind: 'answer', id: 'price' }, { kind: 'ties', ids: found }] : [{ kind: 'ties', ids: found }, ...(place ? [placeAnswer] : [])]
+  // "ربطة" or "ties" with a word or two he didn't follow ("black ties" when none are in): help him choose
+  if (words.length <= 2 && words.some((w) => TIE_WORDS.has(w))) return [{ kind: 'answer', id: 'choose' }]
+  // only emoji or marks: a thumbs-up is "okay", a heart or a fire a thank-you
+  if (!/[\p{L}\p{N}]/u.test(text)) return [{ kind: 'answer', id: /[👍👌✅]/u.test(text) ? 'okay' : /[❤♥😍🥰🔥👏🙏😘💯]/u.test(text) ? 'thanks' : 'lost' }]
+  // a number alone, or one word of keyboard mash ("asdfgh"): there's nothing to send on to the team
+  if (/^\s*\d+\s*$/.test(text) || /^\s*[a-z]{4,}\s*$/i.test(text) && !/[aeiouy]/i.test(text.replace(/^./, ''))) return [{ kind: 'answer', id: 'lost' }]
   return [{ kind: 'unknown', text }]
 }
+
+const TIE_WORDS = new Set(['ربطه', 'ربطة', 'ربطات', 'ربطتي', 'كرافه', 'كرافة', 'كرافات', 'tie', 'ties', 'necktie', 'neckties', 'rab6a', 'rabta'])
